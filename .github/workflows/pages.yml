@@ -76,7 +76,7 @@ jobs:
               data=json.dumps(payload).encode(),
               headers={
                   "Content-Type": "application/json; charset=utf-8",
-                  "User-Agent": "lemonstudio-indexnow",
+                  "User-Agent": "pavhen-indexnow",
               },
               method="POST",
           )

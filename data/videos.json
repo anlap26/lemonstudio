@@ -1,0 +1,48 @@
+{
+  "note": "Вертикальные ролики Анны, 9:16. Главная перелистывает hero-1…hero-4. Страница кормления берёт hero-2. Чтобы подменить ролик, замените файл по тому же пути или поправьте mp4/poster здесь.",
+  "recommended": {
+    "lengthSeconds": [5, 15],
+    "width": 540,
+    "aspect": "9:16",
+    "audio": false,
+    "codec": "h264",
+    "faststart": true
+  },
+  "slots": [
+    {
+      "id": "hero-1",
+      "group": "hero",
+      "label": "Главная: павлин крупным планом",
+      "mp4": "/assets/video/hero-1.mp4",
+      "poster": "/assets/video/posters/hero-1.jpg"
+    },
+    {
+      "id": "hero-2",
+      "group": "hero",
+      "label": "Главная: павлин, курица и петух",
+      "mp4": "/assets/video/hero-2.mp4",
+      "poster": "/assets/video/posters/hero-2.jpg"
+    },
+    {
+      "id": "hero-3",
+      "group": "hero",
+      "label": "Главная: павлин на шкафу",
+      "mp4": "/assets/video/hero-3.mp4",
+      "poster": "/assets/video/posters/hero-3.jpg"
+    },
+    {
+      "id": "hero-4",
+      "group": "hero",
+      "label": "Главная: павлин распустил хвост",
+      "mp4": "/assets/video/hero-4.mp4",
+      "poster": "/assets/video/posters/hero-4.jpg"
+    },
+    {
+      "id": "feeding-bg",
+      "group": "feeding",
+      "label": "Фон кормления — сейчас тот же файл, что hero-2",
+      "mp4": "/assets/video/hero-2.mp4",
+      "poster": "/assets/video/posters/hero-2.jpg"
+    }
+  ]
+}
