@@ -1,0 +1,51 @@
+{
+  "note": "Anna's vertical 9:16 clips. Home crossfades hero-1 through hero-4. The feeding page uses hero-2. Replace a file at the same path, or edit mp4 and poster here.",
+  "recommended": {
+    "lengthSeconds": [
+      5,
+      15
+    ],
+    "width": 540,
+    "aspect": "9:16",
+    "audio": false,
+    "codec": "h264",
+    "faststart": true
+  },
+  "slots": [
+    {
+      "id": "hero-1",
+      "group": "hero",
+      "label": "Home: peafowl close-up",
+      "mp4": "/assets/video/hero-1.mp4",
+      "poster": "/assets/video/posters/hero-1.jpg"
+    },
+    {
+      "id": "hero-2",
+      "group": "hero",
+      "label": "Home: peafowl, hen, and rooster",
+      "mp4": "/assets/video/hero-2.mp4",
+      "poster": "/assets/video/posters/hero-2.jpg"
+    },
+    {
+      "id": "hero-3",
+      "group": "hero",
+      "label": "Home: peafowl on a cabinet",
+      "mp4": "/assets/video/hero-3.mp4",
+      "poster": "/assets/video/posters/hero-3.jpg"
+    },
+    {
+      "id": "hero-4",
+      "group": "hero",
+      "label": "Home: peafowl with train fanned",
+      "mp4": "/assets/video/hero-4.mp4",
+      "poster": "/assets/video/posters/hero-4.jpg"
+    },
+    {
+      "id": "feeding-bg",
+      "group": "feeding",
+      "label": "Feeding background, currently the same file as hero-2",
+      "mp4": "/assets/video/hero-2.mp4",
+      "poster": "/assets/video/posters/hero-2.jpg"
+    }
+  ]
+}

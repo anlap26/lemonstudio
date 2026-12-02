@@ -1,0 +1,324 @@
+{
+  "stages": [
+    {
+      "id": "start",
+      "from": 0,
+      "to": 0.08,
+      "title": "Start",
+      "text": "The germ disk divides and the body axis is laid down. Steady heat and turning matter now. Candling does not."
+    },
+    {
+      "id": "heart",
+      "from": 0.08,
+      "to": 0.18,
+      "title": "Heart and vessels",
+      "text": "Blood vessels appear and the heart begins to beat. Do not leave the lid open. The egg cools."
+    },
+    {
+      "id": "body",
+      "from": 0.18,
+      "to": 0.35,
+      "title": "Body takes shape",
+      "text": "Eyes, beak, and limbs are forming. The embryo is still small. Candle too early and a live egg looks empty."
+    },
+    {
+      "id": "bird",
+      "from": 0.35,
+      "to": 0.55,
+      "title": "Looks like a bird",
+      "text": "The outline is birdlike: a large eye, a neck, feather germs. A live egg darkens from the center and vessels spread like a web."
+    },
+    {
+      "id": "grow",
+      "from": 0.55,
+      "to": 0.75,
+      "title": "Fast growth",
+      "text": "The body grows fast and fills most of the egg. The air cell at the blunt end should be visible, not half the egg."
+    },
+    {
+      "id": "turn",
+      "from": 0.75,
+      "to": 0.88,
+      "title": "Turning toward air",
+      "text": "The head turns toward the air cell and the yolk starts to draw in. Keep turning until the rest before hatch."
+    },
+    {
+      "id": "lock",
+      "from": 0.88,
+      "to": 1.01,
+      "title": "Lockdown and pip",
+      "text": "In the last days the egg is not turned, humidity is higher, and the lid stays shut. The chick pips on its own. Help is rare, and only after the vessels in the shell have dried."
+    }
+  ],
+  "species": [
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "latin": "Gallus gallus domesticus",
+      "group": "poultry",
+      "days": 21,
+      "range": [
+        21,
+        21
+      ],
+      "candling": [
+        7,
+        14
+      ],
+      "lockdown": 18,
+      "nest": false,
+      "care": "Forced-air incubator: about 37.5 C and roughly 45 to 55 percent humidity until lockdown, then about 65 to 70 percent.",
+      "emails": "chicken"
+    },
+    {
+      "id": "duck",
+      "name": "Duck",
+      "latin": "Anas platyrhynchos domesticus",
+      "group": "poultry",
+      "days": 28,
+      "range": [
+        28,
+        28
+      ],
+      "candling": [
+        7,
+        14
+      ],
+      "lockdown": 25,
+      "nest": false,
+      "care": "About 37.5 C. Humidity is usually higher than for chickens, about 55 to 65 percent, and higher at hatch. This is not a Muscovy. Muscovy eggs take about 35 days."
+    },
+    {
+      "id": "muscovy",
+      "name": "Muscovy duck",
+      "latin": "Cairina moschata",
+      "group": "poultry",
+      "days": 35,
+      "range": [
+        34,
+        36
+      ],
+      "candling": [
+        10,
+        25
+      ],
+      "lockdown": 31,
+      "nest": false,
+      "care": "Longer than a Pekin duck: about 35 days, often a window of 34 to 36. About 37.5 C and high humidity. Do not pull the set on day 28."
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "latin": "Anser anser domesticus",
+      "group": "poultry",
+      "days": 30,
+      "range": [
+        28,
+        32
+      ],
+      "candling": [
+        8,
+        21
+      ],
+      "lockdown": 25,
+      "nest": false,
+      "care": "About 37.5 C and high humidity. The egg is large, so air in the incubator must move. The hatch window is wide, 28 to 32 days, so rest starts three days before the early edge."
+    },
+    {
+      "id": "quail",
+      "name": "Quail",
+      "latin": "Coturnix japonica",
+      "group": "poultry",
+      "days": 18,
+      "range": [
+        17,
+        18
+      ],
+      "candling": [
+        7,
+        12
+      ],
+      "lockdown": 14,
+      "nest": false,
+      "care": "About 37.5 C. The eggs are small and dry out fast, so the water pan matters. Hatch is often day 17 or 18."
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "latin": "Meleagris gallopavo",
+      "group": "poultry",
+      "days": 28,
+      "range": [
+        28,
+        28
+      ],
+      "candling": [
+        7,
+        14
+      ],
+      "lockdown": 25,
+      "nest": false,
+      "care": "Close to a chicken setting, but 28 days: about 37.5 C, moderate humidity, lockdown from day 25."
+    },
+    {
+      "id": "peafowl",
+      "name": "Peafowl",
+      "latin": "Pavo cristatus",
+      "group": "poultry",
+      "days": 28,
+      "range": [
+        27,
+        30
+      ],
+      "candling": [
+        10,
+        21
+      ],
+      "lockdown": 25,
+      "nest": false,
+      "care": "About 37.2 to 37.5 C and about 45 to 55 percent humidity until rest, higher at hatch. The shell is thicker than a chicken's. Hatch is often day 28, sometimes between day 27 and day 30.",
+      "emails": "peafowl"
+    },
+    {
+      "id": "guinea",
+      "name": "Guinea fowl",
+      "latin": "Numida meleagris",
+      "group": "poultry",
+      "days": 28,
+      "range": [
+        26,
+        28
+      ],
+      "candling": [
+        8,
+        21
+      ],
+      "lockdown": 23,
+      "nest": false,
+      "care": "About 37.5 C. Guinea fowl often hatch on day 26 to 28, so turning stops from day 23 rather than at the last moment before a round day 28."
+    },
+    {
+      "id": "pheasant",
+      "name": "Pheasant",
+      "latin": "Phasianus colchicus",
+      "group": "poultry",
+      "days": 24,
+      "range": [
+        23,
+        25
+      ],
+      "candling": [
+        8,
+        18
+      ],
+      "lockdown": 20,
+      "nest": false,
+      "care": "About 24 days at 37.5 C. Close to a chicken setting. Watch humidity more carefully in the second half."
+    },
+    {
+      "id": "pigeon",
+      "name": "Pigeon",
+      "latin": "Columba livia",
+      "group": "small",
+      "days": 18,
+      "range": [
+        17,
+        19
+      ],
+      "candling": [],
+      "lockdown": 15,
+      "nest": true,
+      "care": "In nature both parents sit, about 18 days. An incubator can copy a chicken setting, but checks chill the clutch easily."
+    },
+    {
+      "id": "budgie",
+      "name": "Budgerigar",
+      "latin": "Melopsittacus undulatus",
+      "group": "small",
+      "days": 18,
+      "range": [
+        18,
+        18
+      ],
+      "candling": [],
+      "lockdown": 16,
+      "nest": true,
+      "care": "About 18 days, usually under the hen. Hardly open the nest. A draft is more dangerous than skipping the candler."
+    },
+    {
+      "id": "cockatiel",
+      "name": "Cockatiel",
+      "latin": "Nymphicus hollandicus",
+      "group": "small",
+      "days": 20,
+      "range": [
+        18,
+        21
+      ],
+      "candling": [],
+      "lockdown": 15,
+      "nest": true,
+      "care": "Often 18 to 21 days. Chicks in one clutch may not hatch on the same day. Do not take the nest apart for a look."
+    },
+    {
+      "id": "lovebird",
+      "name": "Lovebird",
+      "latin": "Agapornis roseicollis",
+      "group": "small",
+      "days": 23,
+      "range": [
+        22,
+        24
+      ],
+      "candling": [],
+      "lockdown": 19,
+      "nest": true,
+      "care": "About 23 days. The hen sits tight. Look only if she has not come off for a long time and you are genuinely worried."
+    },
+    {
+      "id": "grey",
+      "name": "African grey",
+      "latin": "Psittacus erithacus",
+      "group": "small",
+      "days": 28,
+      "range": [
+        26,
+        30
+      ],
+      "candling": [],
+      "lockdown": 23,
+      "nest": true,
+      "care": "About 28 days, with a wider window. This is not a chicken set. Do not candle the nest on a poultry schedule."
+    },
+    {
+      "id": "canary",
+      "name": "Canary",
+      "latin": "Serinus canaria",
+      "group": "small",
+      "days": 14,
+      "range": [
+        13,
+        14
+      ],
+      "candling": [],
+      "lockdown": 11,
+      "nest": true,
+      "care": "13 to 14 days. The hen feeds the young. In these days, water, food, and quiet are the useful jobs."
+    },
+    {
+      "id": "finch",
+      "name": "Zebra finch",
+      "latin": "Taeniopygia guttata",
+      "group": "small",
+      "days": 14,
+      "range": [
+        12,
+        14
+      ],
+      "candling": [],
+      "lockdown": 10,
+      "nest": true,
+      "care": "About 14 days. The chicks are naked and chill in minutes if the nest is lifted out for a look."
+    }
+  ]
+}

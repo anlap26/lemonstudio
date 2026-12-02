@@ -1,0 +1,153 @@
+{
+  "speciesId": "chicken",
+  "days": 21,
+  "messages": [
+    {
+      "day": 1,
+      "stage": "start",
+      "subject": "Day 1 — life is barely visible",
+      "timeline": "Cells divide and the future chick's axis is laid down.",
+      "body": "This is the first day. The germ disk is only starting to stretch. There is no eye and no beak yet. In a forced-air incubator hold about 37.5 C, eggs on their sides, turner on. Do not open the lid just to look. Heat matters more than a picture. The egg looks unchanged from the outside, and that is normal."
+    },
+    {
+      "day": 2,
+      "stage": "start",
+      "subject": "Day 2 — the heart is only a plan",
+      "timeline": "Blood islands and the heart rudiment. Outside, the egg looks the same.",
+      "body": "By the end of day 2, blood islands and the heart rudiment are forming. The egg looks like yesterday. Check that the turner actually moves the tray, not only clicks. Water is in the pan and not splashing the shell. It is still too early to candle."
+    },
+    {
+      "day": 3,
+      "stage": "heart",
+      "subject": "Day 3 — the heart starts to beat",
+      "timeline": "The heart beats, vessels spread over the yolk, and the amnion gathers.",
+      "body": "The heart begins to contract and vessels spread over the yolk. The amnion, a fluid sac, gathers around the embryo. If you want a light, wait until day 7. Earlier, an empty egg and a live egg are easy to confuse. Do not cool the set with a long open lid."
+    },
+    {
+      "day": 4,
+      "stage": "heart",
+      "subject": "Day 4 — the eyes darken",
+      "timeline": "Eyes begin to pigment and the brain regions separate.",
+      "body": "The eyes start to darken and the brain regions stand out. The embryo is still tiny. Half a degree off for many hours already shifts the schedule, so check the sensor with a second thermometer. Keep turning."
+    },
+    {
+      "day": 5,
+      "stage": "body",
+      "subject": "Day 5 — wing and leg buds",
+      "timeline": "Limb buds appear. Sex is being set, but you cannot see it.",
+      "body": "Wing and leg buds appear. Sex is already being determined in theory, but no home method will show it inside the egg. For a chicken, humidity is usually about 45 to 55 percent unless the air cell later grows huge. Write the morning temperature down."
+    },
+    {
+      "day": 6,
+      "stage": "body",
+      "subject": "Day 6 — the beak is only a hint",
+      "timeline": "The beak is sketched in and the embryo starts to move.",
+      "body": "The beak is hinted, joints appear, and the embryo moves. You will not see those movements without opening the egg, and you should not open it. This is a good day to check humidity and whether the water pan is clean. Leave the turner on."
+    },
+    {
+      "day": 7,
+      "stage": "body",
+      "subject": "Day 7 — first candling",
+      "timeline": "A useful day to candle: a live egg shows a spot and a vessel web.",
+      "body": "Today is the first sensible candling. A live egg shows a dark spot and a web of vessels. An egg that is clear, with no vessels, is usually infertile by now. Mark a doubtful egg in pencil and look again later. Do not throw it out after one glance. Put the tray back into the heat quickly."
+    },
+    {
+      "day": 8,
+      "stage": "body",
+      "subject": "Day 8 — toes and feather tracts",
+      "timeline": "Toes separate and feather tracts are sketched.",
+      "body": "Toes separate and feather tracts appear on the skin. If you candled yesterday, today the eggs want quiet and an even temperature. Do not put the incubator in a window. Afternoon sun, especially in Cyprus, heats the box harder than any plus button."
+    },
+    {
+      "day": 9,
+      "stage": "bird",
+      "subject": "Day 9 — it is recognizably a bird",
+      "timeline": "A large eye, a neck, and a beak. The outline is a bird.",
+      "body": "The embryo looks more like a bird: a large eye, a neck, a beak. On the candler it is darker than three days ago. A blood ring instead of live vessels means development stopped. Remove that egg so it does not spoil the neighbors. Do not cool the live ones for another look."
+    },
+    {
+      "day": 10,
+      "stage": "bird",
+      "subject": "Day 10 — the beak hardens",
+      "timeline": "Beak bones harden and claws appear.",
+      "body": "The beak bones harden and claws appear. Live eggs sometimes feel heavier than clear ones, but weighing in the palm is a poor method. Trust vessels and the calendar. Turning and water stay as they are. Lockdown is still more than a week away."
+    },
+    {
+      "day": 11,
+      "stage": "bird",
+      "subject": "Day 11 — some organs are still outside",
+      "timeline": "The belly wall is not fully closed. For this day, that is normal.",
+      "body": "Some organs still lie outside the body cavity. On day 11 that is ordinary, not a reason to help. Keep turning. If the turner stopped overnight, fix it today. Do not leave it until hatch."
+    },
+    {
+      "day": 12,
+      "stage": "bird",
+      "subject": "Day 12 — first down",
+      "timeline": "Toes are formed and down appears along the back. The air cell shows.",
+      "body": "Toes are formed and the first down appears along the back. The air cell at the blunt end is visible. It should be there, but not a third of the egg. A huge cell means the air was dry. Add water surface if the cell is racing ahead, and do not pour water on the shell."
+    },
+    {
+      "day": 13,
+      "stage": "grow",
+      "subject": "Day 13 — scales and down",
+      "timeline": "Leg scales appear, the body covers in down, and the embryo is large.",
+      "body": "Scales appear on the legs and the body dresses in down. The embryo fills more than half the egg. In a hot room the incubator can overheat even on a correct setting. It wants shade and air around the case, not a blanket."
+    },
+    {
+      "day": 14,
+      "stage": "grow",
+      "subject": "Day 14 — second candling",
+      "timeline": "Second look: movement, a large head, and a readable air cell.",
+      "body": "Today is the second candling. The head is large. If you rock the egg gently in the palm you often see movement. The clear blunt end is the air cell. Remove a cracked or foul egg. It can burst and soak the tray. Pencil marks from day 7 earn their keep."
+    },
+    {
+      "day": 15,
+      "stage": "grow",
+      "subject": "Day 15 — the gut draws in",
+      "timeline": "The intestine draws into the body and movement is strong.",
+      "body": "The intestine draws into the body cavity. Movement is strong. Do not hand-turn the set another hundred times. A working automatic turner, several times a day, is enough. An odd number of turns helps the egg not to land in the same pose."
+    },
+    {
+      "day": 16,
+      "stage": "grow",
+      "subject": "Day 16 — the white is nearly gone",
+      "timeline": "Down covers the body, the white is nearly used, and the turn toward the cell is close.",
+      "body": "Down covers the body and the white is almost used up. The embryo is preparing to face the air cell. Check the water pan. Dry air in the coming days kills a chick that is already large. The turner still runs."
+    },
+    {
+      "day": 17,
+      "stage": "turn",
+      "subject": "Day 17 — beak toward the air cell",
+      "timeline": "The head turns to the blunt end and the beak tucks under the right wing.",
+      "body": "The head turns to the blunt end and the beak tucks under the right wing. That is how the chick prepares to breathe with lungs. Do not switch turning off yet. For a chicken, lockdown is day 18. Another look now mostly cools the egg."
+    },
+    {
+      "day": 18,
+      "stage": "lock",
+      "subject": "Day 18 — lockdown",
+      "timeline": "Turning stops, humidity rises, and the lid stays shut.",
+      "body": "Lockdown. Turn the turner off. Lay eggs flat, or with the blunt end slightly up. Raise humidity to about 65 to 70 percent. After this, leave the lid shut. Every peek dries the membranes and the chick sticks. Top up the water before you close the lid for real."
+    },
+    {
+      "day": 19,
+      "stage": "lock",
+      "subject": "Day 19 — the yolk draws into the belly",
+      "timeline": "The yolk sac draws in. You may hear a peep. Do not pick the shell.",
+      "body": "The yolk sac starts to enter the belly. You may hear a peep before a clear pip. Do not chip the shell. Hours can pass between the voice and the exit, and an early hole dries the chick. If the hygrometer says it is very dry, add water fast and shut the lid."
+    },
+    {
+      "day": 20,
+      "stage": "lock",
+      "subject": "Day 20 — pip",
+      "timeline": "Many chicks break the shell and switch to lung breathing.",
+      "body": "Many eggs pip today and the chicks start breathing with their lungs. From a small hole to a cap can take a few hours or nearly a day. Do not lift each dry chick out every ten minutes if that means opening the door on everyone still inside. Quiet and humidity beat an audience."
+    },
+    {
+      "day": 21,
+      "stage": "lock",
+      "subject": "Day 21 — typical hatch",
+      "timeline": "A healthy chick walks the shell open in a circle. Let it dry.",
+      "body": "This is the typical hatch day. A healthy chick breaks the shell in a circle and comes out. Let it dry in the incubator's warmth until it is fluffy. If the next day has no pip at all, review temperature and humidity afterward. Do not open the whole set. For the first day after hatch the chick finishes the yolk. It needs warmth, water in a shallow drinker, and a starter, not bread and milk."
+    }
+  ]
+}
