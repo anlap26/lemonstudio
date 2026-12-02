@@ -1,9 +1,9 @@
 import { foodById, pickResult, searchFoods } from "/js/food-model.js";
 
 const VERDICT = {
-  safe: "Можно",
-  limit: "Только немного",
-  dangerous: "Нельзя"
+  safe: "OK to feed",
+  limit: "Only a little",
+  dangerous: "Do not feed"
 };
 
 const form = document.querySelector("#food-form");
@@ -21,11 +21,11 @@ function escapeHtml(value) {
 
 function renderFood(food) {
   const link = food.article
-    ? `<p><a href="${escapeHtml(food.article)}">Подробнее на сайте</a></p>`
+    ? `<p><a href="${escapeHtml(food.article)}">Read more</a></p>`
     : "";
   result.innerHTML = `
     <div class="verdict verdict-${escapeHtml(food.verdict)}">
-      <p class="verdict-label">${VERDICT[food.verdict] || "Смотрите пояснение"}</p>
+      <p class="verdict-label">${VERDICT[food.verdict] || "See the note"}</p>
       <h3>${escapeHtml(food.title)}</h3>
       <p>${escapeHtml(food.summary)}</p>
       <p>${escapeHtml(food.details)}</p>
@@ -40,9 +40,9 @@ function renderMany(items) {
     </button></li>`).join("");
   result.innerHTML = `
     <div class="verdict">
-      <p class="verdict-label">Уточните</p>
-      <h3>Под это подходит несколько продуктов</h3>
-      <p>У варёного и сырого, у скорлупы и целого яйца ответы разные. Выберите точнее.</p>
+      <p class="verdict-label">Which one?</p>
+      <h3>More than one food matches</h3>
+      <p>Boiled and raw are different answers, and so are shell and a whole egg. Pick the closer one.</p>
       <ul class="choices">${buttons}</ul>
     </div>`;
 }
@@ -50,9 +50,9 @@ function renderMany(items) {
 function renderEmpty() {
   result.innerHTML = `
     <div class="verdict verdict-limit">
-      <p class="verdict-label">Нет в списке</p>
-      <h3>Это не значит, что можно</h3>
-      <p>В картотеке нет такого продукта. Незнакомое лучше не класть в кормушку, пока не сверите его со <a href="/voprosy/opasnaya-eda/">списком опасной еды</a>. Ядовитые растения и плесень туда тоже входят.</p>
+      <p class="verdict-label">Not in the list</p>
+      <h3>That is not a yes</h3>
+      <p>This food is not in the file. Do not put an unknown item in the feeder until you have checked it against the <a href="/guides/foods-toxic-to-birds/">list of toxic foods</a>. Poisonous plants and mold are on that list too.</p>
     </div>`;
 }
 
@@ -83,7 +83,7 @@ async function init() {
     event.preventDefault();
     const query = input.value.trim();
     if (!query) {
-      result.innerHTML = `<p class="note">Напишите продукт: яйцо, лук, одуванчик, шоколад.</p>`;
+      result.innerHTML = `<p class="note">Type a food: egg, onion, dandelion, chocolate.</p>`;
       return;
     }
     remember(query);

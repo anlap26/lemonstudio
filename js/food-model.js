@@ -1,14 +1,12 @@
 const STOP = new Set([
-  "можно", "ли", "давать", "дать", "птицам", "птице", "птица", "курам", "курицам",
-  "павлинам", "павлину", "цыплятам", "цыпленку", "это", "есть", "кушать", "кормить",
-  "корм", "еду", "еда", "им", "их", "мой", "моя", "мои", "птичка", "птичке"
+  "can", "a", "an", "the", "my", "our", "bird", "birds", "eat", "feed", "feeding",
+  "give", "to", "for", "is", "it", "safe", "chicken", "chickens", "peacock", "peafowl"
 ]);
 
 export function normalize(value) {
   return String(value || "")
     .toLowerCase()
-    .replace(/ё/g, "е")
-    .replace(/[^a-zа-я0-9\s-]/gi, " ")
+    .replace(/[^a-z0-9\s-]/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
 }

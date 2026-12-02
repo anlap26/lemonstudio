@@ -11,19 +11,19 @@ export function mountSubscribe(form, status, payloadBuilder) {
     const data = new FormData(form);
     if (String(data.get("website_url") || "").trim()) {
       status.className = "status-ok";
-      status.textContent = "Спасибо. Если адрес верный, письма пойдут после подключения рассылки.";
+      status.textContent = "Thanks. Once the mailing list is connected, a real address can receive the letters.";
       return;
     }
     const email = String(data.get("email") || "").trim();
     if (!validEmail(email)) {
       status.className = "status-warn";
-      status.textContent = "Нужна настоящая почта, иначе дневные письма некуда слать.";
+      status.textContent = "Use a real email address, or the daily letters have nowhere to go.";
       return;
     }
     const payload = payloadBuilder();
     if (!payload) {
       status.className = "status-warn";
-      status.textContent = "Сначала посчитайте срок — письма привязаны к виду и дате закладки.";
+      status.textContent = "Run the calculator first. The letters follow the species and the set date.";
       return;
     }
     payload.email = email;
@@ -31,7 +31,7 @@ export function mountSubscribe(form, status, payloadBuilder) {
     const endpoint = (config.mailing.endpoint || "").trim();
     if (!endpoint) {
       status.className = "status-warn";
-      status.textContent = "Рассылка ещё не подключена: в js/config.js пустой адрес сервиса, поэтому почта никуда не ушла. Дата и лента дней выше уже ваши. Когда впишете вебхук Formspree, Brevo, MailerLite или Google Apps Script, эта же форма начнёт отправлять подписку. Тексты писем лежат в data/emails/.";
+      status.textContent = "The mailing list is not connected yet: js/config.js has an empty service address, so this email was not sent. The date and the day list above are already yours. When you add a Formspree, Brevo, MailerLite, or Google Apps Script webhook, this same form will subscribe people. The letter text lives in data/emails/.";
       return;
     }
     const button = form.querySelector("button[type=submit]");
@@ -48,15 +48,15 @@ export function mountSubscribe(form, status, payloadBuilder) {
       });
       if (!response.ok) {
         status.className = "status-warn";
-        status.textContent = `Сервис ответил ошибкой ${response.status}. Проверьте адрес в js/config.js. Расчёт на странице сохранён, почта могла не записаться.`;
+        status.textContent = `The service returned an error (${response.status}). Check the address in js/config.js. The calculation on this page is still here. The address may not have been saved.`;
         return;
       }
       status.className = "status-ok";
-      status.textContent = "Адрес ушёл в рассылку вместе с видом и датой закладки. Сама страница письма не рассылает: это делает подключённый сервис.";
+      status.textContent = "The address went to the mailing service with the species and the set date. This page does not send the letters itself. The connected service does.";
       form.reset();
     } catch {
       status.className = "status-warn";
-      status.textContent = "Не удалось достучаться до сервиса рассылки. Проверьте адрес и что он разрешает запросы с этого сайта. Данные формы на сервер ПавХен не сохраняются.";
+      status.textContent = "The mailing service could not be reached. Check the address and that it allows requests from this site. PavaHen does not store the form on its own server.";
     } finally {
       if (button) button.disabled = false;
     }

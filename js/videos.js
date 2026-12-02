@@ -9,6 +9,7 @@ function desktopBlur() {
 }
 
 function applyPoster(stack, slot) {
+  if (stack.querySelector(".poster-still")) return;
   const fallback = stack.querySelector(".media-fallback");
   if (!fallback || !slot || !slot.poster) return;
   const image = new Image();
@@ -17,6 +18,7 @@ function applyPoster(stack, slot) {
     fallback.style.backgroundSize = "cover";
     fallback.style.backgroundPosition = "center";
   };
+  image.decoding = "async";
   image.src = slot.poster;
 }
 
@@ -28,7 +30,7 @@ function makeVideo(className) {
   video.playsInline = true;
   video.setAttribute("muted", "");
   video.setAttribute("playsinline", "");
-  video.preload = "auto";
+  video.preload = "none";
   video.setAttribute("aria-hidden", "true");
   video.tabIndex = -1;
   video.disablePictureInPicture = true;
@@ -174,6 +176,8 @@ export async function mountVideos() {
     if (!slots.length) return;
     applyPoster(stack, slots[0]);
     if (still) return;
-    playGroup(stack, slots, withBlur);
+    const start = () => playGroup(stack, slots, withBlur);
+    if ("requestIdleCallback" in window) window.requestIdleCallback(start, { timeout: 1500 });
+    else window.setTimeout(start, 600);
   });
 }

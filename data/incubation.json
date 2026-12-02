@@ -4,56 +4,56 @@
       "id": "start",
       "from": 0,
       "to": 0.08,
-      "title": "Старт",
-      "text": "Зародышевый диск делится, намечается ось тела. Сейчас важны стабильное тепло и поворот, а не просвечивание."
+      "title": "Start",
+      "text": "The germ disk divides and the body axis is laid down. Steady heat and turning matter now. Candling does not."
     },
     {
       "id": "heart",
       "from": 0.08,
       "to": 0.18,
-      "title": "Сердце и сосуды",
-      "text": "Появляются кровяные сосуды, сердце начинает биться. Долго держать крышку открытой нельзя: яйцо остывает."
+      "title": "Heart and vessels",
+      "text": "Blood vessels appear and the heart begins to beat. Do not leave the lid open. The egg cools."
     },
     {
       "id": "body",
       "from": 0.18,
       "to": 0.35,
-      "title": "Тело проявляется",
-      "text": "Закладываются глаза, клюв и конечности. Зародыш ещё маленький, на овоскопе его легко принять за пустое яйцо, если поторопиться."
+      "title": "Body takes shape",
+      "text": "Eyes, beak, and limbs are forming. The embryo is still small. Candle too early and a live egg looks empty."
     },
     {
       "id": "bird",
       "from": 0.35,
       "to": 0.55,
-      "title": "Уже похоже на птицу",
-      "text": "Силуэт уже птичий: крупный глаз, шея, зачатки перьев. Живое яйцо темнеет от центра, сосуды расходятся паутиной."
+      "title": "Looks like a bird",
+      "text": "The outline is birdlike: a large eye, a neck, feather germs. A live egg darkens from the center and vessels spread like a web."
     },
     {
       "id": "grow",
       "from": 0.55,
       "to": 0.75,
-      "title": "Быстрый рост",
-      "text": "Тело быстро растёт и занимает большую часть яйца. Воздушная камера в тупом конце должна быть видна, но не на пол-яйца."
+      "title": "Fast growth",
+      "text": "The body grows fast and fills most of the egg. The air cell at the blunt end should be visible, not half the egg."
     },
     {
       "id": "turn",
       "from": 0.75,
       "to": 0.88,
-      "title": "Поворот к воздуху",
-      "text": "Голова поворачивается к воздушной камере, желток начинает втягиваться. Поворот ещё нужен, пока не наступил покой перед выводом."
+      "title": "Turning toward air",
+      "text": "The head turns toward the air cell and the yolk starts to draw in. Keep turning until the rest before hatch."
     },
     {
       "id": "lock",
       "from": 0.88,
       "to": 1.01,
-      "title": "Локдаун и наклёв",
-      "text": "Последние дни яйцо не крутят, влажность выше, крышку лишний раз не открывают. Птенец наклёвывается сам. Помощь нужна редко и только когда сосуды в скорлупе уже запустели."
+      "title": "Lockdown and pip",
+      "text": "In the last days the egg is not turned, humidity is higher, and the lid stays shut. The chick pips on its own. Help is rare, and only after the vessels in the shell have dried."
     }
   ],
   "species": [
     {
       "id": "chicken",
-      "name": "Курица",
+      "name": "Chicken",
       "latin": "Gallus gallus domesticus",
       "group": "poultry",
       "days": 21,
@@ -67,12 +67,12 @@
       ],
       "lockdown": 18,
       "nest": false,
-      "care": "Инкубатор с вентилятором: около 37,5 °C и влажность примерно 45–55 % до локдауна, затем около 65–70 %.",
+      "care": "Forced-air incubator: about 37.5 C and roughly 45 to 55 percent humidity until lockdown, then about 65 to 70 percent.",
       "emails": "chicken"
     },
     {
       "id": "duck",
-      "name": "Утка",
+      "name": "Duck",
       "latin": "Anas platyrhynchos domesticus",
       "group": "poultry",
       "days": 28,
@@ -86,11 +86,11 @@
       ],
       "lockdown": 25,
       "nest": false,
-      "care": "Около 37,5 °C. Влажность обычно выше, чем у курицы, примерно 55–65 %, на выводе ещё выше. Утиные яйца во второй половине иногда слегка орошают, если воздух очень сухой. Это не мускусная утка: у индоутки срок около 35 суток."
+      "care": "About 37.5 C. Humidity is usually higher than for chickens, about 55 to 65 percent, and higher at hatch. This is not a Muscovy. Muscovy eggs take about 35 days."
     },
     {
       "id": "muscovy",
-      "name": "Мускусная утка",
+      "name": "Muscovy duck",
       "latin": "Cairina moschata",
       "group": "poultry",
       "days": 35,
@@ -104,11 +104,11 @@
       ],
       "lockdown": 31,
       "nest": false,
-      "care": "Срок длиннее, чем у пекинской утки: около 35 суток, окно часто 34–36. Температура около 37,5 °C, влажность высокая. Не снимайте закладку на 28-й день."
+      "care": "Longer than a Pekin duck: about 35 days, often a window of 34 to 36. About 37.5 C and high humidity. Do not pull the set on day 28."
     },
     {
       "id": "goose",
-      "name": "Гусь",
+      "name": "Goose",
       "latin": "Anser anser domesticus",
       "group": "poultry",
       "days": 30,
@@ -122,11 +122,11 @@
       ],
       "lockdown": 25,
       "nest": false,
-      "care": "Около 37,5 °C и высокая влажность. Яйцо крупное, воздуху в инкубаторе нельзя застаиваться. Окно вывода широкое: 28–32 суток, поэтому покой начинают за три дня до раннего края."
+      "care": "About 37.5 C and high humidity. The egg is large, so air in the incubator must move. The hatch window is wide, 28 to 32 days, so rest starts three days before the early edge."
     },
     {
       "id": "quail",
-      "name": "Перепел",
+      "name": "Quail",
       "latin": "Coturnix japonica",
       "group": "poultry",
       "days": 18,
@@ -140,11 +140,11 @@
       ],
       "lockdown": 14,
       "nest": false,
-      "care": "Около 37,5 °C. Яйца мелкие и быстро пересыхают, вода в поддоне обязательна. Вывод часто на 17–18 сутки."
+      "care": "About 37.5 C. The eggs are small and dry out fast, so the water pan matters. Hatch is often day 17 or 18."
     },
     {
       "id": "turkey",
-      "name": "Индейка",
+      "name": "Turkey",
       "latin": "Meleagris gallopavo",
       "group": "poultry",
       "days": 28,
@@ -158,11 +158,11 @@
       ],
       "lockdown": 25,
       "nest": false,
-      "care": "Режим близкий к куриному, срок 28 суток: около 37,5 °C, умеренная влажность, локдаун с 25-го дня."
+      "care": "Close to a chicken setting, but 28 days: about 37.5 C, moderate humidity, lockdown from day 25."
     },
     {
       "id": "peafowl",
-      "name": "Павлин",
+      "name": "Peafowl",
       "latin": "Pavo cristatus",
       "group": "poultry",
       "days": 28,
@@ -176,12 +176,12 @@
       ],
       "lockdown": 25,
       "nest": false,
-      "care": "Около 37,2–37,5 °C и влажность около 45–55 % до покоя, на выводе выше. Скорлупа плотнее куриной. Вывод чаще на 28-е сутки, иногда между 27 и 30.",
+      "care": "About 37.2 to 37.5 C and about 45 to 55 percent humidity until rest, higher at hatch. The shell is thicker than a chicken's. Hatch is often day 28, sometimes between day 27 and day 30.",
       "emails": "peafowl"
     },
     {
       "id": "guinea",
-      "name": "Цесарка",
+      "name": "Guinea fowl",
       "latin": "Numida meleagris",
       "group": "poultry",
       "days": 28,
@@ -195,11 +195,11 @@
       ],
       "lockdown": 23,
       "nest": false,
-      "care": "Около 37,5 °C. Цесарки часто выходят уже на 26–28 сутки, поэтому поворот останавливают с 23-го дня, а не в последний момент перед «круглой» датой 28."
+      "care": "About 37.5 C. Guinea fowl often hatch on day 26 to 28, so turning stops from day 23 rather than at the last moment before a round day 28."
     },
     {
       "id": "pheasant",
-      "name": "Фазан",
+      "name": "Pheasant",
       "latin": "Phasianus colchicus",
       "group": "poultry",
       "days": 24,
@@ -213,11 +213,11 @@
       ],
       "lockdown": 20,
       "nest": false,
-      "care": "Около 24 суток при 37,5 °C. Режим близкий к куриному, за влажностью во второй половине следят внимательнее."
+      "care": "About 24 days at 37.5 C. Close to a chicken setting. Watch humidity more carefully in the second half."
     },
     {
       "id": "pigeon",
-      "name": "Голубь",
+      "name": "Pigeon",
       "latin": "Columba livia",
       "group": "small",
       "days": 18,
@@ -228,11 +228,11 @@
       "candling": [],
       "lockdown": 15,
       "nest": true,
-      "care": "В природе сидят оба родителя, около 18 суток. В инкубаторе режим близкий к куриному, но кладку легко застудить проверками."
+      "care": "In nature both parents sit, about 18 days. An incubator can copy a chicken setting, but checks chill the clutch easily."
     },
     {
       "id": "budgie",
-      "name": "Волнистый попугай",
+      "name": "Budgerigar",
       "latin": "Melopsittacus undulatus",
       "group": "small",
       "days": 18,
@@ -243,11 +243,11 @@
       "candling": [],
       "lockdown": 16,
       "nest": true,
-      "care": "Около 18 суток, обычно под самкой. Гнездо почти не открывают: сквозняк опаснее, чем отсутствие овоскопа."
+      "care": "About 18 days, usually under the hen. Hardly open the nest. A draft is more dangerous than skipping the candler."
     },
     {
       "id": "cockatiel",
-      "name": "Корелла",
+      "name": "Cockatiel",
       "latin": "Nymphicus hollandicus",
       "group": "small",
       "days": 20,
@@ -258,11 +258,11 @@
       "candling": [],
       "lockdown": 15,
       "nest": true,
-      "care": "Чаще 18–21 сутки. Птенцы одной кладки могут выйти не в один день. Гнездо лишний раз не разбирают."
+      "care": "Often 18 to 21 days. Chicks in one clutch may not hatch on the same day. Do not take the nest apart for a look."
     },
     {
       "id": "lovebird",
-      "name": "Неразлучник",
+      "name": "Lovebird",
       "latin": "Agapornis roseicollis",
       "group": "small",
       "days": 23,
@@ -273,11 +273,11 @@
       "candling": [],
       "lockdown": 19,
       "nest": true,
-      "care": "Около 23 суток. Самка сидит плотно. Заглядывать имеет смысл, только если птица давно не выходит и вы всерьёз беспокоитесь."
+      "care": "About 23 days. The hen sits tight. Look only if she has not come off for a long time and you are genuinely worried."
     },
     {
       "id": "grey",
-      "name": "Жако",
+      "name": "African grey",
       "latin": "Psittacus erithacus",
       "group": "small",
       "days": 28,
@@ -288,11 +288,11 @@
       "candling": [],
       "lockdown": 23,
       "nest": true,
-      "care": "Около 28 суток, окно шире. Это не куриная закладка: тревожить гнездо по графику овоскопии не нужно."
+      "care": "About 28 days, with a wider window. This is not a chicken set. Do not candle the nest on a poultry schedule."
     },
     {
       "id": "canary",
-      "name": "Канарейка",
+      "name": "Canary",
       "latin": "Serinus canaria",
       "group": "small",
       "days": 14,
@@ -303,11 +303,11 @@
       "candling": [],
       "lockdown": 11,
       "nest": true,
-      "care": "13–14 суток. Самка кормит сама. В эти дни человеку лучше ограничиться водой, кормом и тишиной."
+      "care": "13 to 14 days. The hen feeds the young. In these days, water, food, and quiet are the useful jobs."
     },
     {
       "id": "finch",
-      "name": "Зебровая амадина",
+      "name": "Zebra finch",
       "latin": "Taeniopygia guttata",
       "group": "small",
       "days": 14,
@@ -318,7 +318,7 @@
       "candling": [],
       "lockdown": 10,
       "nest": true,
-      "care": "Около 14 суток. Птенцы голые и стынут за минуты, если вынуть гнездо «просто посмотреть»."
+      "care": "About 14 days. The chicks are naked and chill in minutes if the nest is lifted out for a look."
     }
   ]
 }

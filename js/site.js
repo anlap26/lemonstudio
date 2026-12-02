@@ -54,20 +54,20 @@ function setupShare() {
   document.querySelectorAll("[data-share]").forEach((button) => {
     const status = button.parentElement.querySelector("[data-share-status]");
     button.addEventListener("click", async () => {
-      const payload = { title: document.title, text: "ПавХен — птичий двор на Кипре", url: location.href };
+      const payload = { title: document.title, text: "PavaHen — a bird yard in Cyprus", url: location.href };
       try {
         if (navigator.share) {
           await navigator.share(payload);
-          if (status) status.textContent = "Окно «поделиться» открыто.";
+          if (status) status.textContent = "Share sheet opened.";
           return;
         }
         await copyText(location.href);
-        if (status) status.textContent = "Ссылка скопирована. Можно вставить её в сообщение.";
+        if (status) status.textContent = "Link copied. Paste it into a message.";
       } catch (error) {
         if (error && error.name === "AbortError") return;
         try {
           await copyText(location.href);
-          if (status) status.textContent = "Ссылка скопирована. Можно вставить её в сообщение.";
+          if (status) status.textContent = "Link copied. Paste it into a message.";
         } catch {
           if (status) status.textContent = location.href;
         }

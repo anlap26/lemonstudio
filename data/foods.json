@@ -1,852 +1,805 @@
 [
   {
     "id": "chocolate",
-    "title": "Шоколад и какао",
+    "title": "Chocolate and cocoa",
     "aliases": [
-      "шоколад",
-      "какао",
-      "нутелла",
-      "нуттелла",
-      "какао-порошок",
-      "шоколадный торт"
+      "chocolate",
+      "cocoa",
+      "cacao",
+      "nutella"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Теобромин и кофеин для птиц ядовиты, а «совсем маленький кусочек» для перепела или волнистика уже может быть большой дозой.",
-    "details": "Шоколад, какао, шоколадные пасты и выпечка с ними не относятся к еде птиц. Тёмное какао опаснее молочного шоколада, но запрет один на все виды. Симптомы отравления бывают от возбуждения и рвоты до судорог. Если птица уже съела шоколад, уберите остатки и покажите её врачу, не поите молоком «для нейтрализации».",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Theobromine and caffeine are poisonous to birds, and a small piece is a large dose for a quail or a budgie.",
+    "details": "Chocolate, cocoa, chocolate spreads, and cake made with them are not bird food. Dark chocolate is worse than milk chocolate, but the rule is the same for both. Signs can run from agitation to seizures. If a bird already ate some, remove the rest and see a vet. Do not pour milk in as an antidote.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "avocado",
-    "title": "Авокадо",
+    "title": "Avocado",
     "aliases": [
-      "авокадо",
-      "авокадо мякоть",
-      "гуакамоле"
+      "avocado",
+      "guacamole"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. В авокадо есть персин, от него страдают сердце и дыхание у многих птиц.",
-    "details": "Не дают ни мякоть, ни кожуру, ни косточку, ни гуакамоле с солью и луком. Опасность описана и у попугаев, и у домашней птицы. Это не тот случай, где «курам можно чуть-чуть».",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Avocado contains persin, which can damage the heart and breathing of many birds.",
+    "details": "Do not offer flesh, skin, pit, or guacamole. The risk is described in parrots and in poultry. This is not a food where chickens get a pass.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "onion",
-    "title": "Лук",
+    "title": "Onion",
     "aliases": [
-      "лук",
-      "лук репчатый",
-      "зеленый лук",
-      "зелёный лук",
-      "лук-порей",
-      "порей",
-      "шнитт",
-      "черемша"
+      "onion",
+      "green onion",
+      "scallion",
+      "leek",
+      "chives"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Луковые повреждают красные клетки крови, особенно если птица ест их не один раз.",
-    "details": "Сюда относятся репчатый лук, зелёное перо, порей и шнитт-лук, в том числе варёные и сушёные в супе. «Лук в каше, он уже не острый» — не отменяет тиосульфаты. Не скармливайте остатки супа и жаркого.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Onions damage red blood cells, especially when a bird eats them more than once.",
+    "details": "That includes bulb onion, green tops, leeks, and chives, raw or cooked, and onion powder in soup. Leftover stew is not a treat.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "garlic",
-    "title": "Чеснок",
+    "title": "Garlic",
     "aliases": [
-      "чеснок",
-      "чесночный",
-      "стрелки чеснока"
+      "garlic",
+      "garlic powder"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Чеснок из той же опасной компании, что и лук.",
-    "details": "Сырой, варёный, сушёный и чесночный порошок в приправах птицам не дают. Народные схемы «чеснок от глистов в воду» для кур и павлинов лучше не повторять: пользу не доказали, а вред луковых для крови известен.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Garlic sits in the same group as onion.",
+    "details": "Raw, cooked, dried, and powdered garlic do not belong in a bird's bowl. Home remedies that put garlic in the water are not worth the blood-cell risk.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "alcohol",
-    "title": "Алкоголь",
+    "title": "Alcohol",
     "aliases": [
-      "алкоголь",
-      "вино",
-      "пиво",
-      "водка",
-      "коньяк",
-      "спирт"
+      "alcohol",
+      "beer",
+      "wine",
+      "liquor"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Птица мелкая, печень не рассчитана на спирт, опьянение быстро становится отравлением.",
-    "details": "Не доливайте пиво «для аппетита» и не оставляйте бокалы там, где ходит павлин. Сюда же сладкие настойки и прокисшее вино.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. A bird is small, and alcohol becomes poisoning quickly.",
+    "details": "Do not add beer for appetite, and do not leave glasses where a peacock walks.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "caffeine",
-    "title": "Кофе и крепкий чай",
+    "title": "Coffee and strong tea",
     "aliases": [
-      "кофе",
-      "кофеин",
-      "чай",
-      "черный чай",
-      "зелёный чай",
-      "энергетик",
-      "кола"
+      "coffee",
+      "caffeine",
+      "tea",
+      "energy drink",
+      "cola"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Кофеин бьёт по сердцу и нервной системе, птицам его не разбавляют «до слабого».",
-    "details": "Кофе, крепкий чай, энергетики и кола — не напитки для поилки. Поилка с чистой водой должна стоять отдельно. Заварка «для цвета воды» тоже не нужна.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Caffeine hits the heart and nervous system. Watering it down does not make it bird-safe.",
+    "details": "Coffee, strong tea, energy drinks, and cola are not drinks for a waterer. Keep plain water in its own container.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "raw-bean",
-    "title": "Сырая фасоль и сырые бобы",
+    "title": "Raw beans",
     "aliases": [
-      "сырая фасоль",
-      "сырые бобы",
-      "красная фасоль сырая",
-      "фасоль сухая",
-      "сырая чечевица",
-      "фасоль"
+      "raw beans",
+      "dry beans",
+      "kidney beans",
+      "uncooked beans",
+      "beans"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя, пока они не проварены. В сырой фасоли лектины, от которых бывает тяжёлое отравление.",
-    "details": "Сухие и замоченные, но не кипевшие бобы, красная фасоль и стручковая фасоль «прямо с грядки пачкой» не корм. Достаточно проваренная без соли фасоль — уже другая карточка, «Фасоль варёная». Проращивать для корма можно зерно злаков, а не сырую фасоль.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed until they have been boiled. Raw beans contain lectins that can cause severe poisoning.",
+    "details": "Dry or merely soaked beans, especially red kidney beans, are not feed. Fully boiled unsalted beans are a different card. Do not sprout raw beans as feed.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "cooked-bean",
-    "title": "Фасоль варёная",
+    "title": "Boiled beans",
     "aliases": [
-      "фасоль варёная",
-      "вареная фасоль",
-      "бобы варёные",
-      "чечевица варёная",
-      "фасоль"
+      "boiled beans",
+      "cooked beans",
+      "cooked lentils",
+      "beans"
     ],
     "verdict": "limit",
-    "summary": "Можно немного, только если бобы варились до мягкости и без соли.",
-    "details": "Это белковая добавка, не основа рациона. Не доварили — смотрите карточку сырой фасоли, она опасна. Соль, бульон и копчёности из того же супа в миску не попадают.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "A little is fine if the beans were boiled soft and salted nothing.",
+    "details": "This is a protein extra, not the base of the diet. Undercooked beans go back to the raw-bean card. Broth, salt, and bacon stay on the human plate.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "green-potato",
-    "title": "Зелёный и проросший картофель",
+    "title": "Green or sprouted potato",
     "aliases": [
-      "зеленый картофель",
-      "зелёный картофель",
-      "проросший картофель",
-      "ростки картофеля",
-      "картофельная ботва",
-      "глазки картофеля",
-      "сырой картофель",
-      "картофель",
-      "картошка"
+      "green potato",
+      "sprouted potato",
+      "potato sprouts",
+      "potato leaves",
+      "raw potato",
+      "potato"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Соланин в зелёной кожуре, ростках и ботве ядовит.",
-    "details": "Сырой картофель, позеленевшие клубни, «глазки» и картофельная ботва птицам не дают. Обычный варёный картофель без зелени — отдельная карточка и только в небольшом количестве.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Solanine in green skin, sprouts, and leaves is poisonous.",
+    "details": "Raw potatoes, green tubers, eyes, and potato tops are out. Ordinary boiled potato with no green is a separate, limited food.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "boiled-potato",
-    "title": "Картофель варёный",
+    "title": "Boiled potato",
     "aliases": [
-      "картофель варёный",
-      "вареный картофель",
-      "картошка варёная",
-      "пюре без соли",
-      "картофель",
-      "картошка"
+      "boiled potato",
+      "cooked potato",
+      "mashed potato",
+      "potato"
     ],
     "verdict": "limit",
-    "summary": "Немного можно, если клубень не зелёный, сварен и остыл, без соли и масла.",
-    "details": "Это пустые углеводы. Пюре с маслом, солью и луком уже нельзя. Кожуру с зелёными пятнами выбрасывают, а не «отдают курам».",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "A little is fine if the tuber was not green, was boiled, and has no salt or butter.",
+    "details": "It is mostly starch. Mashed potato with butter, salt, and onion is a no. Green peel goes in the bin, not to the birds.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "pits",
-    "title": "Косточки и ядовитые семечки",
+    "title": "Fruit pits and apple seeds",
     "aliases": [
-      "косточки",
-      "косточка абрикоса",
-      "косточки вишни",
-      "косточки черешни",
-      "косточки персика",
-      "косточки сливы",
-      "семечки яблока",
-      "яблочные семечки",
-      "горький миндаль",
-      "миндаль"
+      "pits",
+      "cherry pit",
+      "apricot pit",
+      "peach pit",
+      "plum pit",
+      "apple seeds",
+      "bitter almond"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. В косточках абрикоса, вишни, персика, сливы и в семечках яблока есть вещества, из которых получается цианид.",
-    "details": "Мякоть яблока или сливы без косточки — не то же самое, что разгрызенная косточка. Горький миндаль тоже не угощение. Сладкий миндаль птицам всё равно не нужен: жирно и легко подавиться.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Pits of apricot, cherry, peach, and plum, and apple seeds, can release cyanide.",
+    "details": "Apple or plum flesh without the pit is not the same as a cracked pit. Bitter almond is not a treat. Sweet almond is still fatty and easy to choke on.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "xylitol",
-    "title": "Ксилит",
+    "title": "Xylitol",
     "aliases": [
-      "ксилит",
-      "жвачка",
-      "жевательная резинка",
-      "сахарный спирт"
+      "xylitol",
+      "gum",
+      "sugar-free gum"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Ксилит, которым подслащивают жвачку и «полезные» конфеты, для многих животных тяжёлый яд.",
-    "details": "Жвачка опасна дважды: подсластитель и липкая масса, которой можно подавиться. Конфеты без сахара не становятся безопасными от того, что на них написано «без сахара».",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Xylitol, used in sugar-free gum and candy, is a serious poison for many animals.",
+    "details": "Gum is a double problem: the sweetener, and a sticky mass that can block the throat. Sugar-free does not mean safe.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "mold",
-    "title": "Плесень и испорченный корм",
+    "title": "Mold and spoiled feed",
     "aliases": [
-      "плесень",
-      "плесневелый",
-      "испорченный корм",
-      "прокисшее",
-      "тухлый",
-      "запах аммиака",
-      "мокрый комбикорм"
+      "mold",
+      "mould",
+      "moldy",
+      "spoiled feed",
+      "rotten"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Плесень даёт микотоксины, а прокисший корм — бактерий. Птицы не «санитары помойки».",
-    "details": "Заплесневелый хлеб, серый комбикорм, скользкая зелень и пахнущее мясо выбрасывают. Сушка на солнце не лечит яд, который плесень уже выделила. Кормушку после такого моют.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Mold makes mycotoxins, and sour feed grows bacteria. Birds are not garbage disposals.",
+    "details": "Throw out moldy bread, gray feed, slimy greens, and meat that smells. Drying in the sun does not remove toxin already made. Wash the feeder afterward.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "salty",
-    "title": "Солёное, копчёное и колбаса",
+    "title": "Salty, smoked, and cured meat",
     "aliases": [
-      "солёное",
-      "соленое",
-      "соль",
-      "колбаса",
-      "копчености",
-      "копчёности",
-      "бекон",
-      "чипсы",
-      "рассол",
-      "сосиски"
+      "salty",
+      "salt",
+      "sausage",
+      "bacon",
+      "chips",
+      "ham",
+      "deli meat"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Соль в человеческих дозах для птицы легко становится отравлением, а копчёности ещё и жирные.",
-    "details": "Колбаса, бекон, чипсы, оливки из рассола и суп «недосоленный» не идут в корм. Отдельная солонка птицам не нужна: натрий они получают из нормального комбикорма.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. A human pinch of salt is easy poisoning for a bird, and smoked meat is fatty on top of that.",
+    "details": "Sausage, bacon, chips, and leftover soup do not go in the bowl. Birds get the sodium they need from a proper feed. They do not need a salt lick.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "rhubarb",
-    "title": "Ревень",
+    "title": "Rhubarb",
     "aliases": [
-      "ревень",
-      "листья ревеня"
+      "rhubarb",
+      "rhubarb leaves"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. В листьях и черешках много оксалатов, от них страдают почки.",
-    "details": "Не путайте ревень со щавелём «который вроде зелень». Щавель тоже лучше не давать пачками по той же причине. Ревень в саду для птиц — не угощение.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Leaves and stalks are high in oxalates, which strain the kidneys.",
+    "details": "Do not treat rhubarb as garden greens. Large amounts of sorrel are a similar problem.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "oleander",
-    "title": "Олеандр",
+    "title": "Oleander",
     "aliases": [
-      "олеандр",
       "oleander"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Все части олеандра ядовиты, на Кипре это частый куст рядом с двором.",
-    "details": "Не давайте веток, цветов и воды из вазы, где стоял олеандр. Вольер планируют так, чтобы птица не дотягивалась до живой изгороди из него. Это один из поводов собирать на нормальную сетку, а не на дырявый забор.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Every part of oleander is poisonous, and it is a common hedge in Cyprus.",
+    "details": "Do not give branches, flowers, or water from a vase that held oleander. Build the aviary so a beak cannot reach the hedge. That is one reason the garden fundraiser exists.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "azalea",
-    "title": "Азалия и рододендрон",
+    "title": "Azalea and rhododendron",
     "aliases": [
-      "азалия",
-      "рододендрон"
+      "azalea",
+      "rhododendron"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Эти декоративные кусты ядовиты для птиц.",
-    "details": "Опавшие цветы в вольере собирают, а не оставляют «на подстилку». Красивый сад и безопасный сад — не всегда одно и то же.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. These ornamental shrubs are poisonous to birds.",
+    "details": "Pick fallen flowers out of the pen. A pretty garden and a safe garden are not always the same garden.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "yew",
-    "title": "Тис",
+    "title": "Yew",
     "aliases": [
-      "тис",
-      "тис ягодный"
+      "yew",
+      "yew tree"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Хвоя, кора и семена тиса ядовиты. Красная мякоть ягоды опасность семян не отменяет.",
-    "details": "Срезанные ветки после стрижки не бросают павлинам. Если птица уже натаскала хвою, уберите её из зоба только если умеете, иначе сразу к врачу.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Needles, bark, and seeds of yew are poisonous. Red berry flesh does not make the seed safe.",
+    "details": "Do not toss hedge trimmings to peafowl.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "fried",
-    "title": "Жареное и фастфуд",
+    "title": "Fried food and fast food",
     "aliases": [
-      "жареное",
-      "фастфуд",
-      "фри",
-      "картофель фри",
-      "пицца",
-      "жирное"
+      "fried",
+      "fast food",
+      "fries",
+      "pizza",
+      "fried chicken"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя как корм. Жар, соль, специи и прогорклый жир птицам не на пользу.",
-    "details": "Кусок жареной курицы со специями — плохая шутка и плохой белок. Если нужен животный белок, это варёное яйцо, насекомые или нормальный комбикорм, а не обед из пакета.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed this as food. Heat, salt, spices, and stale fat do not belong in a bird.",
+    "details": "A piece of seasoned fried chicken is a bad joke and a bad protein. If you want animal protein, use a boiled egg, insects, or a proper feed.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "tomato-green",
-    "title": "Зелёные части помидора",
+    "title": "Green tomato plant",
     "aliases": [
-      "зеленые помидоры",
-      "зелёные помидоры",
-      "листья томата",
-      "ботва помидора",
-      "пасынки",
-      "помидор",
-      "томат"
+      "green tomatoes",
+      "tomato leaves",
+      "tomato plant",
+      "tomato"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Зелёные плоды, листья и стебли томата содержат соланин.",
-    "details": "Спелый красный помидор — другая история и только понемногу. Ботву с грядки в вольер не кидают.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Green fruit, leaves, and stems of tomato contain solanine.",
+    "details": "Ripe red tomato is a different, limited food. Do not throw garden tops into the pen.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "cycas",
-    "title": "Цикас и саговник",
+    "title": "Sago palm and cycas",
     "aliases": [
-      "цикас",
-      "саговник"
+      "sago palm",
+      "cycas",
+      "cycad"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Семена и листья саговников тяжёло ядовиты.",
-    "details": "Комнатный цикас в доме, где летает попугай, — частая беда. Павлину на подоконник его тоже не ставят «на пять минут».",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Seeds and leaves of cycads are severely poisonous.",
+    "details": "A houseplant cycas is a common accident where a parrot flies. Do not set one on a sill a peacock can reach.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "dieffenbachia",
-    "title": "Диффенбахия",
+    "title": "Dieffenbachia",
     "aliases": [
-      "диффенбахия",
-      "диффенбахия"
+      "dieffenbachia",
+      "dumb cane"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Сок жжёт рот и горло, птица может задохнуться от отёка.",
-    "details": "Это комнатное растение, не «зелень на зиму». Туда же по смыслу относятся многие ароидные: если не уверены в названии, не давайте лист.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. The sap burns the mouth and throat, and swelling can block breathing.",
+    "details": "It is a houseplant, not winter greens. If you do not know the name of a leaf, do not offer it.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "mushroom",
-    "title": "Лесные и сырые грибы",
+    "title": "Wild and raw mushrooms",
     "aliases": [
-      "грибы",
-      "лесные грибы",
-      "сырые грибы",
-      "гриб"
+      "mushroom",
+      "mushrooms",
+      "wild mushrooms"
     ],
     "verdict": "dangerous",
-    "summary": "Нельзя. Даже «знакомый» гриб легко перепутать, а птичий обмен ядов не прощает.",
-    "details": "Шампиньон из магазина птицам тоже не нужен. Грибница на подстилке влажного вольера — повод просушить пол, а не собирать урожай в кормушку.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Do not feed. Even a familiar mushroom is easy to misidentify, and birds do not get a second chance with fungal toxins.",
+    "details": "Supermarket mushrooms are not needed either. Fungus growing in wet litter is a reason to dry the floor, not a crop.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "boiled-egg",
-    "title": "Варёное яйцо",
+    "title": "Boiled egg",
     "aliases": [
-      "варёное яйцо",
-      "вареное яйцо",
-      "яйцо вкрутую",
-      "крутое яйцо",
-      "желток варёный",
-      "яйцо"
+      "boiled egg",
+      "hard boiled egg",
+      "cooked egg",
+      "egg"
     ],
     "verdict": "safe",
-    "summary": "Можно как добавку белка: крутое, остывшее, без скорлупы в этот приём и нарезанное.",
-    "details": "Яйцо не заменяет зерно и комбикорм. Его не оставляют в гнезде и не дают целым, чтобы птица не научилась расклёвывать кладку. Сырое яйцо — другая карточка. Скорлупу, если даёте на кальций, моют, варят, сушат и дробят отдельно.",
-    "article": "/voprosy/yajca-i-skorlupa/"
+    "summary": "Yes, as a protein extra: hard-boiled, cooled, chopped, and without the shell in that meal.",
+    "details": "Egg does not replace grain or formulated feed. Do not leave a whole egg in the nest, or the bird learns to eat the clutch. Raw egg is a different card. Shell, if you use it for calcium, is washed, boiled, dried, and crushed separately.",
+    "article": "/guides/can-birds-eat-eggshells/"
   },
   {
     "id": "raw-egg",
-    "title": "Сырое яйцо",
+    "title": "Raw egg",
     "aliases": [
-      "сырое яйцо",
-      "яйцо сырое",
-      "белок сырой",
-      "яйцо"
+      "raw egg",
+      "raw egg white",
+      "egg"
     ],
     "verdict": "limit",
-    "summary": "Лучше не давать. Сырой белок мешает усваивать биотин, а целое сырое яйцо учит расклёву.",
-    "details": "Если яйцо разбилось, уберите его сразу, а не оставляйте «пусть доедят». Для белка сварите следующее. Подробности — в материале про яйца и скорлупу.",
-    "article": "/voprosy/yajca-i-skorlupa/"
+    "summary": "Better not. Raw white interferes with biotin, and a whole raw egg teaches egg eating.",
+    "details": "If an egg breaks, pick it up. Do not leave it for the flock. Cook the next one. The eggshell guide explains the habit.",
+    "article": "/guides/can-birds-eat-eggshells/"
   },
   {
     "id": "eggshell",
-    "title": "Варёная скорлупа",
+    "title": "Boiled eggshell",
     "aliases": [
-      "скорлупа",
-      "яичная скорлупа",
-      "варёная скорлупа",
-      "скорлупа яйца",
-      "скорлупа от яиц"
+      "eggshell",
+      "egg shell",
+      "crushed shell",
+      "boiled shell"
     ],
     "verdict": "safe",
-    "summary": "Можно как кальций, если скорлупа чистая, проваренная, сухая и мелко раздавленная.",
-    "details": "Крупные куски, похожие на яйцо, в гнездо не кладут: так закрепляется расклёв. Скорлупу с остатками белка и помётом не сушат «как есть» — сначала моют и проваривают. Это добавка к рациону несушки, не корм для суточного птенца пачками.",
-    "article": "/voprosy/yajca-i-skorlupa/"
+    "summary": "Yes, as calcium, if the shell is clean, boiled, dry, and crushed.",
+    "details": "Do not put large shell pieces that look like an egg into the nest. That reinforces egg eating. Do not dry dirty shell as it is. Wash and boil it first. It is an extra for a laying hen, not a pile for a day-old chick.",
+    "article": "/guides/can-birds-eat-eggshells/"
   },
   {
     "id": "wheat",
-    "title": "Пшеница",
+    "title": "Wheat",
     "aliases": [
-      "пшеница",
-      "пшеница дроблёная",
-      "пшеница цельная"
+      "wheat"
     ],
     "verdict": "safe",
-    "summary": "Можно. Пшеница — обычная основа зерновой смеси для кур и павлинов.",
-    "details": "Лучше чистое сухое зерно без плесени. Пророщенная пшеница тоже годится, если ростки короткие и не осклизли. Одним зерном без белка, зелени и кальция рацион не закрывают."
+    "summary": "Yes. Wheat is a normal base grain for chickens and peafowl.",
+    "details": "Use clean dry grain with no mold. Short clean sprouts are fine. Grain alone, with no protein, greens, or calcium, is not a complete diet."
   },
   {
     "id": "barley",
-    "title": "Ячмень",
+    "title": "Barley",
     "aliases": [
-      "ячмень"
+      "barley"
     ],
     "verdict": "safe",
-    "summary": "Можно в смеси с другим зерном.",
-    "details": "Цельный ячмень жестковат для малышей, им ближе дроблёнка или стартер. Плесневые зёрна выбрасывают."
+    "summary": "Yes, in a mix with other grain.",
+    "details": "Whole barley is hard for very young birds. They do better on a starter. Throw out moldy kernels."
   },
   {
     "id": "oats",
-    "title": "Овёс",
+    "title": "Oats",
     "aliases": [
-      "овёс",
-      "овес",
-      "геркулес без сахара"
+      "oats",
+      "oatmeal"
     ],
     "verdict": "safe",
-    "summary": "Можно. Овёс хорошо идёт в зерносмесь, хлопья без сахара — как мягкая добавка.",
-    "details": "Сладкая овсяная каша с молоком — уже не овёс, а десерт человека. Птицам её не варят."
+    "summary": "Yes. Oats fit a grain mix. Plain rolled oats, with no sugar, can be a soft extra.",
+    "details": "Sweet oatmeal cooked in milk is a human dessert, not bird feed."
   },
   {
     "id": "corn",
-    "title": "Кукуруза",
+    "title": "Corn",
     "aliases": [
-      "кукуруза",
-      "кукуруза дроблёная",
-      "кукуруза варёная"
+      "corn",
+      "maize",
+      "cracked corn"
     ],
     "verdict": "safe",
-    "summary": "Можно. Дроблёная кукуруза — нормальная часть рациона, не единственная еда.",
-    "details": "Варёный початок без соли тоже можно. Жареная кукуруза, попкорн с маслом и солью — нельзя. Для павлинов и кур кукуруза калорийная: рядом должны быть белок и зелень, а не только жёлтое зерно."
+    "summary": "Yes. Cracked corn is a normal part of the ration, not the only food.",
+    "details": "A boiled cob with no salt is fine. Buttered salty popcorn is not. Corn is rich. Peafowl and chickens still need protein and greens beside the yellow grain."
   },
   {
     "id": "dandelion",
-    "title": "Одуванчик",
+    "title": "Dandelion",
     "aliases": [
-      "одуванчик",
-      "одуванчики"
+      "dandelion",
+      "dandelions"
     ],
     "verdict": "safe",
-    "summary": "Можно. Листья и цветы одуванчика — одна из лучших диких зеленей для двора.",
-    "details": "Берут растения подальше от дороги и мест, где травили газон. Стебли с горьким соком птицы часто едят сами. Не путайте одуванчик с неизвестным млечником, если не уверены в листе."
+    "summary": "Yes. Leaves and flowers are some of the best wild greens for a yard.",
+    "details": "Pick plants away from roads and sprayed lawns. If you are not sure of the leaf, do not guess."
   },
   {
     "id": "clover",
-    "title": "Клевер",
+    "title": "Clover",
     "aliases": [
-      "клевер"
+      "clover",
+      "alfalfa"
     ],
     "verdict": "safe",
-    "summary": "Можно. Клевер и люцерна — привычная зелень для кур, павлинов и гусей.",
-    "details": "Мокрая тёплая куча клевера быстро греется и портится. Давайте столько, сколько съедают за день."
+    "summary": "Yes. Clover and alfalfa are familiar greens for chickens, peafowl, and geese.",
+    "details": "A warm wet pile spoils fast. Offer what they finish in a day."
   },
   {
     "id": "lettuce",
-    "title": "Листовой салат",
+    "title": "Leaf lettuce",
     "aliases": [
-      "салат",
-      "латук",
-      "листовой салат"
+      "lettuce",
+      "leaf lettuce"
     ],
     "verdict": "safe",
-    "summary": "Можно как зелень, не как основной корм: в салате много воды и мало питания.",
-    "details": "Айсберг отдельно: он ещё беднее и в больших горах может слабить. Кочанный салат моют от земли. Заправка, уксус и соль остаются на человеческой тарелке."
+    "summary": "Yes, as greens, not as the main food. Lettuce is mostly water.",
+    "details": "Iceberg is even poorer and can loosen droppings in large amounts. Wash soil off. Dressing, vinegar, and salt stay on the human plate."
   },
   {
     "id": "carrot",
-    "title": "Морковь",
+    "title": "Carrot",
     "aliases": [
-      "морковь",
-      "морковка"
+      "carrot",
+      "carrots"
     ],
     "verdict": "safe",
-    "summary": "Можно сырую тёртую или варёную, без соли.",
-    "details": "Ботву дают умеренно, если она свежая и не обработана химией. Морковь не заменяет зелень целиком, но это понятный овощ и для кур, и для павлинов."
+    "summary": "Yes, raw and grated or boiled, with no salt.",
+    "details": "Fresh unsprayed tops are fine in moderation. Carrot does not replace greens entirely, but it is a clear vegetable for chickens and peafowl."
   },
   {
     "id": "pumpkin",
-    "title": "Тыква",
+    "title": "Pumpkin",
     "aliases": [
-      "тыква"
+      "pumpkin"
     ],
     "verdict": "safe",
-    "summary": "Можно мякоть сырой или варёной. Семечки — только без соли и не мешком.",
-    "details": "Тыква хорошо идёт зимой, когда мало травы. Гнилой бок обрезают до живого, а не «птицы доедят»."
+    "summary": "Yes. Raw or boiled flesh is fine. Seeds only unsalted, and not by the bag.",
+    "details": "Pumpkin helps in seasons with little grass. Cut rot back to clean flesh."
   },
   {
     "id": "zucchini",
-    "title": "Кабачок",
+    "title": "Zucchini",
     "aliases": [
-      "кабачок",
-      "цукини"
+      "zucchini",
+      "courgette"
     ],
     "verdict": "safe",
-    "summary": "Можно свежий кабачок и цукини, лучше молодые.",
-    "details": "Это вода и немного витаминов. Варёный без масла тоже годится. Семена зрелого кабачка не должны быть плесневыми."
+    "summary": "Yes. Fresh young zucchini is fine.",
+    "details": "It is mostly water. Boiled, without oil, is also fine."
   },
   {
     "id": "cucumber",
-    "title": "Огурец",
+    "title": "Cucumber",
     "aliases": [
-      "огурец",
-      "огурцы"
+      "cucumber"
     ],
     "verdict": "safe",
-    "summary": "Можно свежий огурец как сочный корм в жару.",
-    "details": "На Кипре в полдень это приятное дополнение к воде, не замена поилки. Солёные и маринованные огурцы нельзя."
+    "summary": "Yes. Fresh cucumber is a watery extra in hot weather.",
+    "details": "In a Cyprus afternoon it sits beside the waterer. It does not replace water. Pickles are out."
   },
   {
     "id": "apple",
-    "title": "Яблоко",
+    "title": "Apple",
     "aliases": [
-      "яблоко",
-      "яблоки"
+      "apple",
+      "apples"
     ],
     "verdict": "safe",
-    "summary": "Мякоть можно. Семечки и сердцевину с ними выньте.",
-    "details": "Семечки яблока относятся к опасным: в них цианогенные гликозиды. Огрызок с гнилью не отдают. Падалицу с червями куры часто едят сами, гниль при этом всё равно убирают.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Flesh is fine. Remove the seeds and the core that holds them.",
+    "details": "Apple seeds are in the dangerous card: they contain cyanogenic compounds. Do not hand over a rotten core.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "pear",
-    "title": "Груша",
+    "title": "Pear",
     "aliases": [
-      "груша"
+      "pear"
     ],
     "verdict": "safe",
-    "summary": "Мякоть можно, косточки лучше убрать.",
-    "details": "Спелая груша сладкая, поэтому это лакомство, не ведро в день. Подгнившее вырезают."
+    "summary": "Flesh is fine. Take the seeds out.",
+    "details": "A ripe pear is sweet, so it is a treat, not a bucket. Cut out rot."
   },
   {
     "id": "watermelon",
-    "title": "Арбуз",
+    "title": "Watermelon",
     "aliases": [
-      "арбуз"
+      "watermelon"
     ],
     "verdict": "safe",
-    "summary": "Мякоть можно. Корки с толстой землёй моют, семена не обязательны.",
-    "details": "В кипрскую жару арбуз помогает пить, но поилку не убирают. Забродивший арбуз с запахом выбрасывают."
+    "summary": "Flesh is fine. Wash dirty rind. Seeds are optional.",
+    "details": "In Cyprus heat it helps birds drink, but leave the waterer in place. Throw out fruit that has started to ferment."
   },
   {
     "id": "melon",
-    "title": "Дыня",
+    "title": "Melon",
     "aliases": [
-      "дыня"
+      "melon",
+      "cantaloupe"
     ],
     "verdict": "safe",
-    "summary": "Мякоть можно понемногу, как и арбуз.",
-    "details": "Сладкая мякоть — добавка. Кожуру неизвестного сорта, если она пахнет химией, не дают."
+    "summary": "A little flesh is fine, as with watermelon.",
+    "details": "Sweet flesh is an extra. Skip rind that smells of chemicals."
   },
   {
     "id": "rice",
-    "title": "Рис варёный",
+    "title": "Boiled rice",
     "aliases": [
-      "рис",
-      "рис варёный",
-      "вареный рис"
+      "rice",
+      "boiled rice",
+      "cooked rice"
     ],
     "verdict": "safe",
-    "summary": "Можно рассыпчатый варёный рис без соли и масла.",
-    "details": "Сырой рис не опасен «тем, что разбухнет в зобе» — это миф, — но и пользы в нём мало, пока он не сварен. Плов с луком, маслом и солью нельзя."
+    "summary": "Yes. Plain boiled rice, with no salt and no oil, is fine.",
+    "details": "Dry rice does not explode in the crop. That is a myth. It is still poor food until it is cooked. Pilaf with onion, oil, and salt is out."
   },
   {
     "id": "buckwheat",
-    "title": "Гречка варёная",
+    "title": "Boiled buckwheat",
     "aliases": [
-      "гречка",
-      "гречка варёная"
+      "buckwheat",
+      "kasha"
     ],
     "verdict": "safe",
-    "summary": "Можно варёную гречку без соли как крупу-добавку.",
-    "details": "Сырую зелёную гречку пачкой не сыплют: набухшая крупа в зобе не лучше нормального зерна. Каша, которую едят птицы, должна остыть."
+    "summary": "Yes. Plain boiled buckwheat is a grain extra.",
+    "details": "Do not pour dry buckwheat in by the bowl. Let porridge cool before you offer it."
   },
   {
     "id": "mealworm",
-    "title": "Мучной червь и насекомые",
+    "title": "Mealworms and insects",
     "aliases": [
-      "мучной червь",
-      "мучные черви",
-      "насекомые",
-      "червяк",
-      "мотыль",
-      "зофобас"
+      "mealworm",
+      "mealworms",
+      "insects",
+      "bugs"
     ],
     "verdict": "safe",
-    "summary": "Можно как белок, особенно в линьку, рост и для павлинов. Не единственный корм каждый день ведром.",
-    "details": "Живой корм с незнакомого болота может принести паразитов. Купленный мучной червь понятнее. Зофобаса крупным птицам режут, чтобы не подавились. Птенцу в первые часы жизни насекомые не заменяют тепло и стартер.",
-    "article": "/voprosy/linka/"
+    "summary": "Yes, as protein, especially in molt, growth, and for peafowl. Not a bucket every day as the only food.",
+    "details": "Wild insects from an unknown ditch can carry parasites. Bought mealworms are clearer. Cut large larvae for smaller birds so they do not choke. A chick in its first hours needs heat and a starter, not a pile of insects.",
+    "article": "/guides/bird-molting/"
   },
   {
     "id": "peas",
-    "title": "Горох варёный",
+    "title": "Boiled peas",
     "aliases": [
-      "горох",
-      "горох варёный",
-      "зеленый горошек"
+      "peas",
+      "boiled peas",
+      "green peas"
     ],
     "verdict": "safe",
-    "summary": "Можно варёный или размороженный горошек без соли.",
-    "details": "Сухой горох лучше разварить. Стручки неизвестных бобовых с клумбы не рвут пачками: декоративный горошек бывает не кормовым."
+    "summary": "Yes. Boiled or thawed unsalted peas are fine.",
+    "details": "Boil dry peas. Do not pull pods from an ornamental vine you cannot name."
   },
   {
     "id": "strawberry",
-    "title": "Клубника и ягоды",
+    "title": "Strawberries and berries",
     "aliases": [
-      "клубника",
-      "черника",
-      "малина",
-      "смородина"
+      "strawberry",
+      "blueberry",
+      "raspberry"
     ],
     "verdict": "safe",
-    "summary": "Спелые ягоды можно понемногу.",
-    "details": "Это лакомство. Гнилые ягоды с плесенью нельзя. Косточки клубники мелкие, их обычно не выбирают, в отличие от абрикосовой косточки."
+    "summary": "Ripe berries are fine in small amounts.",
+    "details": "They are a treat. Moldy berries are not. Strawberry seeds are tiny. An apricot pit is not."
   },
   {
     "id": "bread",
-    "title": "Хлеб",
+    "title": "Bread",
     "aliases": [
-      "хлеб",
-      "батон",
-      "белый хлеб",
-      "черный хлеб"
+      "bread",
+      "toast"
     ],
     "verdict": "limit",
-    "summary": "Немного сухого хлеба без плесени и соли не отравит, но кормом он не является.",
-    "details": "Мокрый мякиш забивает зоб, плесневый хлеб опасен, сладкая сдоба и хлеб с луком, изюмом или шоколадом — нет. Если птица сыта только хлебом, ей не хватает белка и минералов, и отсюда как раз начинаются беды со скорлупой и расклёвом яиц.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "A little dry bread with no mold and no salt will not poison a bird, but it is not feed.",
+    "details": "Wet crumb packs the crop. Moldy bread is dangerous. Sweet buns, and bread with onion, raisins, or chocolate, are out. A bird fed only bread runs short of protein and minerals, which is how thin shells and egg eating start.",
+    "article": "/guides/can-birds-eat-eggshells/"
   },
   {
     "id": "sunflower",
-    "title": "Семечки подсолнечника",
+    "title": "Sunflower seeds",
     "aliases": [
-      "семечки",
-      "подсолнечник",
-      "семечки жареные"
+      "sunflower",
+      "sunflower seeds",
+      "seeds"
     ],
     "verdict": "limit",
-    "summary": "Можно немного сырых. Жареные солёные — нет. На одних семечках птицу не держат.",
-    "details": "Семечки жирные. Попугаям их часто дают слишком много, курам и павлинам — как лакомство. Шелуха не должна быть единственным, что лежит в кормушке."
+    "summary": "A few raw seeds are fine. Roasted salted seeds are not. Do not keep a bird on seeds alone.",
+    "details": "Sunflower is fatty. Parrots are often given too many. For chickens and peafowl they are a treat. Hulls should not be the only thing in the feeder."
   },
   {
     "id": "peanut",
-    "title": "Арахис",
+    "title": "Peanuts",
     "aliases": [
-      "арахис",
-      "земляной орех"
+      "peanut",
+      "peanuts"
     ],
     "verdict": "limit",
-    "summary": "Только немного, сырой или сушёный без соли и точно без плесени.",
-    "details": "Арахис легко горкнет и плесневеет, а плесень на нём — источник афлатоксина. Жареный солёный и в глазури не дают. Для павлина это не основа рациона.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Only a little, raw or dried, unsalted, and certainly not moldy.",
+    "details": "Peanuts go rancid and moldy, and that mold can carry aflatoxin. Roasted salted nuts and candy coatings are out. They are not the base ration for a peacock.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "cheese",
-    "title": "Сыр",
+    "title": "Cheese",
     "aliases": [
-      "сыр",
-      "сыр твердый"
+      "cheese"
     ],
     "verdict": "limit",
-    "summary": "Маленький кусочек несолёного сыра редко кому вредит сразу, но молочный жир и соль птицам не нужны.",
-    "details": "Плесень благородных сыров — всё равно плесень. Копчёный и очень солёный сыр не дают."
+    "summary": "A small bit of unsalted cheese rarely harms at once, but milk fat and salt are not bird food.",
+    "details": "The mold on a fancy cheese is still mold. Smoked and very salty cheese stay out."
   },
   {
     "id": "milk",
-    "title": "Молоко",
+    "title": "Milk",
     "aliases": [
-      "молоко",
-      "сливки"
+      "milk",
+      "cream"
     ],
     "verdict": "limit",
-    "summary": "Лучше не надо. Птицы плохо разбираются с лактозой, от молока часто бывает понос.",
-    "details": "Поить птенца молоком — старый и плохой совет. Вода, а для ослабленного — вода, в которой разведена специальная добавка по инструкции ветврача, а не молоко с хлебом.",
-    "article": "/voprosy/naydenysh/"
+    "summary": "Better not. Birds handle lactose poorly, and milk often causes diarrhea.",
+    "details": "Giving a chick milk is an old and bad tip. Use water. The found-chick guide covers the first hours.",
+    "article": "/guides/found-a-baby-bird/"
   },
   {
     "id": "tomato",
-    "title": "Спелый помидор",
+    "title": "Ripe tomato",
     "aliases": [
-      "помидор",
-      "томат",
-      "спелый помидор"
+      "ripe tomato",
+      "tomato"
     ],
     "verdict": "limit",
-    "summary": "Немного спелой мякоти можно. Зелёные плоды, листья и стебли — нельзя.",
-    "details": "Уберите плодоножку. Не давайте помидор, если не отличаете спелый от зелёного: за зелень отвечает отдельная опасная карточка.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "A little ripe flesh is fine. Green fruit, leaves, and stems are not.",
+    "details": "Remove the stem. If you cannot tell ripe from green, skip it. Green tomato plant has its own dangerous card.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "cabbage",
-    "title": "Капуста",
+    "title": "Cabbage",
     "aliases": [
-      "капуста",
-      "белокочанная капуста"
+      "cabbage"
     ],
     "verdict": "limit",
-    "summary": "Немного можно. Большие объёмы капусты и родственных растений раздувают зоб и мешают щитовидной железе.",
-    "details": "Лист в жару птицы любят. Кочерыжку с гнилью не дают. Брокколи и капуста — одна логика: зелень, но не половина рациона."
+    "summary": "A little is fine. Large amounts of cabbage and its relatives can bloat the crop and affect the thyroid.",
+    "details": "Birds like a leaf in the heat. Do not offer a rotten core. Broccoli follows the same rule: greens, not half the diet."
   },
   {
     "id": "spinach",
-    "title": "Шпинат",
+    "title": "Spinach",
     "aliases": [
-      "шпинат"
+      "spinach"
     ],
     "verdict": "limit",
-    "summary": "Редко и понемногу. Оксалатов в шпинате много, они связывают кальций.",
-    "details": "Несушке, которой и так не хватает кальция на скорлупу, шпинат каждый день не помощник. Одуванчик и клевер удачнее.",
-    "article": "/voprosy/yajca-i-skorlupa/"
+    "summary": "Rarely, and only a little. Spinach is high in oxalates, which bind calcium.",
+    "details": "A laying hen already short of shell calcium does not need spinach every day. Dandelion and clover are kinder.",
+    "article": "/guides/can-birds-eat-eggshells/"
   },
   {
     "id": "beet",
-    "title": "Свёкла",
+    "title": "Beet",
     "aliases": [
-      "свекла",
-      "свёкла",
-      "свекольная ботва"
+      "beet",
+      "beetroot",
+      "beets"
     ],
     "verdict": "limit",
-    "summary": "Немного варёной свёклы можно. Ботву не дают охапками.",
-    "details": "Сырая свёкла слабит, если её много. Не путайте кормовую свёклу с неизвестной красной ботвой с клумбы."
+    "summary": "A little boiled beet is fine. Do not offer tops by the armful.",
+    "details": "A lot of raw beet loosens droppings."
   },
   {
     "id": "honey",
-    "title": "Мёд",
+    "title": "Honey",
     "aliases": [
-      "мёд",
-      "мед"
+      "honey"
     ],
     "verdict": "limit",
-    "summary": "Взрослым иногда мажут крошку, но птенцам мёд не нужен: есть риск бактериальных спор, а пользы против чистой воды нет.",
-    "details": "Мёд не лечит «все болезни птиц». В воду его не льют: клейкая сладкая поилка портится. Для найденного птенца см. отдельный материал, там мёда нет.",
-    "article": "/voprosy/naydenysh/"
+    "summary": "Adults can have a smear now and then. Chicks do not need honey. The benefit over clean water is not there, and spores are a real worry for the very young.",
+    "details": "Honey does not cure every bird illness. Do not pour it into the waterer. A sticky sweet drink spoils. The found-chick guide does not use honey.",
+    "article": "/guides/found-a-baby-bird/"
   },
   {
     "id": "citrus",
-    "title": "Цитрусы",
+    "title": "Citrus",
     "aliases": [
-      "апельсин",
-      "лимон",
-      "мандарин",
-      "цитрус",
-      "грейпфрут"
+      "orange",
+      "lemon",
+      "citrus",
+      "mandarin"
     ],
     "verdict": "limit",
-    "summary": "Долька мякоти изредка не беда, кожура и эфирные масла — лишние.",
-    "details": "Кислые фрукты многие птицы просто не едят. Корки из варенья с сахаром не дают. Это не витамин C по расписанию."
+    "summary": "An occasional segment of flesh is not a disaster. Peel and essential oils are unnecessary.",
+    "details": "Many birds simply refuse sour fruit. Sugared peels from jam are out. This is not a vitamin C schedule."
   },
   {
     "id": "banana",
-    "title": "Банан",
+    "title": "Banana",
     "aliases": [
-      "банан"
+      "banana"
     ],
     "verdict": "limit",
-    "summary": "Кусочек мякоти можно. Кожура обычно грязная и для птицы не обязательна.",
-    "details": "Банан сладкий и липкий. Попугаям его дают часто сверх меры. Курам и павлинам достаточно дольки, не связки."
+    "summary": "A piece of flesh is fine. The peel is usually dirty and the bird does not need it.",
+    "details": "Banana is sweet and sticky. Parrots are often given too much. A slice is enough for chickens and peafowl."
   },
   {
     "id": "dried-fruit",
-    "title": "Сухофрукты",
+    "title": "Dried fruit",
     "aliases": [
-      "сухофрукты",
-      "изюм",
-      "курага",
-      "чернослив"
+      "dried fruit",
+      "raisins",
+      "apricots dried",
+      "prunes"
     ],
     "verdict": "limit",
-    "summary": "Редко и немного, без косточек и без сахарной обсыпки. Легко подавиться и легко пересластить рацион.",
-    "details": "Курага и чернослив для попугая — лакомство размером с клюв, не горсть. Косточка внутри сухофрукта опасна так же, как свежая. Виноград и изюм для части животных спорны, птицам их не делают ежедневной едой.",
-    "article": "/voprosy/opasnaya-eda/"
+    "summary": "Rarely, a little, with no pits and no sugar coating. Birds choke on it, and it sweetens the ration fast.",
+    "details": "A dried apricot for a parrot is a beak-sized treat, not a handful. A pit inside dried fruit is as dangerous as a fresh one.",
+    "article": "/guides/foods-toxic-to-birds/"
   },
   {
     "id": "grapes",
-    "title": "Виноград",
+    "title": "Grapes",
     "aliases": [
-      "виноград"
+      "grapes",
+      "grape"
     ],
     "verdict": "limit",
-    "summary": "Одну-две ягоды без косточек можно считать лакомством, не кормом.",
-    "details": "Косточки выньте. Гнилую кисть не давайте. Не известно до конца, насколько виноград безопасен для всех видов, поэтому павлинам и курам он не нужен ведром, а мелким птицам лучше обойтись ягодой знакомого сада вроде клубники."
+    "summary": "One or two seedless grapes can be a treat, not a food.",
+    "details": "Take the seeds out. Do not offer a rotting bunch. Grapes are not a daily feed for peafowl or chickens, and small birds are better with a berry you already know is tolerated, such as strawberry."
   },
   {
     "id": "yogurt",
-    "title": "Йогурт и творог",
+    "title": "Yogurt and cottage cheese",
     "aliases": [
-      "йогурт",
-      "творог",
-      "кефир"
+      "yogurt",
+      "yoghurt",
+      "cottage cheese"
     ],
     "verdict": "limit",
-    "summary": "Ложка натурального творога или йогурта без сахара иногда уместна. Сладкие и фруктовые — нет.",
-    "details": "Молочный сахар у многих птиц вызывает послабление. Творог с изюмом, ванилином и сахаром не дают. Это не замена белка из комбикорма и яиц."
+    "summary": "A spoon of plain unsweetened yogurt or cottage cheese is sometimes fine. Sweet fruit cups are not.",
+    "details": "Milk sugar loosens many birds. Raisins, vanilla, and sugar do not belong in it. This does not replace protein from feed and eggs."
   },
   {
     "id": "broccoli",
-    "title": "Брокколи",
+    "title": "Broccoli",
     "aliases": [
-      "брокколи",
-      "цветная капуста"
+      "broccoli",
+      "cauliflower"
     ],
     "verdict": "limit",
-    "summary": "Можно понемногу, сырыми соцветиями или слегка варёными без соли.",
-    "details": "Как и другая капуста, брокколи не должна вытеснять зерно. Пожелтевшее и скользкое соцветие — уже порча."
+    "summary": "A little is fine, raw florets or lightly boiled with no salt.",
+    "details": "Like other cabbage, broccoli should not push grain out of the bowl. Slimy yellow florets are already spoiled."
   },
   {
     "id": "parsley",
-    "title": "Петрушка",
+    "title": "Parsley and soft herbs",
     "aliases": [
-      "петрушка",
-      "укроп",
-      "кинза"
+      "parsley",
+      "dill",
+      "cilantro"
     ],
     "verdict": "limit",
-    "summary": "Несколько веточек можно. Пучки пряной зелени каждый день не нужны.",
-    "details": "Эфирные масла в петрушке, укропе и кинзе в больших количествах раздражают. Обычная луговая зелень спокойнее."
+    "summary": "A few sprigs are fine. A daily bunch of strong herbs is not needed.",
+    "details": "The oils in parsley, dill, and cilantro irritate in large amounts. Ordinary meadow greens are calmer."
   },
   {
     "id": "iceberg",
-    "title": "Айсберг",
+    "title": "Iceberg lettuce",
     "aliases": [
-      "айсберг",
-      "салат айсберг"
+      "iceberg",
+      "iceberg lettuce"
     ],
     "verdict": "limit",
-    "summary": "Много не дают: воды много, питания мало, в избытке слабит.",
-    "details": "Листовой салат и одуванчик полезнее. Если другой зелени нет, пару листьев не отравят."
+    "summary": "Do not offer a lot. It is mostly water, low in nutrition, and loosens droppings in excess.",
+    "details": "Leaf lettuce and dandelion are more useful. A couple of leaves will not poison anyone if that is all you have."
   },
   {
     "id": "feed",
-    "title": "Комбикорм",
+    "title": "Formulated feed",
     "aliases": [
-      "комбикорм",
-      "стартер",
-      "несушка корм",
-      "гранулы"
+      "feed",
+      "layer feed",
+      "starter",
+      "pellets",
+      "chicken feed"
     ],
     "verdict": "limit",
-    "summary": "Нужен тот рецепт, который совпадает с возрастом и видом. Взрослый корм несушки нельзя сыпать суточным и павлинятам.",
-    "details": "В корме для несушек много кальция, почкам цыплёнка и павлиненка это вредит. Малышам берут стартер: куриный обычно около 18–20 % белка, для павлинят чаще ищут стартер для дичи примерно 26–28 % белка. Лекарственный корм с кокцидиостатиком не смешивают на глаз и не дают видам, для которых он не подписан. Если на мешке нет состава, это не «универсальная еда».",
-    "article": "/voprosy/naydenysh/"
+    "summary": "Use the formula that matches the age and the species. Adult layer feed must not be poured for day-old chicks or peachicks.",
+    "details": "Layer feed is high in calcium, which harms a chick's kidneys. Chicks need a starter, often about 18 to 20 percent protein for chickens. Peachicks are often started on a game-bird starter around 26 to 28 percent protein. Do not guess a dose of medicated feed, and do not give a medicine labeled for one species to another. If the bag has no analysis, it is not a universal food.",
+    "article": "/guides/found-a-baby-bird/"
   }
 ]

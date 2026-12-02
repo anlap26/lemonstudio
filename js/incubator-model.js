@@ -29,9 +29,9 @@ export function calendarDiff(startISO, today) {
   return Math.round((end - start) / 86400000);
 }
 
-export function formatRu(iso) {
+export function formatDate(iso) {
   const [year, month, day] = iso.split("-").map(Number);
-  return new Intl.DateTimeFormat("ru-RU", {
+  return new Intl.DateTimeFormat("en-US", {
     weekday: "long",
     day: "numeric",
     month: "long",
@@ -53,16 +53,16 @@ export function buildTimeline(species, stages, letters) {
     const letter = letters ? letters.find((item) => item.day === day) : null;
     const stage = (letter && byId[letter.stage]) || fractionStage;
     const markers = [];
-    if ((species.candling || []).includes(day)) markers.push({ id: "candle", label: "Овоскопия" });
-    if (day === species.lockdown) markers.push({ id: "lock", label: species.nest ? "Покой в гнезде" : "Локдаун" });
-    if (day === species.days) markers.push({ id: "hatch", label: "Типичный вывод" });
+    if ((species.candling || []).includes(day)) markers.push({ id: "candle", label: "Candle" });
+    if (day === species.lockdown) markers.push({ id: "lock", label: species.nest ? "Leave the nest" : "Lockdown" });
+    if (day === species.days) markers.push({ id: "hatch", label: "Typical hatch" });
     items.push({
       day,
       stageId: stage.id,
       stageTitle: stage.title,
       stageText: stage.text,
       text: letter ? letter.timeline : stage.text,
-      subject: letter ? letter.subject : `День ${day} — ${stage.title}`,
+      subject: letter ? letter.subject : `Day ${day} — ${stage.title}`,
       body: letter ? letter.body : letterFromStage(species, day, stage),
       markers
     });
@@ -71,7 +71,7 @@ export function buildTimeline(species, stages, letters) {
 }
 
 export function letterFromStage(species, day, stage) {
-  return `${species.name}: день ${day} из ${species.days}. ${stage.text} ${species.care}`;
+  return `${species.name}: day ${day} of ${species.days}. ${stage.text} ${species.care}`;
 }
 
 export function groupTimeline(items) {
@@ -92,11 +92,11 @@ export function summarize(species, startISO, today) {
   const early = addISODays(startISO, species.range[0]);
   const late = addISODays(startISO, species.range[1]);
   const passed = calendarDiff(startISO, today);
-  let progress = "Дата ещё впереди: это план, не текущие сутки.";
-  if (passed === 0) progress = "Сегодня день закладки. Сутки 1 начнутся со следующего календарного дня.";
-  else if (passed > 0 && passed < species.days) progress = `Сейчас идут сутки ${passed} из ${species.days}.`;
-  else if (passed === species.days) progress = "Сегодня типичный день вывода.";
-  else if (passed > species.days) progress = "Типичный день вывода уже прошёл. Смотрите окно и то, был ли наклёв.";
+  let progress = "That date is still ahead. This is a plan, not today's incubation day.";
+  if (passed === 0) progress = "Today is set day. Day 1 starts on the next calendar day.";
+  else if (passed > 0 && passed < species.days) progress = `This is day ${passed} of ${species.days}.`;
+  else if (passed === species.days) progress = "Today is the typical hatch day.";
+  else if (passed > species.days) progress = "The typical hatch day has passed. Check the window, and whether the egg pipped.";
   return {
     typical,
     early,

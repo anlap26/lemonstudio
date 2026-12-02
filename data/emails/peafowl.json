@@ -5,198 +5,198 @@
     {
       "day": 1,
       "stage": "start",
-      "subject": "День 1 — павлинье яйцо только заложили",
-      "timeline": "Деление клеток. Снаружи плотная скорлупа выглядит как в день сбора.",
-      "body": "Первые сутки павлиньего яйца снаружи немы. Зародышевый диск только начинает дорогу в 28 дней, не в 21, как у курицы. Температура около 37,2–37,5 °C, яйцо на боку, поворот включён. Скорлупа у павлина плотнее, поэтому ранний фонарик почти ничего не покажет. Инкубатор стоит в тени: кипрский полдень перегревает корпус."
+      "subject": "Day 1 — a peafowl egg is set",
+      "timeline": "Cell division. The dense shell looks as it did on collection day.",
+      "body": "The first day of a peafowl egg shows nothing outside. The germ disk is starting a 28-day road, not a 21-day chicken road. Hold about 37.2 to 37.5 C, egg on its side, turner on. The shell is dense, so an early flashlight shows almost nothing. Keep the incubator in the shade. A Cyprus afternoon overheats the case."
     },
     {
       "day": 2,
       "stage": "start",
-      "subject": "День 2 — закладка сосудов",
-      "timeline": "Кровяные островки и зачаток сердца. Срок всё ещё «куриный» только по ощущению, не по календарю.",
-      "body": "К концу вторых суток закладываются кровяные островки и сердце, хотя увидеть это нельзя. Не сравнивайте закладку с куриной банкой на соседней полке: у тех вывод на третью неделю, у вас ориентир — четвёртая. Проверьте, что лоток выдерживает более крупное яйцо и не трёт скорлупу."
+      "subject": "Day 2 — vessels are laid down",
+      "timeline": "Blood islands and the heart rudiment. The calendar is not a chicken's.",
+      "body": "By the end of day 2, blood islands and the heart are forming, though you cannot see them. Do not compare this set with a chicken batch on the next shelf. Their hatch is in the third week. Yours points at the fourth. Check that the tray can hold the larger egg without rubbing the shell."
     },
     {
       "day": 3,
       "stage": "heart",
-      "subject": "День 3 — сердце начинает работать",
-      "timeline": "Сердце бьётся, сосуды выходят на желток.",
-      "body": "Сердце начинает биться, сосуды расходятся по желтку. Амнион только собирается. Крышку не держат открытой: крупное яйцо остывает медленнее, чем кажется, но и набирает тепло с задержкой, скачки ему не на пользу. Поворот несколько раз в сутки."
+      "subject": "Day 3 — the heart starts working",
+      "timeline": "The heart beats and vessels move onto the yolk.",
+      "body": "The heart begins to beat and vessels spread over the yolk. The amnion is only gathering. Do not hold the lid open. A large egg cools more slowly than you think, and it also gains heat with a lag. Swings do not help it. Turn several times a day."
     },
     {
       "day": 4,
       "stage": "heart",
-      "subject": "День 4 — глаза начинают темнеть",
-      "timeline": "Пигмент глаза и зоны мозга. На овоскопе ещё рано делать выводы.",
-      "body": "Глаза начинают пигментироваться. Из-за толщины и часто более тёмной скорлупы павлинье яйцо на четвёртый день выглядит «пустым» даже когда оно живое. Первую честную овоскопию оставляют примерно на десятый день. Запишите температуру утром и вечером."
+      "subject": "Day 4 — the eyes begin to darken",
+      "timeline": "Eye pigment and brain regions. Candling still lies.",
+      "body": "The eyes start to pigment. Because the shell is thick and often darker, a peafowl egg on day 4 looks empty even when it is alive. Save the first honest candling for about day 10. Write the temperature morning and evening."
     },
     {
       "day": 5,
       "stage": "heart",
-      "subject": "День 5 — зачатки тела",
-      "timeline": "Намечаются шея и конечности. До вывода ещё больше трёх недель.",
-      "body": "Появляются зачатки шеи и конечностей. Влажность до покоя обычно около 45–55 %: скорлупа и так плотная, заливать яйцо «чтобы наверняка» не нужно. Слишком сырой старт раздувает птенца, слишком сухой — сажает его на подскорлупную плёнку в конце. Держитесь середины и смотрите на воздушную камеру позже."
+      "subject": "Day 5 — the body is sketched",
+      "timeline": "Neck and limbs are hinted. Hatch is still more than three weeks away.",
+      "body": "Neck and limb buds appear. Humidity until rest is usually about 45 to 55 percent. The shell is already dense. Flooding the egg to be sure is not needed. A soaking start makes a puffy chick. A dry start glues it to the membrane at the end. Stay in the middle and read the air cell later."
     },
     {
       "day": 6,
       "stage": "body",
-      "subject": "День 6 — клюв только намечается",
-      "timeline": "Клюв и суставы в зачатке. Яйцо по-прежнему похоже на свежее.",
-      "body": "Клюв едва намечен, зародыш начинает двигаться. Вам достаточно чистой воды в поддоне и рабочего поворота. Не переносите инкубатор в другую комнату на этой неделе: смена температуры на полке бьёт сильнее, чем день в календаре."
+      "subject": "Day 6 — the beak is only hinted",
+      "timeline": "Beak and joints are rudiments. The egg still looks fresh.",
+      "body": "The beak is barely marked and the embryo starts to move. You need clean water in the pan and a working turner. Do not move the incubator to another room this week. A change of shelf temperature hits harder than a day on the calendar."
     },
     {
       "day": 7,
       "stage": "body",
-      "subject": "День 7 — ещё не лучший день светить",
-      "timeline": "Сосуды есть, но плотная скорлупа часто прячет их до десятого дня.",
-      "body": "У курицы сегодня уже смотрят на свет. У павлина седьмой день часто разочаровывает: скорлупа тёмная, зародыш маленький, и живое яйцо списывают зря. Если очень спокойно умеете смотреть и яйцо светлое, можно отметить сомнительные. Выбрасывать по одному мутному взгляду не нужно. Основной осмотр — десятый день."
+      "subject": "Day 7 — not the best day to shine a light",
+      "timeline": "Vessels exist, but the dense shell often hides them until day 10.",
+      "body": "Chicken keepers candle today. On a peafowl egg, day 7 often disappoints. The shell is dark, the embryo is small, and a live egg gets discarded by mistake. If the shell is pale and you can look calmly, mark the doubtful ones. Do not throw an egg out after one murky look. The main check is day 10."
     },
     {
       "day": 8,
       "stage": "body",
-      "subject": "День 8 — растут конечности",
-      "timeline": "Крылья и ноги удлиняются, пальцы ещё не оформлены до конца.",
-      "body": "Конечности удлиняются. Зародыш по-прежнему мал относительно крупного желтка павлиньего яйца. Не помогайте природе дополнительным ручным кручением каждые полчаса: достаточно ровного автоповорота. Протрите пыль с датчиков, если они врут от пуха прошлой закладки."
+      "subject": "Day 8 — limbs lengthen",
+      "timeline": "Wings and legs lengthen. Toes are not finished.",
+      "body": "The limbs lengthen. The embryo is still small beside the large yolk of a peafowl egg. Extra hand turning every half hour does not help. A steady automatic turner is enough. Wipe dust off sensors if down from the last hatch makes them lie."
     },
     {
       "day": 9,
       "stage": "body",
-      "subject": "День 9 — глаз становится главным",
-      "timeline": "Глаз крупный, силуэт ещё не заполняет яйцо.",
-      "body": "Глаз уже главный объект, если бы вы вскрыли яйцо, но вскрывать не надо. Завтра как раз день, когда овоскоп честнее. Подготовьте тёмную комнату и карандаш, чтобы не держать лоток вне тепла дольше нескольких минут."
+      "subject": "Day 9 — the eye becomes the main feature",
+      "timeline": "The eye is large. The shape does not fill the egg yet.",
+      "body": "The eye would be the main object if you opened the egg, and you should not open it. Tomorrow the candler is more honest. Set up a dark corner and a pencil so the tray is not out of the heat for more than a few minutes."
     },
     {
       "day": 10,
       "stage": "body",
-      "subject": "День 10 — первая настоящая овоскопия",
-      "timeline": "Ищите паутину сосудов. Пустое светлое яйцо без жил к этому дню чаще всего неоплод.",
-      "body": "Десятый день — нормальный первый осмотр павлиньего яйца. У живого видна сеть сосудов и тёмное поле, у пустого яйцо просвечивается ровно. Сомнительные, где мешает тёмная скорлупа, пометьте и верните до двадцать первого дня. Кровяное кольцо убирают. После осмотра закройте крышку и дайте температуре вернуться самой, не крутите уставку вверх-вниз."
+      "subject": "Day 10 — first real candling",
+      "timeline": "Look for a vessel web. A clear egg with no veins is usually infertile by now.",
+      "body": "Day 10 is a normal first look at a peafowl egg. A live egg shows a vessel net and a dark field. An empty egg lights evenly. Mark eggs the dark shell makes doubtful, and return them until day 21. Remove a blood ring. After the look, shut the lid and let the temperature recover. Do not chase it with the dial."
     },
     {
       "day": 11,
       "stage": "bird",
-      "subject": "День 11 — клюв твердеет",
-      "timeline": "Клюв и когти начинают твердеть, зародыш узнаваемо птичий.",
-      "body": "Клюв твердеет, тело становится птичьим. До вывода ещё больше двух недель: не переставляйте мысленно закладку в «почти вылупились». Поворот, тень и вода. Если яйцо треснуло не в срок и пахнет, его убирают сразу."
+      "subject": "Day 11 — the beak hardens",
+      "timeline": "Beak and claws start to harden. The embryo is recognizably a bird.",
+      "body": "The beak hardens and the body becomes birdlike. Hatch is still more than two weeks away. Do not move the set into the almost hatched column in your head. Turning, shade, and water. If an egg cracks early and smells, remove it at once."
     },
     {
       "day": 12,
       "stage": "bird",
-      "subject": "День 12 — перьевые бугорки",
-      "timeline": "Появляются зачатки перьев. Воздушная камера уже должна читаться.",
-      "body": "На коже перьевые бугорки. В тупом конце ищите небольшую воздушную камеру. У павлина она растёт медленно. Если уже сейчас камера огромная, в инкубаторе сухо: добавьте площадь воды, не поливая само яйцо. Если камеры почти нет и поддон хлюпает через край, влажность завышена."
+      "subject": "Day 12 — feather germs",
+      "timeline": "Feather germs appear. The air cell should already read.",
+      "body": "Feather germs show on the skin. At the blunt end, look for a small air cell. In peafowl it grows slowly. If the cell is already huge, the incubator is dry. Add water surface. Do not wet the egg. If there is almost no cell and the pan is overflowing, humidity is too high."
     },
     {
       "day": 13,
       "stage": "bird",
-      "subject": "День 13 — пух только начинается",
-      "timeline": "Тело ещё не в пуху целиком. Это не отставание от куриного календаря.",
-      "body": "Пух только начинается. Куриный зародыш в эти сутки выглядит старше, и это не значит, что павлин отстал. У него другой график. Не поднимайте температуру «чтобы догнал». 37,8 и выше на много часов дают уродства и ранний наклёв не лучше, чем холод."
+      "subject": "Day 13 — down is only starting",
+      "timeline": "The body is not fully down-covered. That is not a delay against a chicken calendar.",
+      "body": "Down is only starting. A chicken embryo looks older on this day, and that does not mean the peafowl is behind. It has a different schedule. Do not raise the temperature to catch up. Holding 37.8 C or more for many hours causes defects and an early pip, which is no kinder than cold."
     },
     {
       "day": 14,
       "stage": "bird",
-      "subject": "День 14 — середина ещё не наступила",
-      "timeline": "Экватор срока впереди. Зародыш крупнеет, сосуды живые.",
-      "body": "Четырнадцатый день у курицы — почти вторая проверка перед финишем. У павлина это ещё первая половина с хвостиком. Осмотр по желанию, если десятый день был неясным. Живое яйцо темнее центра и светлее у тупого конца. Поворот не отключают."
+      "subject": "Day 14 — the middle is still ahead",
+      "timeline": "The equator of the incubation is still in front. The embryo is larger and the vessels are alive.",
+      "body": "Day 14 for a chicken is nearly the second check before the finish. For a peafowl this is still the first half, with a tail. Look only if day 10 was unclear. A live egg is darker in the center and lighter at the blunt end. Leave the turner on."
     },
     {
       "day": 15,
       "stage": "bird",
-      "subject": "День 15 — органы уходят внутрь",
-      "timeline": "Брюшная стенка закрывается, движения заметнее при овоскопии.",
-      "body": "Органы втягиваются в тело, движения сильнее. Если смотрите на свет, делайте это коротко. Карандашная метка «живое» избавляет от любопытства на каждый вечер. Любопытство сушит яйцо сильнее, чем кажется по одному открытию крышки."
+      "subject": "Day 15 — organs move inside",
+      "timeline": "The belly wall closes and movement is easier to see if you candle.",
+      "body": "Organs draw into the body and movement is stronger. If you use a light, keep it short. A pencil mark that says live saves you from a look every evening. Curiosity dries an egg more than one lid opening suggests."
     },
     {
       "day": 16,
       "stage": "bird",
-      "subject": "День 16 — уже явно не яйцо «на всякий случай»",
-      "timeline": "Зародыш занимает заметную долю яйца, но место для роста ещё есть.",
-      "body": "Зародыш крупный, но желток ещё большой: павлиненку расти до четвёртой недели. Проверьте запас воды на выходные и что резервный термометр на месте. Отключение электричества в жару опаснее, чем ночью: корпус и так тёплый, перегрев приходит быстро, когда питание возвращается и нагреватель догоняет."
+      "subject": "Day 16 — this is no longer a spare egg",
+      "timeline": "The embryo takes a clear share of the egg, with room left to grow.",
+      "body": "The embryo is large, but the yolk is still large. A peachick grows into the fourth week. Check water for the weekend and that a backup thermometer is in place. A power cut in the heat is more dangerous than one at night. The case is already warm, and overshoot comes fast when power returns and the heater catches up."
     },
     {
       "day": 17,
       "stage": "grow",
-      "subject": "День 17 — быстрый набор размера",
-      "timeline": "Тело растёт быстрее, пух гуще, камера в тупом конце обязана быть.",
-      "body": "Начинается заметный набор размера. Пух гуще, чешуя на ногах оформляется. Воздушная камера обязана читаться. Запишите её размер хотя бы словами «с ноготь» или «с монету», чтобы через четыре дня понять, растёт ли она слишком быстро. Поворот продолжается."
+      "subject": "Day 17 — a clear jump in size",
+      "timeline": "The body grows faster, down is thicker, and the air cell must be there.",
+      "body": "Size increases noticeably. Down is thicker and leg scales form. The air cell must be readable. Note its size in words, a fingernail or a coin, so four days later you know if it is racing. Keep turning."
     },
     {
       "day": 18,
       "stage": "grow",
-      "subject": "День 18 — у кур сегодня локдаун, у вас нет",
-      "timeline": "Куриный календарь сегодня заканчивает поворот. Павлиний — нет.",
-      "body": "Если рядом лежит куриная памятка, она сегодня кричит «локдаун». Для павлина это ошибка: до покоя ещё неделя. Поворот оставляют. Влажность не взвинчивают до выводной. Преждевременный покой и сырость дают липких, отёчных птенцов. Ваш локдаун — 25-й день."
+      "subject": "Day 18 — chickens lock down today. You do not.",
+      "timeline": "A chicken chart stops turning today. A peafowl chart does not.",
+      "body": "If a chicken note is sitting nearby, it shouts lockdown today. For peafowl that is a mistake. Rest is still a week away. Leave the turner on. Do not jump humidity to hatch levels. Early rest and wet air make sticky, edematous chicks. Your lockdown is day 25."
     },
     {
       "day": 19,
       "stage": "grow",
-      "subject": "День 19 — клюв и когти рабочие",
-      "timeline": "Клюв прочный, когти есть, желток ещё снаружи тела по большей части.",
-      "body": "Клюв уже инструмент, не бугорок. Желточный мешок пока большой и должен оставаться для последних суток. Не кормите наседку или сами себя историями, что «на 21-й уже пора пищать». Пищать будут ближе к концу четвёртой недели."
+      "subject": "Day 19 — beak and claws work",
+      "timeline": "The beak is strong, claws are there, and most of the yolk is still outside the body.",
+      "body": "The beak is a tool now, not a bump. The yolk sac is still large and should stay that way until the last days. Do not tell yourself that day 21 is when they should peep. Peeping comes nearer the end of the fourth week."
     },
     {
       "day": 20,
       "stage": "grow",
-      "subject": "День 20 — канун второй овоскопии",
-      "timeline": "Завтра второй осмотр. Сегодня лучше не тревожить без нужды.",
-      "body": "Подготовьте тёмное место и решите заранее, какие яйца десятого дня были под вопросом. Сегодня лишний раз их не вынимают. Проверьте, что гигрометр не лежит мёртвым: перед локдауном врющий датчик влажности стоит дороже самого гигрометра."
+      "subject": "Day 20 — the eve of the second candling",
+      "timeline": "Tomorrow is the second look. Today, leave them unless you must.",
+      "body": "Prepare a dark place and decide which day-10 eggs were in question. Do not lift them again today for no reason. Check that the hygrometer is not dead. A lying humidity sensor before lockdown costs more than the gauge."
     },
     {
       "day": 21,
       "stage": "grow",
-      "subject": "День 21 — вторая овоскопия",
-      "timeline": "Живое яйцо тёмное, камера светлая и ограничена ровной границей. Кровяное кольцо или болтающийся мутный желток — брак.",
-      "body": "Двадцать первый день — второй плановый осмотр. Живое яйцо почти не просвечивается, кроме воздушной камеры. Граница камеры относительно ровная. Тёмные подвижные пятна внутри — хороший знак. Яйцо, которое полностью прозрачное или с кольцом, убирают. Сомнительное без запаха можно оставить до 25-го дня, но не до бесконечности. После осмотра поворот ещё работает: локдаун послезавтра не сегодня."
+      "subject": "Day 21 — second candling",
+      "timeline": "A live egg is dark, with a pale air cell and a fairly even line. A blood ring or a sloshing cloudy yolk is a loss.",
+      "body": "Day 21 is the second planned look. A live egg barely lights except for the air cell. The cell's border is fairly even. Dark moving shadows inside are a good sign. Remove an egg that is fully clear or ringed. A doubtful egg with no smell can stay until day 25, not forever. After the look the turner still runs. Lockdown is not today."
     },
     {
       "day": 22,
       "stage": "turn",
-      "subject": "День 22 — голова ищет камеру",
-      "timeline": "Зародыш разворачивается к тупому концу. Поворот пока нужен.",
-      "body": "Павлиненок укладывается головой к воздуху. Это ещё не наклёв. Поворот не выключают до 25-го дня, если никто не запищал раньше. Если писк или звезда на скорлупе появились досрочно, это яйцо больше не крутят, даже если общий локдаун не наступил. Остальных крутят дальше."
+      "subject": "Day 22 — the head looks for the cell",
+      "timeline": "The embryo turns toward the blunt end. Turning is still needed.",
+      "body": "The peachick is settling with its head toward the air. This is not a pip. Do not stop turning until day 25 unless someone has already called. If a peep or a star appears early, that egg is no longer turned, even if the rest of the set is. The others keep turning."
     },
     {
       "day": 23,
       "stage": "turn",
-      "subject": "День 23 — желток начинает втягиваться",
-      "timeline": "Желточный мешок готовится уйти в живот. До покоя два дня.",
-      "body": "Желток начинает втягиваться. Влажность пока обычная, не выводная. Убедитесь, что в день локдауна вам не придётся бежать за водой и чистым ковриком для дна. Решётку, если птенцы могут провалиться в лоток, готовят заранее."
+      "subject": "Day 23 — the yolk starts to draw in",
+      "timeline": "The yolk sac prepares to enter the belly. Rest is two days away.",
+      "body": "The yolk starts to draw in. Humidity stays at the ordinary level, not the hatch level. Make sure that on lockdown day you are not running for water and a clean floor mat. If chicks could fall through a rack, prepare the floor before you need it."
     },
     {
       "day": 24,
       "stage": "turn",
-      "subject": "День 24 — последний полный день поворота",
-      "timeline": "Завтра покой. Сегодня поворот ещё работает, воду проверяют вечером.",
-      "body": "Последний день, когда вся закладка ещё поворачивается. Вечером проверьте уровень воды, чтобы утром поднять влажность быстро. Окно вывода у павлина часто 27–30 сутки, типичный день — 28-й. Если яйца очень свежие и крупные, они нередко сидят ближе к правому краю окна. Это не повод ковырять их на 27-й."
+      "subject": "Day 24 — the last full day of turning",
+      "timeline": "Tomorrow is rest. Today the turner still runs. Check water in the evening.",
+      "body": "This is the last day the whole set still turns. In the evening, check the water so you can raise humidity quickly in the morning. The peafowl window is often day 27 to 30, with day 28 typical. Very fresh large eggs often sit toward the late side. That is not a reason to pick at them on day 27."
     },
     {
       "day": 25,
       "stage": "lock",
-      "subject": "День 25 — локдаун",
-      "timeline": "Поворот выключают, влажность поднимают, крышку почти не открывают.",
-      "body": "Локдаун. Поворот стоп, яйца лежат устойчиво, тупой конец чуть выше или горизонтально на ровной поверхности, откуда павлиненок не закатится в щель. Влажность поднимают примерно к 65 % и выше, ориентир — чтобы плёнки не сохли, но с яйца не текла вода. Крышку не открывают ради гостей. Дальше ждут."
+      "subject": "Day 25 — lockdown",
+      "timeline": "Turning stops, humidity rises, and the lid almost stays shut.",
+      "body": "Lockdown. Stop turning. Eggs lie steady, blunt end slightly up or horizontal on a flat floor where a peachick cannot roll into a gap. Raise humidity toward about 65 percent or a bit more, enough that membranes do not dry, not so much that water runs off the egg. Do not open the lid for visitors. Then wait."
     },
     {
       "day": 26,
       "stage": "lock",
-      "subject": "День 26 — тишина тоже бывает нормальной",
-      "timeline": "Желток уходит в тело. Наклёва может ещё не быть.",
-      "body": "Многие закладки сегодня молчат, и это не провал. Желток доуходит в брюшко, дыхание перестраивается. Не пробивайте дырочку «для воздуха»: вы сушите мембрану, и павлиненок присыхает насмерть. Шумных, кто уже пищит в яйце, тоже не достают щипцами."
+      "subject": "Day 26 — silence can still be normal",
+      "timeline": "The yolk enters the body. A pip may not have started.",
+      "body": "Many sets are quiet today, and that is not a failure. The yolk is finishing its move into the belly and breathing is changing over. Do not punch a hole for air. You dry the membrane and the peachick sticks. Do not pull a calling chick out with tweezers either."
     },
     {
       "day": 27,
       "stage": "lock",
-      "subject": "День 27 — ранний край окна",
-      "timeline": "Может начаться наклёв. Может и не начаться до завтра-послезавтра.",
-      "body": "Двадцать седьмой день — ранний край окна 27–30. Если появилась звезда или дырочка, павлиненку дают время самому обойти скорлупу. Помощь обсуждают только если наклёв есть, сосуды в скорлупе уже сухие и бледные, а движения прекратились на много часов. Мокрые кровяные сосуды означают: рано. Закройте крышку."
+      "subject": "Day 27 — the early edge of the window",
+      "timeline": "A pip may start. It also may not start until tomorrow or the day after.",
+      "body": "Day 27 is the early edge of a 27 to 30 day window. If a star or a hole appears, give the peachick time to walk the shell open. Help is a discussion only if there is a pip, the vessels in the shell are already dry and pale, and movement has stopped for many hours. Wet blood vessels mean you are early. Shut the lid."
     },
     {
       "day": 28,
       "stage": "lock",
-      "subject": "День 28 — типичный вывод павлиненка",
-      "timeline": "Частый день выхода. Обсохшему нужны тепло и стартер для дичи, не куриный корм несушки.",
-      "body": "Типичный день вывода. Здоровый павлиненок сам вскрывает скорлупу и выходит мокрым, затем обсыхает в инкубаторе. Не ставьте его сразу на сквозняк двора. Первые сутки он доедает желток: тепло важнее еды, вода — в мелкой поилке с камешками, чтобы не утонул. Корм — стартер с белком заметно выше куриного, часто около 26–28 % для дичи, а не корм несушки с ударным кальцием. Если наклёва нет и на 30-й день, смотрят условия всей закладки. Оставшиеся живыми не «доламывают» пачкой."
+      "subject": "Day 28 — a typical peachick hatch",
+      "timeline": "A common exit day. A dry chick needs warmth and a game-bird starter, not layer feed.",
+      "body": "This is the typical hatch day. A healthy peachick opens the shell and comes out wet, then dries in the incubator. Do not put it straight into a drafty yard. For the first day it finishes the yolk. Warmth matters more than food. Water goes in a shallow drinker with pebbles so it cannot drown. Feed is a starter with protein clearly above a chicken layer mash, often about 26 to 28 percent for game birds, not a laying hen feed loaded with calcium. If there is still no pip on day 30, review the whole set. Do not crack the remaining live eggs as a batch."
     }
   ]
 }

@@ -1,7 +1,7 @@
 import {
   addISODays,
   buildTimeline,
-  formatRu,
+  formatDate,
   groupTimeline,
   parseISODate,
   summarize,
@@ -40,7 +40,7 @@ async function lettersFor(species) {
 }
 
 function pills(item, passed) {
-  const extra = item.day === passed ? `<span class="pill pill-now">Сейчас</span>` : "";
+  const extra = item.day === passed ? `<span class="pill pill-now">Now</span>` : "";
   const markers = item.markers.map((marker) => {
     const kind = marker.id === "lock" ? "pill-lock" : marker.id === "hatch" ? "pill-hatch" : "";
     return `<span class="pill ${kind}">${escapeHtml(marker.label)}</span>`;
@@ -55,13 +55,13 @@ function renderTimeline(groups, passed) {
       <p>${escapeHtml(group.text)}</p>
       ${group.items.map((item) => `
         <div class="day${item.day === passed ? " is-today" : ""}">
-          <div class="day-num">День ${item.day}</div>
+          <div class="day-num">Day ${item.day}</div>
           <div>
             <strong>${escapeHtml(item.subject)}</strong>
             ${item.text === group.text ? "" : `<p>${escapeHtml(item.text)}</p>`}
             ${pills(item, passed)}
             <details class="letter">
-              <summary>Текст дневного письма</summary>
+              <summary>Daily letter</summary>
               <p>${escapeHtml(item.body)}</p>
             </details>
           </div>
@@ -71,18 +71,18 @@ function renderTimeline(groups, passed) {
 
 function renderSummary(species, summary) {
   const windowText = summary.early === summary.late
-    ? formatRu(summary.typical)
-    : `${formatRu(summary.early)} — ${formatRu(summary.late)}`;
+    ? formatDate(summary.typical)
+    : `${formatDate(summary.early)} — ${formatDate(summary.late)}`;
   const candle = summary.candlingDates.length
-    ? summary.candlingDates.map((item) => `${item.day}-й день, ${formatRu(item.date)}`).join("; ")
-    : "для этого вида кладку лучше не просвечивать";
-  const lockLabel = species.nest ? "Покой в гнезде" : "Локдаун";
+    ? summary.candlingDates.map((item) => `day ${item.day}, ${formatDate(item.date)}`).join("; ")
+    : "better not to candle this species";
+  const lockLabel = species.nest ? "Leave the nest" : "Lockdown";
   return `
     <div class="summary-grid">
-      <article class="summary-card"><span>Типичный вывод</span><strong>${escapeHtml(formatRu(summary.typical))}</strong></article>
-      <article class="summary-card"><span>Окно вывода</span><strong>${escapeHtml(windowText)}</strong></article>
-      <article class="summary-card"><span>Овоскопия</span><strong>${escapeHtml(candle)}</strong></article>
-      <article class="summary-card"><span>${lockLabel}</span><strong>с ${species.lockdown}-го дня, ${escapeHtml(formatRu(summary.lockdownDate))}</strong></article>
+      <article class="summary-card"><span>Typical hatch</span><strong>${escapeHtml(formatDate(summary.typical))}</strong></article>
+      <article class="summary-card"><span>Hatch window</span><strong>${escapeHtml(windowText)}</strong></article>
+      <article class="summary-card"><span>Candling</span><strong>${escapeHtml(candle)}</strong></article>
+      <article class="summary-card"><span>${lockLabel}</span><strong>from day ${species.lockdown}, ${escapeHtml(formatDate(summary.lockdownDate))}</strong></article>
     </div>
     <p class="note">${escapeHtml(summary.progress)} ${escapeHtml(species.care)}</p>`;
 }
@@ -101,7 +101,7 @@ async function render(speciesId, startValue) {
   const start = parseISODate(startValue);
   if (!species || !start) {
     parkSubscribe();
-    result.innerHTML = `<p class="note">Выберите вид и настоящую дату закладки между 2000 и 2100 годом.</p>`;
+    result.innerHTML = `<p class="note">Choose a species and a real set date between the years 2000 and 2100.</p>`;
     current = null;
     return;
   }
@@ -122,13 +122,13 @@ async function render(speciesId, startValue) {
   parkSubscribe();
   result.innerHTML = `
     <div class="result-card" id="rezultat">
-      <h2>Срок для: ${escapeHtml(species.name)}</h2>
-      <p>${escapeHtml(species.latin)}. Типичная длительность — ${species.days} суток${species.range[0] === species.range[1] ? "" : `, окно ${species.range[0]}–${species.range[1]}`}. День закладки считается нулевым: сутки 1 — следующий календарный день, типичный вывод — дата закладки плюс ${species.days} дней (${escapeHtml(formatRu(addISODays(start, species.days)))}).</p>
+      <h2>Schedule for ${escapeHtml(species.name)}</h2>
+      <p>${escapeHtml(species.latin)}. Typical length is ${species.days} days${species.range[0] === species.range[1] ? "" : `, window ${species.range[0]}–${species.range[1]}`}. Set day counts as day 0. Day 1 is the next calendar day. The typical hatch is the set date plus ${species.days} days (${escapeHtml(formatDate(addISODays(start, species.days)))}).</p>
       ${renderSummary(species, summary)}
       <div id="subscribe-slot"></div>
-      ${letters ? `<p>Дальше — тексты писем по суткам. Их же можно отправлять рассылкой.</p>` : `<p>Для этого вида письма собраны из стадий развития: отдельных писем на каждые сутки в архиве нет, есть честный каркас.</p>`}
+      ${letters ? `<p>Below are the day-by-day letters. The same copy is what a mailing list would send.</p>` : `<p>Letters for this species are built from the development stages. There is no separate letter file for every day, just an honest outline.</p>`}
       ${renderTimeline(groups, passed)}
-      <p class="disclaimer">Срок зависит от вида, свежести яйца, температуры, влажности и поворота. Дата — ориентир, не обещание. Если птенец запищал раньше календаря, поворот останавливают сразу. Не вскрывайте скорлупу «чтобы помочь», пока не уверены, что сосуды уже сухие: ранняя помощь сушит птенца.</p>
+      <p class="disclaimer">The date depends on species, egg freshness, temperature, humidity, and turning. It is a guide, not a promise. If a chick calls early, stop turning that egg at once. Do not chip the shell to help until the vessels in it have dried. Early help dries the chick out.</p>
     </div>`;
   const slot = document.querySelector("#subscribe-slot");
   const block = document.querySelector("#podpiska");

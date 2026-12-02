@@ -260,22 +260,44 @@ body.has-hero.nav-open .site-nav a { color: var(--ink); }
   transform: scale(1.18);
 }
 
-.hero .video-sharp {
+.poster-blur,
+.poster-still {
+  position: absolute;
+  height: 100%;
+}
+
+.poster-blur {
+  inset: 0;
+  width: 100%;
+  object-fit: cover;
+  filter: blur(28px) brightness(0.62) saturate(1.12);
+  transform: scale(1.18);
+}
+
+.hero .video-sharp,
+.hero .poster-still {
   top: 0;
   right: max(0.4rem, calc((100vw - 1120px) / 2));
   width: min(540px, 44vw);
+  height: 100%;
   object-fit: contain;
   object-position: center bottom;
 }
 
-.video-stage .video-sharp {
+.video-stage .video-sharp,
+.video-stage .poster-still {
   top: 0;
   left: 50%;
   width: min(520px, 72vw);
+  height: 100%;
   transform: translateX(-50%);
   object-fit: contain;
   object-position: center top;
 }
+
+.prose figure { margin: 1.2rem 0; }
+.prose figure img { width: min(280px, 100%); height: auto; border-radius: 1rem; display: block; }
+.prose figcaption { color: var(--ink-soft); font-size: 0.92rem; margin-top: 0.4rem; }
 
 .hero-shade,
 .stage-shade {
@@ -706,12 +728,16 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
 
 @media (max-width: 760px) {
   .video-blur { display: none; }
+  .poster-blur { display: none; }
   .hero .video-sharp,
-  .video-stage .video-sharp {
+  .video-stage .video-sharp,
+  .hero .poster-still,
+  .video-stage .poster-still {
     inset: 0;
     left: 0;
     right: 0;
     width: 100%;
+    height: 100%;
     transform: none;
     object-fit: cover;
     object-position: center;
