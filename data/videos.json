@@ -1,5 +1,5 @@
 {
-  "note": "Anna's vertical 9:16 clips. Home crossfades hero-1 through hero-4. The feeding page uses hero-2. The incubation page uses incubation-bg. Replace a file at the same path, or edit mp4 and poster here.",
+  "note": "Anna's vertical 9:16 clips. Home crossfades hero-1 through hero-4. The feeding page uses hero-2. The incubation page shows incubation-bg as a video card beside the calculator. Replace a file at the same path, or edit mp4 and poster here.",
   "recommended": {
     "lengthSeconds": [
       5,
@@ -50,7 +50,7 @@
     {
       "id": "incubation-bg",
       "group": "incubation",
-      "label": "Incubation background: chicks hatching in a dome incubator",
+      "label": "Incubation page video card: chicks hatching in a dome incubator",
       "mp4": "/assets/video/incubation-bg.mp4",
       "poster": "/assets/video/posters/incubation-bg.jpg"
     }

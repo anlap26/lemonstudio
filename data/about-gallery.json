@@ -1,0 +1,25 @@
+{
+  "note": "About page gallery. To add an item later: put the compressed file in assets/video/gallery/ (videos) or assets/img/gallery/ (photos), then append an object to items in this file. The About page reads this list in order. Videos: H.264 MP4, 540px wide, faststart, no audio, plus a poster JPG. Photos: optimized JPEG with width and height set. Do not crop a subject out of a frame.",
+  "items": [
+    {
+      "id": "rooster-swing",
+      "type": "video",
+      "src": "/assets/video/gallery/rooster-swing.mp4",
+      "poster": "/assets/video/posters/rooster-swing.jpg",
+      "width": 540,
+      "height": 960,
+      "alt": "A brown-and-white chick rests in a small fabric sling hung from a stick over a tub of wood shavings, with two other chicks nearby",
+      "caption": "Our rescued rooster as a chick, resting in a little swing because his legs were too weak to hold him. Two other chicks are with him in the tub."
+    },
+    {
+      "id": "rooster-swing-eat",
+      "type": "video",
+      "src": "/assets/video/gallery/rooster-swing-eat.mp4",
+      "poster": "/assets/video/posters/rooster-swing-eat.jpg",
+      "width": 540,
+      "height": 968,
+      "alt": "A brown-and-white chick sits in a small fabric sling hung from a stick and eats chopped greens from a red dish",
+      "caption": "The same chick, sitting in the swing and eating from a small dish."
+    }
+  ]
+}
