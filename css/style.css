@@ -491,9 +491,10 @@ body.has-hero.nav-open .site-nav a { color: var(--ink); }
 }
 
 .flock-card .eyebrow { color: var(--gold); }
-.flock-card h2 { font-size: 2.15rem; color: white; }
+.flock-card h2 { font-size: clamp(1.4rem, 3.6vw, 1.8rem); line-height: 1.2; color: white; }
 .flock-card p { color: #d5e4dc; font-size: 0.98rem; }
 .flock-card a { color: var(--gold); }
+.flock-card .btn-gold { color: var(--ink); }
 .flock-card .btn { margin-top: 0.45rem; }
 .flock-card .btn-ghost { color: #f4efe4; border-color: rgba(244, 239, 228, 0.45); }
 .flock-card .btn-ghost:hover { background: rgba(255, 255, 255, 0.06); color: white; }
@@ -694,6 +695,39 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
 .status-warn { color: #6d4708; }
 
 .video-stage { position: relative; }
+
+
+.support-card {
+  background: var(--paper);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+  padding: 1.15rem 1.15rem 1.3rem;
+  margin: 1.6rem 0 0;
+  border: 1px solid var(--line);
+}
+
+.support-card h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-top: 0;
+}
+
+.support-card p { color: var(--ink-soft); }
+
+.support-card .btn { margin-top: 0.2rem; }
+
+.friends-empty {
+  background: var(--paper);
+  border-radius: 1.1rem;
+  box-shadow: var(--shadow);
+  padding: 1rem 1.05rem;
+  color: var(--ink-soft);
+}
+
+.friends-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 
 @media (min-width: 800px) {
   .path-grid, .partner-grid { grid-template-columns: repeat(3, 1fr); }
