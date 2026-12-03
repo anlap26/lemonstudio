@@ -63,6 +63,12 @@ export async function mountAboutGallery() {
     data.items.forEach((item) => {
       if (!item || (item.type !== "video" && item.type !== "image")) return;
       if (!isSafePath(item.src)) return;
+      if (item.heading) {
+        const heading = document.createElement("h3");
+        heading.className = "story-gallery-heading";
+        heading.textContent = item.heading;
+        fragment.appendChild(heading);
+      }
       fragment.appendChild(figureEl(item));
     });
     if (!fragment.childNodes.length) return;

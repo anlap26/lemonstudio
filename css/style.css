@@ -806,6 +806,14 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
   gap: 1.25rem;
   margin-top: 1rem;
 }
+.story-gallery-heading {
+  grid-column: 1 / -1;
+  margin: 0.75rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--ink);
+}
 .story-gallery-item { margin: 0; }
 .story-gallery-item img,
 .story-gallery-item video {

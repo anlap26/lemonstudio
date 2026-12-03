@@ -20,6 +20,35 @@
       "height": 968,
       "alt": "A brown-and-white chick sits in a small fabric sling hung from a stick and eats chopped greens from a red dish",
       "caption": "The same chick, sitting in the swing and eating from a small dish."
+    },
+    {
+      "id": "supply-run-feed",
+      "type": "image",
+      "src": "/assets/img/gallery/supply-run-feed.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A bag of chick starter feed and a waterer with a red base sit in a car footwell",
+      "caption": "One of our supply runs: starter feed and a waterer for the little chicks."
+    },
+    {
+      "id": "peachick-learning-to-fly",
+      "type": "video",
+      "src": "/assets/video/gallery/peachick-learning-to-fly.mp4",
+      "poster": "/assets/video/posters/peachick-learning-to-fly.jpg",
+      "width": 540,
+      "height": 960,
+      "heading": "First flights",
+      "alt": "A small peachick perches on the top of a framed signed shirt, then flaps its wings as if taking off",
+      "caption": "Our peachick learning to fly."
+    },
+    {
+      "id": "first-flight",
+      "type": "image",
+      "src": "/assets/img/gallery/first-flight.jpg",
+      "width": 960,
+      "height": 1280,
+      "alt": "A young peachick stands on a woman's head, its wings slightly blurred, as she raises a hand toward it",
+      "caption": "His very first flight — straight onto Anna's head."
     }
   ]
 }
