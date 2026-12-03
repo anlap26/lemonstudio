@@ -54,7 +54,7 @@ function setupShare() {
   document.querySelectorAll("[data-share]").forEach((button) => {
     const status = button.parentElement.querySelector("[data-share-status]");
     button.addEventListener("click", async () => {
-      const payload = { title: document.title, text: "PavaHen — a bird yard in Cyprus", url: location.href };
+      const payload = { title: document.title, text: "Pava, Hen & Rooster — a bird yard in Cyprus", url: location.href };
       try {
         if (navigator.share) {
           await navigator.share(payload);

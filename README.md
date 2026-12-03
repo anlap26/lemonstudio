@@ -1,4 +1,4 @@
-# PavaHen
+# Pava, Hen & Rooster
 
 English site for Anna's peafowl yard in Cyprus: what birds can eat, how long eggs take, and what to do with a chick. Static HTML, CSS, and plain JavaScript. GitHub Pages publishes the repository root. The domain is in `CNAME`.
 
@@ -78,7 +78,7 @@ Temu cards are the `PARTNER_LINK_SLOT` comments. Replace those `href`s with prod
 
 ## Search
 
-Each guide targets a specific query, with a title, H1, description, canonical URL, Open Graph and Twitter image, and visible FAQ answers that match FAQPage schema. Guides also carry Article and BreadcrumbList. Steps that are real procedures carry HowTo. The checker and the calculator are WebApplication. The site identifies PavaHen as the publisher and Anna as the author, with the social profiles she actually uses. No vet license or other credential is invented.
+Each guide targets a specific query, with a title, H1, description, canonical URL, Open Graph and Twitter image, and visible FAQ answers that match FAQPage schema. Guides also carry Article and BreadcrumbList. Steps that are real procedures carry HowTo. The checker and the calculator are WebApplication. The site identifies Pava, Hen & Rooster as the publisher and Anna as the author, with the social profiles she actually uses. No vet license or other credential is invented.
 
 `sitemap.xml` lists the English URLs with `lastmod`. `robots.txt` points at it. After a successful Pages deploy, the workflow submits those URLs to IndexNow using the key file already in the repo root.
 

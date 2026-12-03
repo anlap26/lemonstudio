@@ -1,11 +1,11 @@
 /**
- * PavaHen — one place for the mailing list and ads.
+ * Pava, Hen & Rooster — one place for the mailing list and ads.
  * Do not put secrets here. Only a public form or webhook URL.
  * Video slots live in data/videos.json.
  * Partner links are in the HTML. Search for PARTNER_LINK_SLOT.
  */
 export const config = {
-  siteName: "PavaHen",
+  siteName: "Pava, Hen & Rooster",
   siteUrl: "https://lemonstudiocy.com",
   donateUrl: "https://whydonate.com/fundraising/safe-garden-for-peacock-pava-hen-on-cyprus",
   social: {
