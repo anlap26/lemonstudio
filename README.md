@@ -24,7 +24,7 @@ Open `http://127.0.0.1:8765/`. The food checker and the incubation calculator ru
 
 ## Videos
 
-Anna's clips are vertical, 540×960, muted H.264, fast start. The list is `data/videos.json`.
+Anna's clips are vertical, 540×960, muted H.264, fast start. The list is `data/videos.json`, `data/about-gallery.json`.
 
 | File | Use |
 | --- | --- |
@@ -32,7 +32,9 @@ Anna's clips are vertical, 540×960, muted H.264, fast start. The list is `data/
 | `assets/video/hero-2.mp4` and `assets/video/posters/hero-2.jpg` | Home, and the feeding-page background |
 | `assets/video/hero-3.mp4` and `assets/video/posters/hero-3.jpg` | Home |
 | `assets/video/hero-4.mp4` and `assets/video/posters/hero-4.jpg` | Home |
-| `assets/video/incubation-bg.mp4` and `assets/video/posters/incubation-bg.jpg` | Incubation calculator background |
+| `assets/video/incubation-bg.mp4` and `assets/video/posters/incubation-bg.jpg` | Incubation calculator video card |
+
+The About page gallery is listed in `data/about-gallery.json`. To add a photo or video later, put the compressed file in `assets/video/gallery/` or `assets/img/gallery/` and append an item to that file (type, src, poster for videos, width, height, alt, and caption). The page reads the list in order.
 
 Home plays a clip nearly to the end, then crossfades. On a wide screen the full portrait frame stays sharp and the sides are a blurred copy. On a phone the clip is full bleed. Posters are real images with width and height so the layout does not jump. Video files load after the first paint.
 

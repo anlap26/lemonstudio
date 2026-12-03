@@ -1,6 +1,7 @@
 import { config } from "/js/config.js";
 import { mountVideos } from "/js/videos.js";
 import { mountAds } from "/js/ads.js";
+import { mountAboutGallery } from "/js/about-gallery.js";
 
 function setupNav() {
   const toggle = document.querySelector(".nav-toggle");
@@ -76,9 +77,21 @@ function setupShare() {
   });
 }
 
+
+function setupIncubatorCard() {
+  const video = document.querySelector(".incubator-card video");
+  if (!video) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.removeAttribute("autoplay");
+    video.pause();
+  }
+}
+
 setupNav();
 setupShare();
 mountVideos();
 mountAds(config);
+mountAboutGallery();
+setupIncubatorCard();
 
 export { config };

@@ -32,7 +32,7 @@
   <link rel="preload" as="image" href="/assets/video/posters/incubation-bg.jpg" fetchpriority="high">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://lemonstudiocy.com/#website", "url": "https://lemonstudiocy.com/", "name": "Pava, Hen & Rooster", "inLanguage": "en", "publisher": {"@id": "https://lemonstudiocy.com/#organization"}, "description": "Peafowl and backyard bird care from a Cyprus yard: a food checker, an incubation calculator, and practical guides."}, {"@type": "Organization", "@id": "https://lemonstudiocy.com/#organization", "name": "Pava, Hen & Rooster", "url": "https://lemonstudiocy.com/", "description": "Practical care notes from a peafowl yard in Cyprus: feeding, incubation, and what to do with a chick.", "logo": {"@type": "ImageObject", "url": "https://lemonstudiocy.com/assets/og/home.png"}, "founder": {"@id": "https://lemonstudiocy.com/#anna"}, "sameAs": ["https://www.instagram.com/pavahen/", "https://www.tiktok.com/@manipura51", "https://www.youtube.com/@ThePeachickclub"]}, {"@type": "Person", "@id": "https://lemonstudiocy.com/#anna", "name": "Anna", "alternateName": "Pavahen", "description": "Raises peafowl and peachicks in Cyprus and writes Pava, Hen & Rooster from that yard.", "homeLocation": {"@type": "Place", "name": "Cyprus"}, "knowsAbout": ["Peafowl", "Peachicks", "Poultry incubation", "Backyard bird feeding"], "sameAs": ["https://www.instagram.com/pavahen/", "https://www.tiktok.com/@manipura51", "https://www.youtube.com/@ThePeachickclub"]}, {"@type": "WebPage", "@id": "https://lemonstudiocy.com/incubation/#webpage", "url": "https://lemonstudiocy.com/incubation/", "name": "Bird Incubation Calculator by Species | Pava, Hen & Rooster", "description": "Incubation calculator for chickens, ducks, Muscovy ducks, geese, quail, turkeys, peafowl, guinea fowl, pigeons, and parrots. Hatch date, candling, and lockdown.", "inLanguage": "en", "isPartOf": {"@id": "https://lemonstudiocy.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://lemonstudiocy.com/assets/og/incubation.png"}}, {"@type": "WebApplication", "name": "Pava, Hen & Rooster incubation calculator", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any", "url": "https://lemonstudiocy.com/incubation/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Estimate hatch date, candling days, and lockdown from species and set date."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the hatch date counted?", "acceptedAnswer": {"@type": "Answer", "text": "Set day is day zero. Day 1 is the next calendar day. The typical hatch is the set date plus the species length. A chicken is 21 days. A peafowl is 28."}}, {"@type": "Question", "name": "Why is the date not a guarantee?", "acceptedAnswer": {"@type": "Answer", "text": "Species, egg freshness, temperature, humidity, and turning all move the hatch. Several species have a window wider than one day."}}, {"@type": "Question", "name": "Where does the email form send my address?", "acceptedAnswer": {"@type": "Answer", "text": "Nowhere, until js/config.js has a mailing endpoint. After that, the form sends your address, species, and dates to that webhook. The letter text lives in data/emails."}}]}, {"@type": "HowTo", "name": "How to use the incubation calculator", "step": [{"@type": "HowToStep", "position": 1, "text": "Choose the species. Muscovy duck is not the same clock as a Pekin duck.", "url": "https://lemonstudiocy.com/incubation/#steps"}, {"@type": "HowToStep", "position": 2, "text": "Enter the set date. That date is day zero.", "url": "https://lemonstudiocy.com/incubation/#steps"}, {"@type": "HowToStep", "position": 3, "text": "Read the hatch window, candling days, and lockdown day.", "url": "https://lemonstudiocy.com/incubation/#steps"}, {"@type": "HowToStep", "position": 4, "text": "Open the daily letters if you want the wording for a mailing list.", "url": "https://lemonstudiocy.com/incubation/#steps"}]}]}</script>
 </head>
-<body class="has-hero">
+<body class="">
   <a class="skip" href="#content">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
@@ -68,13 +68,16 @@
   </div>
 </header>
   
-<div class="video-stage" data-video-slot="incubation">
-  <div class="media-stack" aria-hidden="true">
-    <div class="media-fallback"></div>
-    <img class="poster-blur" src="/assets/video/posters/incubation-bg.jpg" width="540" height="960" alt="" decoding="async"><img class="poster-still" src="/assets/video/posters/incubation-bg.jpg" width="540" height="960" alt="A newly hatched chick in a dome incubator, with eggs beside it" fetchpriority="high" decoding="async">
-  </div>
-  <div class="stage-shade"></div>
-  <div class="page-shell stage-foreground">
+<div class="page-shell incubation-layout">
+    <figure class="incubator-card">
+      <div class="incubator-card-media">
+        <img class="incubator-card-fallback" src="/assets/video/posters/incubation-bg.jpg" width="540" height="960" alt="A newly hatched chick in a dome incubator, with eggs beside it" decoding="async">
+        <video muted autoplay loop playsinline poster="/assets/video/posters/incubation-bg.jpg" width="540" height="960" aria-label="A newly hatched chick in a dome incubator, with eggs beside it">
+          <source src="/assets/video/incubation-bg.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption>Inside our incubator</figcaption>
+    </figure>
     <main id="content">
 <div class="checker-card">
 <p class="eyebrow">Incubator and broody bird</p>
@@ -142,7 +145,6 @@
   </ul>
   <div class="ad-slot" data-ad-slot="sidebar"></div>
 </aside>
-  </div>
 </div>
 <section class="sheet"><div class="sheet-inner prose">
 <h2>Incubation period by species</h2>

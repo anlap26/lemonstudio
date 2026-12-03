@@ -1,0 +1,54 @@
+{
+  "note": "About page gallery. To add an item later: put the compressed file in assets/video/gallery/ (videos) or assets/img/gallery/ (photos), then append an object to items in this file. The About page reads this list in order. Videos: H.264 MP4, 540px wide, faststart, no audio, plus a poster JPG. Photos: optimized JPEG with width and height set. Do not crop a subject out of a frame.",
+  "items": [
+    {
+      "id": "rooster-swing",
+      "type": "video",
+      "src": "/assets/video/gallery/rooster-swing.mp4",
+      "poster": "/assets/video/posters/rooster-swing.jpg",
+      "width": 540,
+      "height": 960,
+      "alt": "A brown-and-white chick rests in a small fabric sling hung from a stick over a tub of wood shavings, with two other chicks nearby",
+      "caption": "Our rescued rooster as a chick, resting in a little swing because his legs were too weak to hold him. Two other chicks are with him in the tub."
+    },
+    {
+      "id": "rooster-swing-eat",
+      "type": "video",
+      "src": "/assets/video/gallery/rooster-swing-eat.mp4",
+      "poster": "/assets/video/posters/rooster-swing-eat.jpg",
+      "width": 540,
+      "height": 968,
+      "alt": "A brown-and-white chick sits in a small fabric sling hung from a stick and eats chopped greens from a red dish",
+      "caption": "The same chick, sitting in the swing and eating from a small dish."
+    },
+    {
+      "id": "supply-run-feed",
+      "type": "image",
+      "src": "/assets/img/gallery/supply-run-feed.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A bag of chick starter feed and a waterer with a red base sit in a car footwell",
+      "caption": "One of our supply runs: starter feed and a waterer for the little chicks."
+    },
+    {
+      "id": "peachick-learning-to-fly",
+      "type": "video",
+      "src": "/assets/video/gallery/peachick-learning-to-fly.mp4",
+      "poster": "/assets/video/posters/peachick-learning-to-fly.jpg",
+      "width": 540,
+      "height": 960,
+      "heading": "First flights",
+      "alt": "A small peachick perches on the top of a framed signed shirt, then flaps its wings as if taking off",
+      "caption": "Our peachick learning to fly."
+    },
+    {
+      "id": "first-flight",
+      "type": "image",
+      "src": "/assets/img/gallery/first-flight.jpg",
+      "width": 960,
+      "height": 1280,
+      "alt": "A young peachick stands on a woman's head, its wings slightly blurred, as she raises a hand toward it",
+      "caption": "His very first flight — straight onto Anna's head."
+    }
+  ]
+}
