@@ -56,7 +56,7 @@ export function mountSubscribe(form, status, payloadBuilder) {
       form.reset();
     } catch {
       status.className = "status-warn";
-      status.textContent = "The mailing service could not be reached. Check the address and that it allows requests from this site. PavaHen does not store the form on its own server.";
+      status.textContent = "The mailing service could not be reached. Check the address and that it allows requests from this site. Pava, Hen & Rooster does not store the form on its own server.";
     } finally {
       if (button) button.disabled = false;
     }
