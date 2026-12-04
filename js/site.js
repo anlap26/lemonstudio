@@ -2,6 +2,7 @@ import { config } from "/js/config.js";
 import { mountVideos } from "/js/videos.js";
 import { mountAds } from "/js/ads.js";
 import { mountAboutGallery } from "/js/about-gallery.js";
+import { mountShareBars } from "/js/share-bar.js";
 
 function setupNav() {
   const toggle = document.querySelector(".nav-toggle");
@@ -92,6 +93,7 @@ setupShare();
 mountVideos();
 mountAds(config);
 mountAboutGallery();
+mountShareBars();
 setupIncubatorCard();
 
 export { config };

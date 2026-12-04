@@ -606,6 +606,7 @@ body.has-hero.nav-open .header-ig {
 
 .footer-nav a { color: var(--gold); text-decoration: none; font-weight: 650; }
 .fine { color: #b7c9c2; font-size: 0.92rem; }
+main .fine { color: var(--ink-soft); }
 .logo-text { font-family: var(--serif); font-size: 2rem; color: white; margin: 0 0 0.3rem; }
 
 .prose h1 { font-size: clamp(2.3rem, 6vw, 4rem); }
@@ -963,4 +964,147 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------- Share bar ("Share This Guide or Save for Later") ---------- */
+.share-bar {
+  margin: 1.6rem 0 0;
+  padding: 1rem 1.1rem 1.15rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  align-items: start;
+}
+.share-bar .share-bar-thumb {
+  grid-row: 1 / span 2;
+  width: 64px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 0.6rem;
+  background: var(--teal-deep);
+  display: block;
+  margin: 0;
+}
+.share-bar h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3.6vw, 1.9rem);
+  line-height: 1.15;
+}
+.share-bar .share-bar-hint { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.45; }
+.share-bar .share-list {
+  grid-column: 1 / -1;
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.share-bar .share-list li { margin: 0; min-width: 0; }
+.share-bar .share-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.55rem;
+  width: 100%;
+  min-height: 46px;
+  padding: 0.35rem 0.85rem 0.35rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.97rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.share-bar .share-btn:hover { background: #fff; border-color: rgba(20, 36, 31, 0.32); color: var(--ink); }
+.share-bar .share-btn:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.share-bar .share-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.share-bar .share-pinterest { background: #bd081c; border-color: #bd081c; color: #fff; }
+.share-bar .share-pinterest:hover { background: #a00717; border-color: #a00717; color: #fff; }
+.share-bar .share-pinterest .share-mark { background: #fff; color: #bd081c; }
+.share-bar .share-facebook .share-mark { background: #1659c7; }
+.share-bar .share-reddit .share-mark { background: #c83c00; }
+.share-bar .share-x .share-mark { background: #111; }
+.share-bar .share-copy .share-mark { background: var(--teal); }
+.share-bar .share-copy.is-copied { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.share-bar .share-copy.is-copied .share-mark { background: var(--ok); }
+.share-bar .share-more { visibility: hidden; }
+.share-bar .share-more.is-ready { visibility: visible; }
+.share-bar .share-more .share-mark { background: var(--gold-deep); }
+.share-bar .share-bar-status { margin: 0.2rem 0 0; min-height: 1.3em; font-size: 0.9rem; color: var(--ink-soft); grid-column: 1 / -1; }
+@media (min-width: 560px) {
+  .share-bar .share-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1040px) {
+  .share-bar { grid-template-columns: 72px minmax(0, 1fr); }
+  .share-bar .share-bar-thumb { width: 72px; height: 108px; }
+}
+
+/* ---------- Sanctuary page ---------- */
+.sanctuary-hero-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.4rem; }
+.sanctuary-hero-cta .btn { min-height: 48px; }
+.btn-outline { background: transparent; border-color: var(--ink); color: var(--ink); }
+.btn-outline:hover { background: var(--ink); color: var(--cream); }
+.prose .sanctuary-hero-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 1.2rem 0;
+}
+.prose .sanctuary-hero-photos figure { margin: 0; }
+.prose .sanctuary-hero-photos figcaption { min-height: 3.4em; }
+.prose .sanctuary-hero-photos img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 1rem; display: block; }
+.prose .sanctuary-trio { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.7rem; }
+.prose .sanctuary-trio li {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow);
+}
+.prose .sanctuary-trio h3 { margin: 0 0 0.3rem; font-size: 1.45rem; }
+.prose .sanctuary-trio p { margin: 0; color: var(--ink-soft); }
+.prose .sanctuary-links { list-style: none; padding: 0; margin: 0.8rem 0; display: grid; gap: 0.5rem; }
+.prose .sanctuary-links a {
+  display: block;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--ink);
+}
+.prose .sanctuary-links a span { display: block; font-weight: 500; color: var(--ink-soft); font-size: 0.94rem; margin-top: 0.1rem; }
+.prose .sanctuary-links li { margin: 0; }
+.prose .sanctuary-links a { height: 100%; box-sizing: border-box; }
+.prose .sanctuary-links a:hover { border-color: var(--teal); }
+.sanctuary-faq details { border: 1px solid var(--line); border-radius: 0.9rem; background: var(--white); padding: 0.1rem 0.95rem; margin: 0.5rem 0; }
+.sanctuary-faq summary { cursor: pointer; font-weight: 700; padding: 0.7rem 0; min-height: 44px; }
+.sanctuary-faq details p { margin: 0 0 0.8rem; color: var(--ink-soft); }
+.flock-card .flock-link { margin: 0.2rem 0 0.4rem; }
+@media (min-width: 720px) {
+  .prose .sanctuary-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .prose .sanctuary-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

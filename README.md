@@ -18,6 +18,7 @@ Open `http://127.0.0.1:8765/`. The food checker and the incubation calculator ru
 - `/feeding/` food checker
 - `/incubation/` hatch calculator and the email form
 - `/guides/` bird care guides, and eight articles under that hub
+- `/sanctuary/` the rescue and sanctuary story, with the fundraiser link, the About gallery, and links to the guides
 - `/about/`, `/privacy/`, `/affiliates/`
 - `404.html` for unknown addresses
 - Older addresses (`/ru/`, `/el/`, `/thanks/`, `/demos/*`, and the first Russian slugs such as `/kormlenie/` and `/voprosy/…`) redirect with a meta refresh and a canonical link to the English page
@@ -97,3 +98,19 @@ IndexNow does not replace Search Console. For `lemonstudiocy.com`:
 ## Files
 
 `css/style.css`, `js/config.js`, `js/site.js`, `js/videos.js`, `js/food-model.js`, `js/food-page.js`, `js/incubator-model.js`, `js/incubator-page.js`, `js/subscribe.js`, `js/ads.js`, `data/videos.json`, `data/foods.json`, `data/incubation.json`, `data/emails/`, `assets/video/`, `assets/og/`, `CNAME`, the IndexNow key file, `.github/workflows/pages.yml`.
+
+## Sharing and social previews
+
+- **Share bar.** Every guide, the incubation calculator, the food checker, and the sanctuary page carry a "Share This Guide or Save for Later" bar: Pinterest, Facebook, Reddit, X, Copy Link, and the phone's share sheet when the browser supports it. The network links are plain `<a href>` elements with UTM tags, so they work without JavaScript. `js/share-bar.js` only adds the "Copied!" state and the native share button. Space for every control is reserved in the HTML, so nothing moves when the script loads.
+- **Add the bar to a new page.** Copy the `<section class="share-bar" data-share-bar ...>` block from any guide, change the page URL, title, and the Pinterest image name, and add the page to `SHARE_PAGES` in `tools/check_site.py`.
+- **Preview images.** `assets/og/<slug>.jpg` is 1200 x 630 for Open Graph and X cards. `assets/pin/<slug>.jpg` is 1000 x 1500 for Pinterest. Both are built from real photos and video frames in `tools/social-src/` by `tools/make_social_images.py` (needs Pillow). The older `.png` previews stay in place for links that were already shared.
+- **Meta tags.** Every page has `og:title`, `og:description`, `og:image` (with type, size, and alt text), `og:url`, `og:type`, `og:site_name`, and the matching `twitter:` tags with `summary_large_image`. Images carry `data-pin-description`.
+- **Copy for posting.** `docs/DISTRIBUTION-PACK.md` has ten Pinterest pins, five community posts, and five Quora answers.
+
+## Checks
+
+```bash
+python3 tools/check_site.py
+```
+
+Standard library only. It checks the meta tags and preview image sizes, JSON-LD parsing, internal links, the sitemap, the share bar on the pages that need it, the reserved ad-slot height, and that no page uses a banned word or non-English letters. The same script runs on every pull request in `tools/ci/check.yml.example` (copy it to `.github/workflows/check.yml` to turn it on).
