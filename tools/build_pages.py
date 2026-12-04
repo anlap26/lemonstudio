@@ -253,6 +253,7 @@ def head(lang, path, paths, slug_img, title_html, desc, h1, keywords, img_alt, g
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">{ld}</script>
+  <script src="/js/ga.js" defer></script>
 </head>
 '''
 
