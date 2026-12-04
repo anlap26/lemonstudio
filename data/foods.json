@@ -11,7 +11,7 @@
     "verdict": "dangerous",
     "summary": "Do not feed. Theobromine and caffeine are poisonous to birds, and a small piece is a large dose for a quail or a budgie.",
     "details": "Chocolate, cocoa, chocolate spreads, and cake made with them are not bird food. Dark chocolate is worse than milk chocolate, but the rule is the same for both. Signs can run from agitation to seizures. If a bird already ate some, remove the rest and see a vet. Do not pour milk in as an antidote.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-chocolate/"
   },
   {
     "id": "avocado",
@@ -23,7 +23,7 @@
     "verdict": "dangerous",
     "summary": "Do not feed. Avocado contains persin, which can damage the heart and breathing of many birds.",
     "details": "Do not offer flesh, skin, pit, or guacamole. The risk is described in parrots and in poultry. This is not a food where chickens get a pass.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-avocado/"
   },
   {
     "id": "onion",
@@ -124,7 +124,7 @@
     "verdict": "dangerous",
     "summary": "Do not feed. Solanine in green skin, sprouts, and leaves is poisonous.",
     "details": "Raw potatoes, green tubers, eyes, and potato tops are out. Ordinary boiled potato with no green is a separate, limited food.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-potatoes/"
   },
   {
     "id": "boiled-potato",
@@ -138,7 +138,7 @@
     "verdict": "limit",
     "summary": "A little is fine if the tuber was not green, was boiled, and has no salt or butter.",
     "details": "It is mostly starch. Mashed potato with butter, salt, and onion is a no. Green peel goes in the bin, not to the birds.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-potatoes/"
   },
   {
     "id": "pits",
@@ -276,7 +276,7 @@
     "verdict": "dangerous",
     "summary": "Do not feed. Green fruit, leaves, and stems of tomato contain solanine.",
     "details": "Ripe red tomato is a different, limited food. Do not throw garden tops into the pen.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-tomatoes/"
   },
   {
     "id": "cycas",
@@ -386,7 +386,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes. Oats fit a grain mix. Plain rolled oats, with no sugar, can be a soft extra.",
-    "details": "Sweet oatmeal cooked in milk is a human dessert, not bird feed."
+    "details": "Sweet oatmeal cooked in milk is a human dessert, not bird feed.",
+    "article": "/can-chickens-and-peacocks-eat-oats/"
   },
   {
     "id": "corn",
@@ -398,7 +399,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes. Cracked corn is a normal part of the ration, not the only food.",
-    "details": "A boiled cob with no salt is fine. Buttered salty popcorn is not. Corn is rich. Peafowl and chickens still need protein and greens beside the yellow grain."
+    "details": "A boiled cob with no salt is fine. Buttered salty popcorn is not. Corn is rich. Peafowl and chickens still need protein and greens beside the yellow grain.",
+    "article": "/can-chickens-and-peacocks-eat-corn/"
   },
   {
     "id": "dandelion",
@@ -431,7 +433,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes, as greens, not as the main food. Lettuce is mostly water.",
-    "details": "Iceberg is even poorer and can loosen droppings in large amounts. Wash soil off. Dressing, vinegar, and salt stay on the human plate."
+    "details": "Iceberg is even poorer and can loosen droppings in large amounts. Wash soil off. Dressing, vinegar, and salt stay on the human plate.",
+    "article": "/can-chickens-and-peacocks-eat-lettuce/"
   },
   {
     "id": "carrot",
@@ -452,7 +455,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes. Raw or boiled flesh is fine. Seeds only unsalted, and not by the bag.",
-    "details": "Pumpkin helps in seasons with little grass. Cut rot back to clean flesh."
+    "details": "Pumpkin helps in seasons with little grass. Cut rot back to clean flesh.",
+    "article": "/can-chickens-and-peacocks-eat-pumpkin/"
   },
   {
     "id": "zucchini",
@@ -473,7 +477,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes. Fresh cucumber is a watery extra in hot weather.",
-    "details": "In a Cyprus afternoon it sits beside the waterer. It does not replace water. Pickles are out."
+    "details": "In a Cyprus afternoon it sits beside the waterer. It does not replace water. Pickles are out.",
+    "article": "/can-chickens-and-peacocks-eat-cucumbers/"
   },
   {
     "id": "apple",
@@ -485,7 +490,7 @@
     "verdict": "safe",
     "summary": "Flesh is fine. Remove the seeds and the core that holds them.",
     "details": "Apple seeds are in the dangerous card: they contain cyanogenic compounds. Do not hand over a rotten core.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-apples/"
   },
   {
     "id": "pear",
@@ -505,7 +510,8 @@
     ],
     "verdict": "safe",
     "summary": "Flesh is fine. Wash dirty rind. Seeds are optional.",
-    "details": "In Cyprus heat it helps birds drink, but leave the waterer in place. Throw out fruit that has started to ferment."
+    "details": "In Cyprus heat it helps birds drink, but leave the waterer in place. Throw out fruit that has started to ferment.",
+    "article": "/can-chickens-and-peacocks-eat-watermelon/"
   },
   {
     "id": "melon",
@@ -528,7 +534,8 @@
     ],
     "verdict": "safe",
     "summary": "Yes. Plain boiled rice, with no salt and no oil, is fine.",
-    "details": "Dry rice does not explode in the crop. That is a myth. It is still poor food until it is cooked. Pilaf with onion, oil, and salt is out."
+    "details": "Dry rice does not explode in the crop. That is a myth. It is still poor food until it is cooked. Pilaf with onion, oil, and salt is out.",
+    "article": "/can-chickens-and-peacocks-eat-rice/"
   },
   {
     "id": "buckwheat",
@@ -577,7 +584,8 @@
     ],
     "verdict": "safe",
     "summary": "Ripe berries are fine in small amounts.",
-    "details": "They are a treat. Moldy berries are not. Strawberry seeds are tiny. An apricot pit is not."
+    "details": "They are a treat. Moldy berries are not. Strawberry seeds are tiny. An apricot pit is not.",
+    "article": "/can-chickens-and-peacocks-eat-strawberries/"
   },
   {
     "id": "bread",
@@ -589,7 +597,7 @@
     "verdict": "limit",
     "summary": "A little dry bread with no mold and no salt will not poison a bird, but it is not feed.",
     "details": "Wet crumb packs the crop. Moldy bread is dangerous. Sweet buns, and bread with onion, raisins, or chocolate, are out. A bird fed only bread runs short of protein and minerals, which is how thin shells and egg eating start.",
-    "article": "/guides/can-birds-eat-eggshells/"
+    "article": "/can-chickens-and-peacocks-eat-bread/"
   },
   {
     "id": "sunflower",
@@ -601,7 +609,8 @@
     ],
     "verdict": "limit",
     "summary": "A few raw seeds are fine. Roasted salted seeds are not. Do not keep a bird on seeds alone.",
-    "details": "Sunflower is fatty. Parrots are often given too many. For chickens and peafowl they are a treat. Hulls should not be the only thing in the feeder."
+    "details": "Sunflower is fatty. Parrots are often given too many. For chickens and peafowl they are a treat. Hulls should not be the only thing in the feeder.",
+    "article": "/can-chickens-and-peacocks-eat-sunflower-seeds/"
   },
   {
     "id": "peanut",
@@ -613,7 +622,7 @@
     "verdict": "limit",
     "summary": "Only a little, raw or dried, unsalted, and certainly not moldy.",
     "details": "Peanuts go rancid and moldy, and that mold can carry aflatoxin. Roasted salted nuts and candy coatings are out. They are not the base ration for a peacock.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-nuts/"
   },
   {
     "id": "cheese",
@@ -623,7 +632,8 @@
     ],
     "verdict": "limit",
     "summary": "A small bit of unsalted cheese rarely harms at once, but milk fat and salt are not bird food.",
-    "details": "The mold on a fancy cheese is still mold. Smoked and very salty cheese stay out."
+    "details": "The mold on a fancy cheese is still mold. Smoked and very salty cheese stay out.",
+    "article": "/can-chickens-and-peacocks-eat-cottage-cheese/"
   },
   {
     "id": "milk",
@@ -647,7 +657,7 @@
     "verdict": "limit",
     "summary": "A little ripe flesh is fine. Green fruit, leaves, and stems are not.",
     "details": "Remove the stem. If you cannot tell ripe from green, skip it. Green tomato plant has its own dangerous card.",
-    "article": "/guides/foods-toxic-to-birds/"
+    "article": "/can-chickens-and-peacocks-eat-tomatoes/"
   },
   {
     "id": "cabbage",
@@ -714,7 +724,8 @@
     ],
     "verdict": "limit",
     "summary": "A piece of flesh is fine. The peel is usually dirty and the bird does not need it.",
-    "details": "Banana is sweet and sticky. Parrots are often given too much. A slice is enough for chickens and peafowl."
+    "details": "Banana is sweet and sticky. Parrots are often given too much. A slice is enough for chickens and peafowl.",
+    "article": "/can-chickens-and-peacocks-eat-bananas/"
   },
   {
     "id": "dried-fruit",
@@ -739,7 +750,8 @@
     ],
     "verdict": "limit",
     "summary": "One or two seedless grapes can be a treat, not a food.",
-    "details": "Take the seeds out. Do not offer a rotting bunch. Grapes are not a daily feed for peafowl or chickens, and small birds are better with a berry you already know is tolerated, such as strawberry."
+    "details": "Take the seeds out. Do not offer a rotting bunch. Grapes are not a daily feed for peafowl or chickens, and small birds are better with a berry you already know is tolerated, such as strawberry.",
+    "article": "/can-chickens-and-peacocks-eat-grapes/"
   },
   {
     "id": "yogurt",
@@ -785,7 +797,8 @@
     ],
     "verdict": "limit",
     "summary": "Do not offer a lot. It is mostly water, low in nutrition, and loosens droppings in excess.",
-    "details": "Leaf lettuce and dandelion are more useful. A couple of leaves will not poison anyone if that is all you have."
+    "details": "Leaf lettuce and dandelion are more useful. A couple of leaves will not poison anyone if that is all you have.",
+    "article": "/can-chickens-and-peacocks-eat-lettuce/"
   },
   {
     "id": "feed",

@@ -1,0 +1,920 @@
+{
+ "watermelon": {
+  "chickens": [
+   "can chickens eat watermelon",
+   "can chickens eat watermelon seeds",
+   "can chickens eat watermelon rinds",
+   "can chickens eat watermelon vines",
+   "can chickens eat watermelon leaves",
+   "can chickens eat watermelon plants",
+   "can chickens eat watermelon skin",
+   "can chickens eat watermelon seeds and rind",
+   "can chickens eat watermelon vines and leaves",
+   "can chickens eat watermelon that has gone bad"
+  ],
+  "peacocks": [
+   "can peafowl eat watermelon",
+   "can peacocks eat grapes",
+   "can peacocks eat bread"
+  ]
+ },
+ "grapes": {
+  "chickens": [
+   "can chickens eat grapes",
+   "can chickens eat grapes with seeds",
+   "can chickens eat grapes and strawberries",
+   "can chickens eat grapes and blueberries",
+   "can chickens eat grapes safely",
+   "can chickens eat grapes off the vine",
+   "can chickens eat grapes and apples",
+   "can chickens eat grapes whole",
+   "should chickens eat grapes"
+  ],
+  "peacocks": [
+   "can peacocks eat grapes",
+   "can peafowl eat grapes"
+  ]
+ },
+ "bread": {
+  "chickens": [
+   "can chickens eat bread",
+   "can chickens eat bread crumbs",
+   "can chickens eat bread everyday",
+   "can chickens eat bread crust",
+   "can chickens eat bread scraps",
+   "can chickens eat breadfruit",
+   "can chickens eat bread and butter pickles",
+   "can chickens eat bread dough",
+   "can chickens eat breaded fish",
+   "can chickens eat bread rolls"
+  ],
+  "peacocks": [
+   "can peacocks eat bread",
+   "can peafowl eat bread",
+   "does peacock bass eat bread"
+  ]
+ },
+ "apples": {
+  "chickens": [
+   "can chickens eat apples",
+   "can chickens eat apples with skin",
+   "can chickens eat applesauce",
+   "can chickens eat apples whole",
+   "can chickens eat apples seeds",
+   "can chickens eat apples and oranges",
+   "can chickens eat apples and pears",
+   "can chickens eat apples and bananas",
+   "can chickens eat apples and carrots",
+   "are apples safe for chickens"
+  ],
+  "peacocks": []
+ },
+ "bananas": {
+  "chickens": [
+   "can chickens eat bananas",
+   "can chickens eat bananas peels",
+   "can chickens eat bananas and apples",
+   "can chickens eat bananas or banana peels",
+   "can chickens eat bananas and their peels",
+   "can chickens eat bananas raw",
+   "can chickens eat bananas and oranges",
+   "can chickens eat bananas everyday",
+   "can chickens eat bananas and banana skins",
+   "should chickens eat bananas"
+  ],
+  "peacocks": []
+ },
+ "strawberries": {
+  "chickens": [
+   "can chickens eat strawberries",
+   "can chickens eat strawberries and blueberries",
+   "can chickens eat strawberries tops",
+   "can chickens eat strawberries and raspberries",
+   "can chickens eat strawberries and grapes",
+   "can chickens eat strawberries with mold",
+   "can chickens eat strawberries stems",
+   "can chickens eat strawberries and bananas",
+   "can chickens eat strawberries leaves",
+   "can chickens eat strawberries that are going bad"
+  ],
+  "peacocks": []
+ },
+ "tomatoes": {
+  "chickens": [
+   "can chickens eat tomatoes",
+   "can chickens eat tomatoes from the garden",
+   "can chickens eat tomatoes and cucumbers",
+   "can chickens eat tomatoes plants",
+   "can chickens eat tomatoes seeds",
+   "can chickens eat tomatoes and onions",
+   "can chickens eat tomatoes and lettuce",
+   "can chickens eat tomatoes safely",
+   "can chickens eat tomatoes raw",
+   "can chickens eat tomatoes everyday"
+  ],
+  "peacocks": []
+ },
+ "cucumbers": {
+  "chickens": [
+   "can chickens eat cucumbers",
+   "can chickens eat cucumbers raw",
+   "can chickens eat cucumbers and tomatoes",
+   "can chickens eat cucumbers and zucchini",
+   "can chickens eat cucumbers and celery",
+   "can chickens eat cucumbers and squash",
+   "can chickens eat cucumbers that have turned yellow",
+   "can chickens eat cucumbers skin",
+   "can chickens eat cucumbers peels",
+   "can chickens eat cucumbers seeds"
+  ],
+  "peacocks": []
+ },
+ "carrots": {
+  "chickens": [
+   "can chickens eat carrots",
+   "can chickens eat carrots raw",
+   "can chickens eat carrots and celery",
+   "can chickens eat carrots raw or cooked",
+   "can chickens eat carrots and carrot tops",
+   "can chickens eat carrots and broccoli",
+   "can chickens eat carrots and potatoes",
+   "can chickens eat carrots peels",
+   "can chickens eat carrots greens",
+   "can chickens eat carrots and cabbage"
+  ],
+  "peacocks": []
+ },
+ "potatoes": {
+  "chickens": [
+   "can chickens eat potatoes",
+   "can chickens eat potatoes raw",
+   "can chickens eat potatoes skins",
+   "can chickens eat potatoes cooked",
+   "can chickens eat potatoes peels",
+   "can chickens eat potatoes raw or cooked",
+   "can chickens eat potatoes and carrots",
+   "can chickens eat potatoes and sweet potatoes",
+   "can chickens eat potatoes and onions",
+   "are potatoes poisonous to chickens"
+  ],
+  "peacocks": []
+ },
+ "rice": {
+  "chickens": [
+   "can chickens eat rice",
+   "can chickens eat rice cooked",
+   "can chickens eat rice krispies",
+   "can chickens eat rice cakes",
+   "can chickens eat rice uncooked",
+   "can chickens eat rice and beans",
+   "can chickens eat rice bran",
+   "can chickens eat rice crispy treats",
+   "can chickens eat rice noodles",
+   "can chickens eat rice grains"
+  ],
+  "peacocks": [
+   "does peacock eat rice",
+   "does peacock eat rice grains",
+   "does peacock eat raw rice",
+   "can peacocks eat bread",
+   "what can peacocks eat"
+  ]
+ },
+ "oats": {
+  "chickens": [
+   "can chickens eat oats",
+   "can chickens eat oats raw",
+   "can chickens eat oats raw or cooked",
+   "can chickens eat oats in farming simulator 25",
+   "can chickens eat oats for horses",
+   "can chickens eat oats and honey granola",
+   "can chickens eat oats everyday",
+   "can chickens eat oats with hulls",
+   "can chickens eat oats and barley",
+   "can chickens eat oats soaked in bacon grease"
+  ],
+  "peacocks": [
+   "can peafowl eat oats",
+   "can peacocks eat bread"
+  ]
+ },
+ "corn": {
+  "chickens": [
+   "can chickens eat corn on the cob",
+   "can chickens eat corn",
+   "can chickens eat corn husks",
+   "can chickens eat cornbread",
+   "can chickens eat corn tortillas",
+   "can chickens eat cornmeal",
+   "can chickens eat corn flakes",
+   "can chickens eat corn kernels",
+   "can chickens eat corn chips",
+   "can chickens eat corn stalks"
+  ],
+  "peacocks": []
+ },
+ "peanuts": {
+  "chickens": [
+   "can chickens eat peanuts",
+   "can chickens eat peanuts in the shell",
+   "can chickens eat peanuts raw",
+   "can chickens eat peanuts and raisins",
+   "can chickens eat peanuts in the shell in the winter",
+   "can chickens eat peanuts and almonds",
+   "can chickens eat peanuts raw or cooked",
+   "can chickens eat peanuts and cashews",
+   "can chickens eat sunflower seeds and peanuts",
+   "can chickens eat peanuts butter"
+  ],
+  "peacocks": []
+ },
+ "walnuts": {
+  "chickens": [
+   "can chickens eat walnuts",
+   "can chickens eat walnuts and almonds",
+   "can chickens eat walnuts and pecans",
+   "can chickens eat walnuts in the winter",
+   "can chickens eat walnuts and cashews",
+   "can chickens eat walnuts and cranberries",
+   "can chickens eat walnuts and peanuts",
+   "do chickens eat walnuts",
+   "can hens eat walnuts",
+   "can chickens eat walnut shells"
+  ],
+  "peacocks": []
+ },
+ "almonds": {
+  "chickens": [
+   "can chickens eat almonds",
+   "can chickens eat almonds and cashews",
+   "can chickens eat almonds and walnuts",
+   "can chickens eat almonds whole",
+   "can chickens eat almonds and peanuts",
+   "can chickens eat almonds and pecans",
+   "can chickens eat almonds and nuts",
+   "can chickens eat almonds everyday",
+   "can chickens have almonds",
+   "do chickens eat almonds"
+  ],
+  "peacocks": []
+ },
+ "cashews": {
+  "chickens": [
+   "can chickens eat cashews",
+   "can chickens eat cashews and peanuts",
+   "can chickens eat cashews and almonds",
+   "can chickens eat cashews raw",
+   "do chickens eat cashews",
+   "can hens eat cashews",
+   "can chickens eat cashew butter",
+   "can chickens eat cashew fruit",
+   "can chickens eat salted cashews",
+   "can chickens eat unsalted cashews"
+  ],
+  "peacocks": []
+ },
+ "pistachios": {
+  "chickens": [
+   "can chickens eat pistachios",
+   "can chickens eat pistachios seeds",
+   "can chickens eat pistachios in the shell",
+   "can chickens eat pistachios raw",
+   "can chickens eat pistachios without the shell",
+   "do chickens eat pistachios",
+   "can hens eat pistachios",
+   "can chickens have pistachios shells",
+   "can chickens eat pistachio shells raw",
+   "can chickens eat salted pistachios"
+  ],
+  "peacocks": []
+ },
+ "sunflower-seeds": {
+  "chickens": [
+   "can chickens eat sunflower seeds",
+   "can chickens eat sunflower seeds in the shell",
+   "can chickens eat sunflower seeds with shells everyday",
+   "can chickens eat sunflower seeds whole",
+   "can chickens eat sunflower seeds from the flower",
+   "can chickens eat sunflower seeds with salt",
+   "can chickens eat sunflower seeds raw",
+   "can chickens eat sunflower seeds without shell",
+   "can chickens eat sunflower seeds still in the shell",
+   "can chickens eat sunflower seeds everyday"
+  ],
+  "peacocks": [
+   "can peafowl eat sunflower seeds",
+   "can fish eat sunflower seeds",
+   "can parrots eat salted sunflower seeds"
+  ]
+ },
+ "cheese": {
+  "chickens": [
+   "can chickens eat cheese",
+   "can chickens eat cheesecake",
+   "can chickens eat cheese puffs",
+   "can chickens eat cheese pizza",
+   "can chickens eat cheese balls",
+   "can chickens eat cheese sticks",
+   "can chickens eat cheese curds",
+   "can chickens eat cheese crackers",
+   "can chickens eat cheese tortellini",
+   "can chickens eat cheez its"
+  ],
+  "peacocks": []
+ },
+ "yogurt": {
+  "chickens": [
+   "can chickens eat yogurt",
+   "can chickens eat yogurt everyday",
+   "can chickens eat yogurt in the winter",
+   "can chickens eat yogurt covered raisins",
+   "can chickens eat yogurt whey",
+   "can chickens eat yogurt and granola",
+   "can chickens eat yogurt and cottage cheese",
+   "can chickens eat yogurt bites",
+   "can chickens have yogurt",
+   "do chickens eat yogurt"
+  ],
+  "peacocks": []
+ },
+ "milk": {
+  "chickens": [
+   "can chickens eat milkweed",
+   "can chickens eat milk",
+   "can chickens eat milk thistle",
+   "can chickens eat milk products",
+   "can chickens eat milk powder",
+   "can chickens eat milkweed leaves",
+   "can chickens eat milkweed bugs",
+   "can chickens eat milk chocolate",
+   "can chickens eat milkweed seeds",
+   "can chickens eat milk bones"
+  ],
+  "peacocks": [
+   "does peacock drink milk",
+   "can peacocks eat bread"
+  ]
+ },
+ "cottage-cheese": {
+  "chickens": [
+   "can chickens eat cottage cheese",
+   "can chickens eat cottage cheese and yogurt",
+   "can chickens eat cottage cheese everyday",
+   "can chickens eat cottage cheese in the winter",
+   "do chickens eat cottage cheese",
+   "can chickens eat soft cheese",
+   "can hens eat cottage cheese",
+   "can chickens eat expired cottage cheese",
+   "can baby chickens eat cottage cheese",
+   "can chickens eat old cottage cheese"
+  ],
+  "peacocks": []
+ },
+ "eggs": {
+  "chickens": [
+   "can chickens eat eggs",
+   "can chickens eat eggshells",
+   "can chickens eat eggs that float",
+   "can chickens eat eggs everyday",
+   "can chickens eat eggs and egg shells",
+   "can chickens eat eggs scrambled",
+   "can chickens eat eggshells for calcium",
+   "can chickens eat eggs raw",
+   "how often can chickens eat eggs",
+   "are eggs good for chickens"
+  ],
+  "peacocks": []
+ },
+ "pumpkin": {
+  "chickens": [
+   "can chickens eat pumpkins",
+   "can chickens eat pumpkin seeds",
+   "can chickens eat pumpkin guts",
+   "can chickens eat pumpkin guts and seeds",
+   "can chickens eat pumpkin pie",
+   "can chickens eat pumpkin leaves",
+   "can chickens eat pumpkin puree",
+   "can chickens eat pumpkin seeds with shell",
+   "can chickens eat pumpkin seeds raw",
+   "can chickens eat pumpkin insides"
+  ],
+  "peacocks": [
+   "can peafowl eat pumpkin",
+   "can peafowl eat pumpkin seeds",
+   "can peacocks eat bread"
+  ]
+ },
+ "spinach": {
+  "chickens": [
+   "can chickens eat spinach",
+   "can chickens eat spinach leaves",
+   "can chickens eat spinach leaves raw",
+   "can chickens eat spinach stems",
+   "can chickens eat spinach raw",
+   "can chickens eat spinach and kale",
+   "can chickens eat spinach and lettuce",
+   "can chickens eat spinach and spring mix",
+   "can chickens eat spinach raw or cooked",
+   "can chickens eat spinach stalks"
+  ],
+  "peacocks": [
+   "can peafowl eat spinach",
+   "can peacocks eat bread"
+  ]
+ },
+ "lettuce": {
+  "chickens": [
+   "can chickens eat lettuce",
+   "can chickens eat lettuce and tomatoes",
+   "can chickens eat lettuce and cabbage",
+   "can chickens eat lettuce and carrots",
+   "can chickens eat lettuce and spinach",
+   "can chickens eat lettuce leaves",
+   "can chickens eat lettuce and celery",
+   "can chickens eat lettuce everyday",
+   "can chickens eat lettuce and cucumber",
+   "can chickens eat lettuce plants"
+  ],
+  "peacocks": [
+   "can peafowl eat lettuce",
+   "can peacocks eat bread"
+  ]
+ },
+ "cabbage": {
+  "chickens": [
+   "can chickens eat cabbage",
+   "can chickens eat cabbage leaves",
+   "can chickens eat cabbage raw",
+   "can chickens eat cabbage raw or cooked",
+   "can chickens eat cabbage leaves raw",
+   "can chickens eat cabbage and carrots",
+   "can chickens eat cabbage worms",
+   "can chickens eat cabbage core",
+   "can chickens eat cabbage and lettuce",
+   "can chickens eat cabbage everyday"
+  ],
+  "peacocks": []
+ },
+ "broccoli": {
+  "chickens": [
+   "can chickens eat broccoli",
+   "can chickens eat broccoli stems",
+   "can chickens eat broccoli stalks",
+   "can chickens eat broccoli leaves",
+   "can chickens eat broccoli and cauliflower",
+   "can chickens eat broccoli stems and leaves",
+   "can chickens eat broccoli sprouts",
+   "can chickens eat broccoli plants",
+   "can chickens eat broccoli raw",
+   "can chickens eat broccolini"
+  ],
+  "peacocks": []
+ },
+ "blueberries": {
+  "chickens": [
+   "can chickens eat blueberries",
+   "can chickens eat blueberries and strawberries",
+   "can chickens eat blueberries and raspberries",
+   "can chickens eat blueberries whole",
+   "can chickens eat blueberries and grapes",
+   "can chickens eat blueberries and blackberries",
+   "can chickens eat blueberries raspberries and blackberries",
+   "can chickens eat blueberries raw",
+   "can chickens eat blueberries and bananas",
+   "can chickens eat blueberries raspberries and strawberries"
+  ],
+  "peacocks": [
+   "can peafowl eat blueberries",
+   "can peacocks eat bread"
+  ]
+ },
+ "oranges": {
+  "chickens": [
+   "can chickens eat oranges",
+   "can chickens eat oranges and apples",
+   "can chickens eat oranges and lemons",
+   "can chickens eat oranges and peels",
+   "can chickens eat oranges and grapefruit",
+   "can chickens eat oranges and tangerines",
+   "can chickens eat oranges and bananas",
+   "can chickens eat oranges and mandarins",
+   "should chickens eat oranges",
+   "can chickens eat orange skin"
+  ],
+  "peacocks": []
+ },
+ "mango": {
+  "chickens": [
+   "can chickens eat mangoes",
+   "can chickens eat mango skin",
+   "can chickens eat mango scraps",
+   "can chickens eat mango seeds",
+   "can chickens eat mango pit",
+   "can chickens eat mangosteen",
+   "can chickens eat mango leaves",
+   "can chickens eat mango skin and pit",
+   "can chickens eat mango skin and seed",
+   "can you feed chickens mango"
+  ],
+  "peacocks": []
+ },
+ "pineapple": {
+  "chickens": [
+   "can chickens eat pineapple",
+   "can chickens eat pineapple skin",
+   "can chickens eat pineapple rinds",
+   "can chickens eat pineapple core",
+   "can chickens eat pineapple guava",
+   "can chickens eat pineapple sage",
+   "can chickens eat pineapple skin and core",
+   "can chickens eat pineapple leaves",
+   "can chickens eat pineapple sage leaves",
+   "can chickens eat fresh pineapple"
+  ],
+  "peacocks": []
+ },
+ "pasta": {
+  "chickens": [
+   "can chickens eat pasta",
+   "can chickens eat pasta noodles",
+   "can chickens eat pasta with sauce",
+   "can chickens eat pasta salad",
+   "can chickens eat pasta salad with mayonnaise",
+   "can chickens eat pasta cooked",
+   "can chickens eat pasta salad with italian dressing",
+   "can chickens eat pasta with tomato sauce",
+   "can chickens eat pasta and cheese",
+   "can chickens eat pasta with red sauce"
+  ],
+  "peacocks": []
+ },
+ "popcorn": {
+  "chickens": [
+   "can chickens eat popcorn",
+   "can chickens eat popcorn seeds",
+   "can chickens eat popcorn with salt",
+   "can chickens eat popcorn popped",
+   "can chickens eat popcorn with butter and salt",
+   "can chickens eat popcorn with butter",
+   "can chickens eat popcorn shrimp",
+   "can chickens eat popcorn corn",
+   "can chickens eat popcorn balls",
+   "can chickens eat popcorn unpopped"
+  ],
+  "peacocks": []
+ },
+ "meat": {
+  "chickens": [
+   "can chickens eat meat",
+   "can chickens eat meat scraps",
+   "can chickens eat meatballs",
+   "can chickens eat meatloaf",
+   "can chickens eat meat fat",
+   "can chickens eat meatballs with sauce",
+   "can chickens eat meat off the bone",
+   "can chickens eat meat that has gone bad",
+   "can chickens eat meat pies",
+   "can chickens eat meat bird crumbles"
+  ],
+  "peacocks": [
+   "can you eat peacock meat",
+   "do peacocks eat meat",
+   "what can peacocks eat"
+  ]
+ },
+ "fish": {
+  "chickens": [
+   "can chickens eat fish",
+   "can chickens eat fish guts",
+   "can chickens eat fish bones",
+   "can chickens eat fish skin",
+   "can chickens eat fish sticks",
+   "can chickens eat fish food",
+   "can chickens eat fish scales",
+   "can chickens eat fishing worms",
+   "can chickens eat fish scraps",
+   "can chickens eat fish pellets"
+  ],
+  "peacocks": [
+   "can you eat peacock fish",
+   "are peacock fish good to eat"
+  ]
+ },
+ "cat-food": {
+  "chickens": [
+   "can chickens eat cat food",
+   "can chickens eat cat food in a pinch",
+   "can chickens eat cat food as a treat",
+   "can chickens eat cat food or dog food",
+   "can chickens eat cat food kibble",
+   "can chickens eat cat food everyday",
+   "can chickens eat cat food for protein",
+   "can chickens eat cat food in the winter",
+   "can chickens eat cat food dry",
+   "can chickens eat cat food pellets"
+  ],
+  "peacocks": []
+ },
+ "dog-food": {
+  "chickens": [
+   "can chickens eat dog food",
+   "can chickens eat dog food kibble",
+   "can chickens eat dog food in a pinch",
+   "can chickens eat dog food as a treat",
+   "can chickens eat dog food in the winter",
+   "can chickens eat dog food everyday",
+   "can chickens eat dog food dry",
+   "can chickens eat dog food pellets",
+   "can chickens eat dog food for protein",
+   "can chickens have dog food"
+  ],
+  "peacocks": []
+ },
+ "mealworms": {
+  "chickens": [
+   "can chickens eat mealworms",
+   "can chickens eat mealworms everyday",
+   "can chickens eat mealworms without grit",
+   "do chickens eat mealworms",
+   "can chickens have mealworms",
+   "can hens eat mealworms",
+   "can chickens eat mealworm beetles",
+   "can chickens eat mealworm suet",
+   "can chickens eat mealworm pupa",
+   "can chickens eat mealworm frass"
+  ],
+  "peacocks": []
+ },
+ "apple-cores": {
+  "chickens": [
+   "can chickens eat apple cores",
+   "can chickens eat apple cores and seeds",
+   "can chickens eat apple cores and peels",
+   "can chickens eat apple cores and skin",
+   "can chickens have apple cores",
+   "do chickens eat apple cores",
+   "should chickens eat apple cores",
+   "can chickens eat apple seeds",
+   "can baby chickens eat apple cores",
+   "can chickens eat green apple cores"
+  ],
+  "peacocks": []
+ },
+ "beans": {
+  "chickens": [
+   "can chickens eat beans",
+   "can chickens eat beans cooked",
+   "can chickens eat beans and rice",
+   "can chickens eat beans raw",
+   "can chickens eat beans and lentils",
+   "can chickens eat beansprouts",
+   "can chickens eat beans and ham",
+   "can chickens have beans",
+   "do chickens eat beans",
+   "can hens eat beans"
+  ],
+  "peacocks": []
+ },
+ "cooked-beans": {
+  "chickens": [
+   "can chickens eat cooked beans",
+   "can chickens eat cooked beans everyday",
+   "can chickens eat cooked beans and rice",
+   "can chickens eat cooked beans and ham",
+   "can chickens eat cooked beans and lentils",
+   "do chickens eat cooked beans",
+   "can chickens eat boiled beans",
+   "can hens eat cooked beans",
+   "can chickens eat cooked green beans",
+   "can chickens eat cooked pinto beans"
+  ],
+  "peacocks": []
+ },
+ "avocado": {
+  "chickens": [
+   "can chickens eat avocado",
+   "can chickens eat avocado skins",
+   "can chickens eat avocado flesh",
+   "can chickens eat avocados raw",
+   "can chickens eat avocado peels",
+   "can chickens eat avocado meat",
+   "can chickens eat avocado leaves",
+   "can chickens eat avocado oil",
+   "can chickens eat avocado seeds",
+   "why can't chickens eat avocado"
+  ],
+  "peacocks": []
+ },
+ "chocolate": {
+  "chickens": [
+   "can chickens eat chocolate",
+   "can chickens eat chocolate cake",
+   "can chickens eat chocolate chip cookies",
+   "can chickens eat chocolate chips",
+   "can chickens eat chocolate muffins",
+   "can chickens eat chocolate brownies",
+   "can chickens eat chocolate donuts",
+   "can chickens eat chocolate cereal",
+   "can chickens eat chocolate cupcakes",
+   "can chickens eat chocolate chip pancakes"
+  ],
+  "peacocks": []
+ },
+ "onions": {
+  "chickens": [
+   "can chickens eat onions",
+   "can chickens eat onions and garlic",
+   "can chickens eat onions cooked",
+   "can chickens eat onions and peppers",
+   "can chickens eat onions and celery",
+   "can chickens eat onions and tomatoes",
+   "can chickens eat onions raw",
+   "can chickens eat onions and green peppers",
+   "can chickens eat onions raw or cooked",
+   "can chickens eat onions scraps"
+  ],
+  "peacocks": [
+   "can peafowl eat onions",
+   "can peacocks eat bread"
+  ]
+ },
+ "garlic": {
+  "chickens": [
+   "can chickens eat garlic",
+   "can chickens eat garlic bread",
+   "can chickens eat garlic cloves",
+   "can chickens eat garlic powder",
+   "can chickens eat garlic and onion",
+   "can chickens eat garlic peels",
+   "can chickens eat garlic skins",
+   "can chickens eat garlic scapes",
+   "can chickens eat garlic chives",
+   "can chickens eat garlic salt"
+  ],
+  "peacocks": []
+ },
+ "raisins": {
+  "chickens": [
+   "can chickens eat raisins",
+   "can chickens eat raisins and nuts",
+   "can chickens eat raisins and cranberries",
+   "can chickens eat raisins and dried cranberries",
+   "can chickens eat raisins in the winter",
+   "can chickens eat raisins and sultanas",
+   "can chickens eat raisins everyday",
+   "can chickens eat cinnamon and raisins",
+   "can chickens eat raisins and peanuts",
+   "can chickens eat raisins and dates"
+  ],
+  "peacocks": []
+ },
+ "peas": {
+  "chickens": [
+   "can chickens eat peas",
+   "can chickens eat peas and carrots",
+   "can chickens eat peas and corn",
+   "can chickens eat peas in a pod",
+   "can chickens eat peas raw or cooked",
+   "can chickens eat peas and sweetcorn",
+   "can chickens eat peas carrots and corn",
+   "can chickens eat peas raw",
+   "can chickens eat peas cooked",
+   "can chickens have peas"
+  ],
+  "peacocks": []
+ },
+ "celery": {
+  "chickens": [
+   "can chickens eat celery",
+   "can chickens eat celery leaves",
+   "can chickens eat celery stalks",
+   "can chickens eat celery and carrots",
+   "can chickens eat celery sticks",
+   "can chickens eat celery greens",
+   "can chickens eat celery leaves raw",
+   "can chickens eat celery scraps",
+   "can chickens eat celery stalks and leaves",
+   "can chickens eat celery root"
+  ],
+  "peacocks": []
+ },
+ "zucchini": {
+  "chickens": [
+   "can chickens eat zucchini",
+   "can chickens eat zucchini leaves",
+   "can chickens eat zucchini and squash",
+   "can chickens eat zucchini plants",
+   "can chickens eat zucchini seeds",
+   "can chickens eat zucchini skin",
+   "can chickens eat zucchini raw",
+   "can chickens eat zucchini leaves and stems",
+   "can chickens eat zucchini bread",
+   "can chickens eat zucchini peels"
+  ],
+  "peacocks": []
+ },
+ "cranberries": {
+  "chickens": [
+   "can chickens eat cranberries",
+   "can chickens eat cranberries raw or cooked",
+   "can chickens eat cranberries in the winter",
+   "can chickens eat cranberries and raisins",
+   "can chickens eat cranberries and walnuts",
+   "can chickens eat cranberries sauce",
+   "do chickens eat cranberries",
+   "can hens eat cranberries",
+   "can chickens have cranberries dried",
+   "can chickens have cranberries sauce"
+  ],
+  "peacocks": []
+ },
+ "cantaloupe": {
+  "chickens": [
+   "can chickens eat cantaloupe",
+   "can chickens eat cantaloupe seeds",
+   "can chickens eat cantaloupe skins",
+   "can chickens eat cantaloupe skin and seeds",
+   "can chickens eat cantaloupe leaves",
+   "can you give cantaloupe to chickens"
+  ],
+  "peacocks": []
+ },
+ "pears": {
+  "chickens": [
+   "can chickens eat pears",
+   "can chickens eat pears and apples",
+   "can chickens eat pears seeds",
+   "can chickens eat pears off the tree",
+   "can chickens eat pears skin",
+   "can chickens eat pears and bananas",
+   "can chickens eat pears and peaches",
+   "can chickens eat pears raw or cooked",
+   "can chickens eat pears whole",
+   "can chickens eat pears and grapes"
+  ],
+  "peacocks": []
+ },
+ "dried-mealworms": {
+  "chickens": [
+   "can chickens eat dried mealworms",
+   "can chickens eat dried mealworms uk",
+   "can chickens eat dried mealworms everyday",
+   "can chickens have dried mealworms",
+   "do chickens eat dried mealworms",
+   "can hens eat dried mealworms",
+   "can chickens eat freeze dried mealworms",
+   "can baby chickens eat dried mealworms",
+   "what age can chickens eat dried mealworms",
+   "can ducks and chickens eat dried mealworms"
+  ],
+  "peacocks": []
+ },
+ "honey": {
+  "chickens": [
+   "can chickens eat honeydew melon",
+   "can chickens eat honey",
+   "can chickens eat honeydew",
+   "can chickens eat honey nut cheerios",
+   "can chickens eat honeydew melon seeds",
+   "can chickens eat honeydew seeds",
+   "can chickens eat honey roasted peanuts",
+   "can chickens eat honeycomb",
+   "can chickens eat honey wheat bread",
+   "can chickens eat honey bunches of oats"
+  ],
+  "peacocks": []
+ },
+ "butter": {
+  "chickens": [
+   "can chickens eat butternut squash",
+   "can chickens eat butternut squash seeds",
+   "can chickens eat butter",
+   "can chickens eat butternut squash skin",
+   "can chickens eat buttered popcorn",
+   "can chickens eat butternut squash peels",
+   "can chickens eat butter lettuce",
+   "can chickens eat butter beans",
+   "can chickens eat butternut squash raw",
+   "can chickens eat buttercup squash"
+  ],
+  "peacocks": [
+   "does peacock eat butterfly",
+   "can peacocks eat bread"
+  ]
+ },
+ "bacon": {
+  "chickens": [
+   "can chickens eat bacon",
+   "can chickens eat bacon grease",
+   "can chickens eat bacon bits",
+   "can chickens eat bacon fat",
+   "can chickens eat bacon rind",
+   "can chickens eat bacon and sausage",
+   "can chickens eat bacon raw",
+   "can chickens eat bacon grease and oats",
+   "can chickens eat bacon pieces",
+   "can chickens eat bacon and eggs"
+  ],
+  "peacocks": []
+ }
+}
