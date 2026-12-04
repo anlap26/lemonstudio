@@ -1,0 +1,16 @@
+# Copy this file to .github/workflows/check.yml to run the site checks on every pull request.
+# It lives here because the token used to open the pull request cannot create workflow files.
+name: Site checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the static site checks
+        run: python3 tools/check_site.py

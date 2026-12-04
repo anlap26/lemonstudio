@@ -28,6 +28,7 @@ function imageEl(item) {
   const image = document.createElement("img");
   if (item.src && isSafePath(item.src)) image.src = item.src;
   image.alt = item.alt || "";
+  image.setAttribute("data-pin-description", (item.caption || item.alt || "") + " — Pava, Hen & Rooster, Cyprus sanctuary");
   if (item.width) image.width = item.width;
   if (item.height) image.height = item.height;
   image.loading = "lazy";
