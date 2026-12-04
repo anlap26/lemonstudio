@@ -890,3 +890,199 @@ q: A borra de café usada é segura no galinheiro?
 a: Mantenha longe. A borra usada ainda tem cafeína, e o uso seguro perto de galinhas não está estabelecido.
 q: Pavões podem comer borra de café?
 a: Não. Evite toda cafeína.
+
+## sweet-potatoes
+name: Batata-doce
+obj: batata-doce
+lab: Melhor cozida
+summary: Sim, cozida e sem tempero. Deixe de fora a casca e as partes verdes ou brotadas.
+answer: Sim. A batata-doce cozida e sem tempero é um petisco seguro para galinhas e pavões, e a maioria adora a polpa laranja e macia. Cozida é mais fácil de digerir e de bicar. Ofereça em purê ou em cubinhos depois da ração completa, sem manteiga, açúcar ou sal.
+amount: Galinhas: uma ou duas colheres de purê ou cubinhos por ave, dentro do que o bando come em cerca de 20 minutos.
+amount: Pavões: algumas colheres para o grupo, como parte dos vegetais que os guias de extensão sugerem além de uma ração completa.
+amount: A batata-doce é rica em amido, então conta no limite de petiscos de cerca de 10%.
+prep: Asse, cozinhe ou faça no vapor sem manteiga, óleo, açúcar ou sal.
+prep: Deixe esfriar bem e amasse ou corte em cubinhos.
+prep: Corte as partes verdes, brotadas ou mofadas antes de cozinhar.
+prep: Retire as sobras no mesmo dia: o amido cozido azeda rápido no calor.
+risks: A batata-doce cozida e sem tempero é de baixo risco. Porções grandes enchem as aves de amido em vez de ração equilibrada. Batata-doce mofada ou podre vai para o lixo: o Manual Veterinário Merck cita as micotoxinas como causa de doença em aves. Não é a mesma planta que a batata comum, mas descartar pedaços verdes ou brotados é um bom hábito com qualquer raiz armazenada.
+q: As galinhas podem comer batata-doce crua?
+a: Pedaços crus pequenos não são conhecidos como tóxicos, mas cozida é mais macia e digerível. Recomendamos cozida.
+q: As galinhas podem comer casca de batata-doce?
+a: A casca limpa de batata-doce cozida pode. Jogue fora cascas verdes, brotadas ou mofadas.
+q: Os pavões podem comer batata-doce?
+a: Sim, cozida e sem tempero, como petisco além de uma ração completa para aves de caça ou perus.
+## cauliflower
+name: Couve-flor
+obj: couve-flor
+lab: Sim
+summary: Sim. Floretes, talo e folhas, tudo em pequenas quantidades.
+answer: Sim. A couve-flor é um vegetal seguro para galinhas e pavões, crua ou cozida. As aves costumam preferir as folhas e os floretes macios. Pique pequeno ou pendure uma cabeça inteira para bicarem, e trate como lanche depois da ração completa.
+amount: Galinhas: alguns floretes ou folhas por ave, dentro do limite de 20 minutos.
+amount: Pavões: um punhado de floretes e folhas picados para o grupo.
+amount: Verduras e vegetais juntos abaixo de cerca de 10% da dieta diária.
+prep: Lave bem, principalmente folhas da horta.
+prep: Pique pequenos os floretes e o talo, ou pendure uma cabeça inteira.
+prep: Couve-flor cozida no vapor e fria também serve. Sem molho de queijo nem sal.
+prep: Retire sobras moles ou viscosas.
+risks: A couve-flor é de baixo risco. Como outras couves, em quantidades muito grandes toma o lugar da ração e pode amolecer as fezes. Brássicas de sabor forte em porções grandes podem dar gosto aos ovos, então modere se você come os ovos. Couve-flor gratinada ou com manteiga acrescenta sal e gordura, que os guias de extensão mandam evitar.
+q: As galinhas podem comer couve-flor crua?
+a: Sim. Pique pequeno ou pendure uma cabeça.
+q: As galinhas podem comer folhas de couve-flor?
+a: Sim. As folhas externas costumam ser a parte favorita. Lave antes.
+q: Os pavões podem comer couve-flor?
+a: Sim, picada, como parte dos vegetais da dieta.
+## pears
+name: Peras
+obj: peras
+lab: Sim, sem sementes
+summary: Sim. A polpa de pera madura é um petisco doce. Tire o miolo e as sementes.
+answer: Sim. A pera madura é uma fruta segura para galinhas e pavões. Como as de maçã, as sementes de pera contêm compostos que podem liberar cianeto quando mastigadas, então tire o miolo. Alguns pedaços depois da ração completa bastam, porque a pera é quase só açúcar e água.
+amount: Galinhas: alguns pedacinhos por ave, dentro do limite de 20 minutos.
+amount: Pavões: alguns pedaços para o grupo.
+amount: A fruta conta no limite de petiscos de cerca de 10%.
+prep: Lave a pera.
+prep: Tire o miolo e as sementes.
+prep: Fatie ou pique. Para pintinhos e garnisés, pedaços menores.
+prep: Recolha do galinheiro as peras caídas que fermentam.
+risks: As sementes são o motivo para tirar o miolo: as de maçã e pera contêm amigdalina, que pode liberar cianeto quando esmagada. Poucas sementes engolidas dificilmente fazem mal, mas não há motivo para oferecê-las. Fruta caída fermenta e atrai vespas, e fruta mofada contém micotoxinas que o Manual Veterinário Merck associa a doenças em aves. Fruta demais significa fezes aquosas.
+q: As galinhas podem comer sementes de pera?
+a: Melhor não. Como as de maçã, contêm amigdalina. Tire o miolo.
+q: As galinhas podem comer casca de pera?
+a: Sim. Lave a fruta e deixe a casca.
+q: Os pavões podem comer pera?
+a: Sim, sem miolo e picada, como petisco doce.
+## cantaloupe
+name: Melão
+obj: melão
+lab: Sim
+summary: Sim. Polpa, sementes e o interior da casca são um petisco de verão.
+answer: Sim. O melão cantalupo e outros melões doces são seguros para galinhas e pavões. As aves comem a polpa e as sementes e raspam a casca. É um lanche para o calor, quase todo água e açúcar, então dê uma fatia depois da ração completa e retire a casca no mesmo dia.
+amount: Galinhas: uma fatia para algumas aves, ou o que o bando come em cerca de 20 minutos.
+amount: Pavões: uma ou duas fatias para o grupo.
+amount: O melão conta, junto com as outras frutas, no limite de cerca de 10%.
+prep: Lave a casca, que tocou terra e mãos.
+prep: Corte uma fatia ou parta um melão pequeno ao meio. As sementes podem ficar.
+prep: Sirva na sombra e retire a casca antes que fermente.
+risks: O melão é de baixo risco, mas muito dá fezes aquosas e enche as aves de açúcar em vez de ração. A casca estraga rápido no calor e atrai moscas, vespas e ratos. Melão mofado contém micotoxinas, que o Manual Veterinário Merck cita como causa de doença em aves. O melão é um petisco, não substitui a água limpa.
+q: As galinhas podem comer sementes de melão?
+a: Sim. Deixe-as; as aves catam.
+q: As galinhas podem comer casca de melão?
+a: Elas bicam a parte macia de dentro. A casca dura costuma sobrar, então retire no mesmo dia.
+q: Os pavões podem comer melão?
+a: Sim, como petisco de verão em fatias pequenas.
+## pomegranate
+name: Romã
+obj: romã
+lab: Sim
+summary: Sim. As sementes (arilos) são as favoritas. A casca dura costuma sobrar.
+answer: Sim. As sementes de romã são um petisco de fruta seguro para galinhas e pavões, e muitas aves adoram tirar os arilos vermelhos de uma fruta aberta. São doces, então algumas colheres ou meia romã para um bando pequeno bastam depois da ração completa.
+amount: Galinhas: uma colher de sementes por ave, ou meia romã aberta para um bando pequeno.
+amount: Pavões: algumas colheres de sementes para o grupo.
+amount: A fruta fica dentro do limite de petiscos de cerca de 10%.
+prep: Abra a fruta para que alcancem as sementes.
+prep: Ou tire as sementes para um prato.
+prep: Retire depois a casca e a parte branca; as aves quase não comem.
+prep: Jogue fora frutas rachadas que estejam mofadas ou fermentadas.
+risks: A romã é de baixo risco em pequenas quantidades. As sementes são açucaradas, então uma porção grande significa fezes aquosas e menos apetite pela ração. A fruta que racha no pé muitas vezes mofa por dentro, e fruta mofada contém micotoxinas que o Manual Veterinário Merck associa a doenças em aves. O suco vermelho mancha penas e ovos, o que é inofensivo.
+q: As galinhas podem comer sementes de romã?
+a: Sim. Os arilos vermelhos são a parte que elas comem.
+q: As galinhas podem comer casca de romã?
+a: Costumam deixar. Não encontramos fonte avícola que a recomende, então retire.
+q: Os pavões podem comer romã?
+a: Sim, algumas sementes como petisco.
+## figs
+name: Figos
+obj: figos
+lab: Poucos
+summary: Alguns figos maduros estão bem. São muito doces e podem amolecer as fezes.
+answer: Sim, poucos. Figos maduros não são tóxicos para galinhas nem pavões, e as aves atacam os caídos. São muito ricos em açúcar e um pouco laxantes, então trate como lanche ocasional depois da ração completa e não deixe as aves se empanturrarem debaixo de uma figueira carregada.
+amount: Galinhas: um figo dividido entre duas ou três aves, de vez em quando.
+amount: Pavões: um ou dois figos para o grupo.
+amount: Figos secos são açúcar concentrado. Dê bem menos, picado.
+prep: Use figos frescos e maduros. Abra com a mão ou com faca.
+prep: Pique pequenos os figos secos e deixe de molho se estiverem duros.
+prep: Rastele os figos caídos que fermentam debaixo da árvore.
+risks: Açúcar e fibra são o problema: muitos figos de uma vez dão fezes moles e pegajosas e aves que largam a ração. Figos caídos fermentam rápido no calor, atraem vespas e mofam, e o Manual Veterinário Merck cita as micotoxinas como causa de doença em aves. A seiva leitosa das folhas e da fruta verde pode irritar a pele, então ofereça só fruta madura.
+q: As galinhas podem comer figos do pé?
+a: Alguns maduros, sim. Recolha a fruta caída que fermenta.
+q: As galinhas podem comer figo seco?
+a: Só um pouco, bem picado. Fruta seca é açúcar concentrado.
+q: Os pavões podem comer figos?
+a: Sim, um figo maduro de vez em quando como petisco.
+## yogurt
+name: Iogurte
+obj: iogurte
+lab: Natural, pouco
+summary: Uma colher de iogurte natural de vez em quando. Adoçado ou com sabor, não.
+answer: Só um pouco. O iogurte natural sem açúcar não faz mal a galinhas nem pavões, mas as aves digerem mal o açúcar do leite e laticínio demais amolece as fezes. Uma colher para algumas aves de vez em quando basta. Evite iogurtes com sabor, adoçados ou com adoçante.
+amount: Galinhas: uma colher para algumas aves, de vez em quando.
+amount: Pavões: uma ou duas colheres para o grupo.
+amount: Laticínios contam no limite de cerca de 10% e é melhor deixá-los de fora na maioria dos dias.
+prep: Use iogurte natural, sem fruta, açúcar ou adoçante.
+prep: Sirva um pouco num prato limpo, ou misture uma colher na ração molhada.
+prep: Retire o que sobrar em uma hora se estiver calor.
+risks: A lactose é o principal problema: as aves têm pouca enzima para digerir o açúcar do leite, então muito iogurte dá fezes aquosas. Iogurtes com sabor acrescentam açúcar e alguns light usam adoçantes. Iogurte no sol estraga rápido. As fontes que consultamos não confirmam que o iogurte cure doenças das aves; uma ave doente precisa de veterinário.
+q: Iogurte faz bem para galinhas?
+a: Um pouco de iogurte natural pode, mas é petisco, não remédio.
+q: As galinhas podem comer iogurte grego?
+a: Iogurte grego natural, uma colher de vez em quando. Sem mel nem fruta.
+q: Os pavões podem comer iogurte?
+a: Uma colherinha como petisco ocasional.
+## pumpkin-seeds
+name: Sementes de abóbora
+obj: sementes de abóbora
+lab: Sim
+summary: Sim. Sementes cruas de abóbora são um petisco crocante. Sementes salgadas de petisco, não.
+answer: Sim. Sementes de abóbora cruas, tiradas da fruta, são um petisco seguro para galinhas e pavões. Elas comem inteiras junto com a polpa fibrosa. Torradas também servem se forem sem nada. Sementes salgadas de petisco, não.
+amount: Galinhas: um punhadinho para algumas aves, ou as sementes e a polpa de uma abóbora para um bando.
+amount: Pavões: um punhado para o grupo.
+amount: As sementes são ricas em gordura, então contam no limite de cerca de 10%.
+prep: Tire as sementes e a polpa de uma abóbora fresca e sirva assim.
+prep: Ou torre sem óleo nem sal e deixe esfriar.
+prep: Não use sementes de petisco salgadas, temperadas ou com sabor.
+risks: Sementes de abóbora são de baixo risco quando puras. As salgadas são um problema de sal: o Manual Veterinário Merck descreve a intoxicação por sódio em aves. São ricas em gordura, então uma porção grande diária desequilibra a dieta. Diz-se muito que elas vermifugam galinhas; as fontes que consultamos não confirmam, então use um vermífugo indicado por veterinário.
+q: Sementes de abóbora vermifugam galinhas?
+a: As fontes que consultamos não mostram isso. Pergunte ao veterinário por um vermífugo adequado.
+q: As galinhas podem comer sementes de abóbora torradas?
+a: Sim, se forem sem sal, óleo ou tempero.
+q: Os pavões podem comer sementes de abóbora?
+a: Sim, cruas ou torradas sem nada, como petisco.
+## rhubarb
+name: Ruibarbo
+obj: ruibarbo
+lab: Não dar
+summary: Não dar. As folhas de ruibarbo têm muito ácido oxálico; mantenha a planta fora do galinheiro.
+answer: Não. Não dê ruibarbo a galinhas nem pavões. As folhas de ruibarbo são conhecidas pelo alto teor de ácido oxálico e consideradas venenosas para pessoas e animais. Os talos têm menos, mas não há bom motivo para oferecer qualquer parte da planta. Cerque o ruibarbo da horta.
+amount: Galinhas: nada, nem folhas nem talos.
+amount: Pavões: nada. Não há estudos com pavões, então vale a resposta cautelosa.
+amount: Tortas e doces de ruibarbo ainda acrescentam açúcar e gordura.
+prep: Cerque os canteiros de ruibarbo ou deixe-os fora do alcance das aves soltas.
+prep: Não jogue folhas de ruibarbo no composto onde as aves ciscam.
+prep: Se uma ave comeu muitas folhas, ligue para o veterinário e diga o quê e quanto.
+risks: O ácido oxálico se liga ao cálcio. Nas poedeiras o cálcio importa para a casca do ovo além da própria ave, mais um motivo para afastar uma planta rica em oxalatos. Aves soltas costumam ignorar o ruibarbo, mas as jovens ou entediadas podem bicar folhas novas. Considere a planta inteira fora do cardápio.
+q: As galinhas podem comer folhas de ruibarbo?
+a: Não. As folhas são a parte mais venenosa.
+q: As galinhas podem comer talos de ruibarbo?
+a: Não recomendamos. Têm menos ácido oxálico, mas não acrescentam nada de que a ave precise.
+q: Os pavões podem comer ruibarbo?
+a: Não. Mantenha os pavões longe da planta.
+## zucchini
+name: Abobrinha
+obj: abobrinha
+lab: Sim
+summary: Sim. Crua ou cozida, em rodelas ou aberta, inclusive abobrinhas que cresceram demais.
+answer: Sim. A abobrinha é um vegetal seguro e suculento para galinhas e pavões. Abra ao comprido uma que cresceu demais e as aves vão tirar as sementes e a polpa macia. Ofereça depois da ração completa, crua ou cozida sem nada.
+amount: Galinhas: meia abobrinha aberta para algumas aves, dentro do limite de 20 minutos.
+amount: Pavões: algumas rodelas ou uma abobrinha aberta para o grupo.
+amount: Os vegetais contam no limite de petiscos de cerca de 10%.
+prep: Lave.
+prep: Abra ao comprido ou corte em rodelas. Rale para os pintinhos.
+prep: Abobrinha cozida e fria, sem óleo, sal ou alho, também serve.
+prep: Retire as sobras moles no mesmo dia.
+risks: A abobrinha é de baixo risco. É quase só água, então muito dá fezes moles e pouca nutrição. Uma abobrinha muito amarga é uma exceção rara em qualquer abóbora, porque o amargor pode indicar muita cucurbitacina; jogue fora em vez de dar às aves. Vegetais mofados ou viscosos vão para o lixo.
+q: As galinhas podem comer abobrinha crua?
+a: Sim. Abra ou corte em rodelas.
+q: As galinhas podem comer folhas e flores de abobrinha?
+a: As flores, sim. As folhas são ásperas e costumam sobrar.
+q: Os pavões podem comer abobrinha?
+a: Sim, em rodelas ou aberta, como parte dos vegetais.

@@ -890,3 +890,199 @@ q: Ist benutzter Kaffeesatz im Stall unbedenklich?
 a: Halten Sie ihn fern. Benutzter Kaffeesatz enthält noch Koffein, und eine sichere Verwendung bei Hühnern ist nicht belegt.
 q: Dürfen Pfauen Kaffeesatz essen?
 a: Nein. Meiden Sie jedes Koffein.
+
+## sweet-potatoes
+name: Süßkartoffeln
+obj: Süßkartoffeln
+lab: Am besten gekocht
+summary: Ja, gekocht und ungewürzt. Schale mit grünen oder gekeimten Stellen weglassen.
+answer: Ja. Gekochte, ungewürzte Süßkartoffel ist ein sicheres Leckerli für Hühner und Pfauen, und die meisten Vögel lieben das weiche orange Fruchtfleisch. Gekocht ist sie leichter verdaulich und leichter zu picken. Bieten Sie sie als Brei oder in kleinen Würfeln nach dem Alleinfutter an, ohne Butter, Zucker oder Salz.
+amount: Hühner: ein bis zwei Esslöffel Brei oder Würfel pro Tier, innerhalb dessen, was die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein paar Löffel für die Gruppe, als Teil des Gemüses, das Extension-Empfehlungen zusätzlich zu einem Alleinfutter vorsehen.
+amount: Süßkartoffel ist stärkereich und zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Backen, kochen oder dämpfen Sie sie ohne Butter, Öl, Zucker oder Salz.
+prep: Vollständig abkühlen lassen und zerdrücken oder klein würfeln.
+prep: Grüne, gekeimte oder schimmelige Stellen vor dem Kochen wegschneiden.
+prep: Reste noch am selben Tag entfernen, denn gekochte Stärke wird bei Wärme schnell sauer.
+risks: Gekocht und ungewürzt ist Süßkartoffel risikoarm. Große Portionen füllen die Vögel mit Stärke statt mit ausgewogenem Futter. Schimmelige oder faulende Süßkartoffeln gehören in den Müll: Das Merck Veterinary Manual nennt Schimmelpilzgifte als Krankheitsursache bei Geflügel. Süßkartoffel ist nicht dieselbe Pflanze wie die Kartoffel, doch grüne, gekeimte Stücke auszusortieren ist bei jeder gelagerten Knolle eine gute Gewohnheit.
+q: Dürfen Hühner rohe Süßkartoffel essen?
+a: Kleine rohe Stücke gelten nicht als giftig, aber gekocht ist sie weicher und besser verdaulich. Wir empfehlen gekocht.
+q: Dürfen Hühner Süßkartoffelschalen essen?
+a: Saubere Schale von gekochter Süßkartoffel ist in Ordnung. Grüne, gekeimte oder schimmelige Schale wegwerfen.
+q: Dürfen Pfauen Süßkartoffel essen?
+a: Ja, gekocht und ungewürzt, als Leckerli zusätzlich zu einem Alleinfutter für Wildgeflügel oder Puten.
+## cauliflower
+name: Blumenkohl
+obj: Blumenkohl
+lab: Ja
+summary: Ja. Röschen, Strunk und Blätter, alles in kleinen Mengen.
+answer: Ja. Blumenkohl ist ein sicheres Gemüse für Hühner und Pfauen, roh oder gekocht. Die Vögel mögen meist die Blätter und die zarten Röschen am liebsten. Schneiden Sie ihn klein oder hängen Sie einen ganzen Kopf zum Picken auf, und geben Sie ihn als Snack nach dem Alleinfutter.
+amount: Hühner: ein paar Röschen oder Blätter pro Tier, innerhalb der 20-Minuten-Grenze.
+amount: Pfauen: eine Handvoll gehackter Röschen und Blätter für die Gruppe.
+amount: Grünzeug und Gemüse zusammen unter etwa 10 % der Tagesration.
+prep: Gut waschen, besonders Blätter aus dem Garten.
+prep: Röschen und Strunk klein schneiden oder einen ganzen Kopf aufhängen.
+prep: Gedämpfter, abgekühlter Blumenkohl geht auch. Ohne Käsesoße und Salz.
+prep: Weiche oder schleimige Reste entfernen.
+risks: Blumenkohl ist risikoarm. Wie andere Kohlarten verdrängt er in sehr großen Mengen das Futter und kann den Kot weicher machen. Kräftig schmeckende Kohlgemüse können in großen Portionen den Geschmack der Eier beeinflussen, also maßvoll bleiben, wenn Sie die Eier essen. Überbackener oder gebutterter Blumenkohl bringt Salz und Fett mit, wovon Extension-Empfehlungen abraten.
+q: Dürfen Hühner rohen Blumenkohl essen?
+a: Ja. Klein schneiden oder einen Kopf aufhängen.
+q: Dürfen Hühner Blumenkohlblätter essen?
+a: Ja. Die äußeren Blätter sind oft ihr Lieblingsteil. Vorher waschen.
+q: Dürfen Pfauen Blumenkohl essen?
+a: Ja, gehackt, als Teil des Gemüses in ihrer Ernährung.
+## pears
+name: Birnen
+obj: Birnen
+lab: Ja, ohne Kerne
+summary: Ja. Reifes Birnenfleisch ist ein süßes Leckerli. Kerngehäuse und Kerne entfernen.
+answer: Ja. Reife Birne ist ein sicheres Obst für Hühner und Pfauen. Wie Apfelkerne enthalten Birnenkerne Stoffe, die beim Zerkauen Blausäure freisetzen können, also das Kerngehäuse herausschneiden. Ein paar Stücke nach dem Alleinfutter genügen, denn Birnen bestehen vor allem aus Zucker und Wasser.
+amount: Hühner: ein paar kleine Stücke pro Tier, innerhalb der 20-Minuten-Grenze.
+amount: Pfauen: ein paar Stücke für die Gruppe.
+amount: Obst zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Die Birne waschen.
+prep: Kerngehäuse und Kerne herausschneiden.
+prep: In Scheiben oder Stücke schneiden. Für Küken und Zwerghühner kleiner.
+prep: Heruntergefallene, gärende Birnen aus dem Auslauf sammeln.
+risks: Die Kerne sind der Grund für das Entkernen: Apfel- und Birnenkerne enthalten Amygdalin, das zerkleinert Blausäure freisetzen kann. Ein paar verschluckte Kerne schaden einem Vogel kaum, aber es gibt keinen Grund, sie zu füttern. Fallobst gärt und lockt Wespen an, und schimmeliges Obst enthält Schimmelpilzgifte, die das Merck Veterinary Manual mit Geflügelkrankheiten in Verbindung bringt. Zu viel Obst bedeutet wässrigen Kot.
+q: Dürfen Hühner Birnenkerne essen?
+a: Besser nicht. Wie Apfelkerne enthalten sie Amygdalin. Kerngehäuse entfernen.
+q: Dürfen Hühner Birnenschale essen?
+a: Ja. Die Frucht waschen und die Schale dranlassen.
+q: Dürfen Pfauen Birnen essen?
+a: Ja, entkernt und klein geschnitten, als süßes Leckerli.
+## cantaloupe
+name: Zuckermelone
+obj: Zuckermelone
+lab: Ja
+summary: Ja. Fruchtfleisch, Kerne und die Innenseite der Schale sind ein Sommer-Leckerli.
+answer: Ja. Cantaloupe und andere Zuckermelonen sind für Hühner und Pfauen sicher. Die Vögel fressen Fruchtfleisch und Kerne und picken die Schale sauber. Es ist ein Snack für heiße Tage, vor allem Wasser und Zucker, also eine Scheibe nach dem Alleinfutter geben und die Schale noch am selben Tag entfernen.
+amount: Hühner: eine Scheibe für mehrere Tiere, oder so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein bis zwei Scheiben für die Gruppe.
+amount: Melone zählt zusammen mit anderem Obst zur Grenze von etwa 10 %.
+prep: Die Schale waschen, denn sie war mit Erde und Händen in Kontakt.
+prep: Eine Scheibe abschneiden oder eine kleine Melone halbieren. Die Kerne dürfen drin bleiben.
+prep: Im Schatten anbieten und die Schale wegräumen, bevor sie gärt.
+risks: Melone ist risikoarm, aber viel davon führt zu wässrigem Kot und füllt die Vögel mit Zucker statt Futter. Die Schale verdirbt bei Wärme schnell und lockt Fliegen, Wespen und Ratten an. Schimmelige Melone enthält Schimmelpilzgifte, die das Merck Veterinary Manual als Krankheitsursache bei Geflügel nennt. Melone ist ein Leckerli und kein Ersatz für sauberes Trinkwasser.
+q: Dürfen Hühner Melonenkerne essen?
+a: Ja. Einfach drinlassen; die Vögel picken sie heraus.
+q: Dürfen Hühner Melonenschale essen?
+a: Sie picken die weiche Innenseite. Die harte Außenschale bleibt meist liegen, also am selben Tag entfernen.
+q: Dürfen Pfauen Melone essen?
+a: Ja, als Sommer-Leckerli in kleinen Scheiben.
+## pomegranate
+name: Granatapfel
+obj: Granatapfel
+lab: Ja
+summary: Ja. Die Kerne (Arillen) sind beliebt. Die ledrige Schale bleibt meist liegen.
+answer: Ja. Granatapfelkerne sind ein sicheres Obst-Leckerli für Hühner und Pfauen, und viele Vögel picken die roten Kerne begeistert aus einer aufgebrochenen Frucht. Sie sind süß, also reichen ein paar Löffel oder ein halber Granatapfel für eine kleine Gruppe nach dem Alleinfutter.
+amount: Hühner: ein Löffel Kerne pro Tier oder ein halber aufgebrochener Granatapfel für eine kleine Gruppe.
+amount: Pfauen: ein paar Löffel Kerne für die Gruppe.
+amount: Obst bleibt innerhalb der Leckerli-Grenze von etwa 10 %.
+prep: Die Frucht aufbrechen, damit die Vögel an die Kerne kommen.
+prep: Oder die Kerne in eine Schale geben.
+prep: Schale und weiße Haut danach entfernen; die Vögel fressen sie kaum.
+prep: Aufgeplatzte Früchte, die schimmeln oder gären, wegwerfen.
+risks: Granatapfel ist in kleinen Mengen risikoarm. Die Kerne sind zuckerhaltig, eine große Portion bedeutet also wässrigen Kot und weniger Appetit auf Futter. Am Baum aufgeplatzte Früchte schimmeln oft innen, und schimmeliges Obst enthält Schimmelpilzgifte, die das Merck Veterinary Manual mit Geflügelkrankheiten in Verbindung bringt. Der rote Saft färbt Federn und Eier, was harmlos ist.
+q: Dürfen Hühner Granatapfelkerne essen?
+a: Ja. Die roten Arillen sind der Teil, den sie fressen.
+q: Dürfen Hühner Granatapfelschale essen?
+a: Sie lassen sie meist liegen. Wir haben keine Geflügelquelle gefunden, die die Schale empfiehlt, also entfernen.
+q: Dürfen Pfauen Granatapfel essen?
+a: Ja, ein paar Kerne als Leckerli.
+## figs
+name: Feigen
+obj: Feigen
+lab: Wenige
+summary: Ein paar reife Feigen sind in Ordnung. Sie sind sehr süß und können den Kot weicher machen.
+answer: Ja, wenige. Reife Feigen sind für Hühner und Pfauen nicht giftig, und die Vögel stürzen sich auf heruntergefallene Früchte. Sie enthalten sehr viel Zucker und wirken leicht abführend, also nur gelegentlich nach dem Alleinfutter geben und die Vögel nicht unter einem vollen Feigenbaum schlemmen lassen.
+amount: Hühner: eine Feige für zwei oder drei Tiere, ab und zu.
+amount: Pfauen: ein bis zwei Feigen für die Gruppe.
+amount: Getrocknete Feigen sind konzentrierter Zucker. Viel weniger geben, klein gehackt.
+prep: Frische, reife Feigen verwenden. Aufreißen oder aufschneiden.
+prep: Getrocknete Feigen klein hacken und kurz einweichen, wenn sie hart sind.
+prep: Gärende, heruntergefallene Feigen unter dem Baum zusammenrechen.
+risks: Zucker und Ballaststoffe sind das Problem: Viele Feigen auf einmal führen zu weichem, klebrigem Kot, und die Vögel lassen ihr Futter stehen. Heruntergefallene Feigen gären bei Wärme schnell, locken Wespen an und schimmeln, und das Merck Veterinary Manual nennt Schimmelpilzgifte als Krankheitsursache bei Geflügel. Der Milchsaft aus Blättern und unreifen Früchten kann die Haut reizen, also nur reife Früchte anbieten.
+q: Dürfen Hühner Feigen vom Baum essen?
+a: Ein paar reife, ja. Gärendes Fallobst einsammeln.
+q: Dürfen Hühner getrocknete Feigen essen?
+a: Nur wenig, klein gehackt. Trockenobst ist konzentrierter Zucker.
+q: Dürfen Pfauen Feigen essen?
+a: Ja, ab und zu eine reife Feige als Leckerli.
+## yogurt
+name: Joghurt
+obj: Joghurt
+lab: Naturjoghurt, wenig
+summary: Ab und zu ein Löffel Naturjoghurt. Gesüßter oder Fruchtjoghurt nicht.
+answer: Nur wenig. Ungesüßter Naturjoghurt schadet Hühnern und Pfauen nicht, aber Vögel verdauen Milchzucker schlecht, und zu viel Milchprodukt macht den Kot weich. Ein Löffel für mehrere Tiere ab und zu genügt. Frucht-, gesüßte oder mit Süßstoff versetzte Joghurts weglassen.
+amount: Hühner: ein Löffel für mehrere Tiere, gelegentlich.
+amount: Pfauen: ein bis zwei Löffel für die Gruppe.
+amount: Milchprodukte zählen zur Grenze von etwa 10 % und bleiben an den meisten Tagen besser weg.
+prep: Ungesüßten Naturjoghurt ohne Frucht, Zucker oder Süßstoff verwenden.
+prep: Wenig in einer sauberen Schale anbieten oder einen Löffel unter eingeweichtes Futter mischen.
+prep: Reste bei Wärme innerhalb einer Stunde entfernen.
+risks: Laktose ist das Hauptproblem: Vögeln fehlt weitgehend das Enzym zur Verdauung von Milchzucker, also führt viel Joghurt zu wässrigem Kot. Fruchtjoghurts bringen Zucker mit, und manche fettarmen Produkte enthalten Süßstoffe. Joghurt in der Sonne verdirbt schnell. Dass Joghurt Geflügelkrankheiten heilt, stützen die geprüften Quellen nicht; ein krankes Tier braucht einen Tierarzt.
+q: Ist Joghurt gut für Hühner?
+a: Ein wenig Naturjoghurt ist in Ordnung, aber er ist ein Leckerli, kein Medikament.
+q: Dürfen Hühner griechischen Joghurt essen?
+a: Griechischen Naturjoghurt, ab und zu einen Löffel. Ohne Honig oder Frucht.
+q: Dürfen Pfauen Joghurt essen?
+a: Ein kleiner Löffel als gelegentliches Leckerli.
+## pumpkin-seeds
+name: Kürbiskerne
+obj: Kürbiskerne
+lab: Ja
+summary: Ja. Rohe Kerne aus dem Kürbis sind ein knuspriges Leckerli. Gesalzene Snack-Kerne nicht.
+answer: Ja. Rohe Kürbiskerne direkt aus der Frucht sind ein sicheres Leckerli für Hühner und Pfauen. Die Vögel fressen sie ganz, zusammen mit dem faserigen Inneren. Geröstete Kerne gehen auch, wenn sie ungewürzt sind. Gesalzene Snack-Kerne nicht.
+amount: Hühner: eine kleine Handvoll für mehrere Tiere oder Kerne und Inneres eines Kürbisses für eine Gruppe.
+amount: Pfauen: eine Handvoll für die Gruppe.
+amount: Kerne sind fettreich und zählen zur Leckerli-Grenze von etwa 10 %.
+prep: Kerne und Fasern aus einem frischen Kürbis holen und so anbieten.
+prep: Oder ohne Öl und Salz rösten und abkühlen lassen.
+prep: Keine gesalzenen, gewürzten oder aromatisierten Snack-Kerne verwenden.
+risks: Ungewürzt sind Kürbiskerne risikoarm. Gesalzene Kerne sind ein Salzproblem: Das Merck Veterinary Manual beschreibt Natriumvergiftung bei Geflügel. Kerne sind fettreich, eine große tägliche Portion bringt die Ration aus dem Gleichgewicht. Oft heißt es, Kürbiskerne entwurmen Hühner; die geprüften Quellen stützen das nicht, also bei Bedarf ein vom Tierarzt empfohlenes Wurmmittel verwenden.
+q: Entwurmen Kürbiskerne Hühner?
+a: Die geprüften Quellen zeigen das nicht. Fragen Sie den Tierarzt nach einem geeigneten Wurmmittel.
+q: Dürfen Hühner geröstete Kürbiskerne essen?
+a: Ja, wenn ohne Salz, Öl und Gewürze.
+q: Dürfen Pfauen Kürbiskerne essen?
+a: Ja, roh oder ungewürzt geröstet, als Leckerli.
+## rhubarb
+name: Rhabarber
+obj: Rhabarber
+lab: Nicht füttern
+summary: Nicht füttern. Rhabarberblätter enthalten viel Oxalsäure; die Pflanze aus dem Auslauf fernhalten.
+answer: Nein. Füttern Sie Hühnern und Pfauen keinen Rhabarber. Rhabarberblätter sind für ihren hohen Oxalsäuregehalt bekannt und gelten für Menschen und Tiere als giftig. Die Stiele enthalten weniger, aber es gibt keinen guten Grund, irgendeinen Teil der Pflanze anzubieten. Zäunen Sie Rhabarber im Garten ein.
+amount: Hühner: nichts, weder Blätter noch Stiele.
+amount: Pfauen: nichts. Es gibt keine Studie an Pfauen, also gilt die vorsichtige Antwort.
+amount: Rhabarberkuchen und -desserts bringen zusätzlich Zucker und Fett.
+prep: Rhabarberbeete einzäunen oder außer Reichweite freilaufender Vögel halten.
+prep: Rhabarberblätter nicht auf den Kompost werfen, in dem die Vögel scharren.
+prep: Hat ein Tier viele Blätter gefressen, den Tierarzt anrufen und sagen, was und wie viel.
+risks: Oxalsäure bindet Kalzium. Bei Legehennen ist Kalzium für die Eierschale ebenso wichtig wie für das Tier selbst, ein weiterer Grund, eine oxalatreiche Pflanze fernzuhalten. Freilaufende Vögel ignorieren Rhabarber meist, junge oder gelangweilte Tiere picken aber an frischen Blättern. Betrachten Sie die ganze Pflanze als tabu.
+q: Dürfen Hühner Rhabarberblätter essen?
+a: Nein. Die Blätter sind der giftigste Teil.
+q: Dürfen Hühner Rhabarberstiele essen?
+a: Wir raten ab. Sie enthalten weniger Oxalsäure, liefern aber nichts, was der Vogel braucht.
+q: Dürfen Pfauen Rhabarber essen?
+a: Nein. Halten Sie Pfauen von der Pflanze fern.
+## zucchini
+name: Zucchini
+obj: Zucchini
+lab: Ja
+summary: Ja. Roh oder gekocht, in Scheiben oder aufgeschnitten, auch überwachsene Exemplare.
+answer: Ja. Zucchini ist ein sicheres, wasserreiches Gemüse für Hühner und Pfauen. Schneiden Sie eine zu groß geratene Zucchini längs auf, und die Vögel holen Kerne und weiches Fruchtfleisch heraus. Nach dem Alleinfutter anbieten, roh oder ungewürzt gekocht.
+amount: Hühner: eine halbe aufgeschnittene Zucchini für mehrere Tiere, innerhalb der 20-Minuten-Grenze.
+amount: Pfauen: ein paar Scheiben oder eine aufgeschnittene Zucchini für die Gruppe.
+amount: Gemüse zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Waschen.
+prep: Längs aufschneiden oder in Scheiben schneiden. Für Küken raspeln.
+prep: Gekochte, abgekühlte Zucchini ohne Öl, Salz oder Knoblauch geht auch.
+prep: Weiche Reste noch am selben Tag entfernen.
+risks: Zucchini ist risikoarm. Sie besteht fast nur aus Wasser, viel davon bringt also weichen Kot und wenig Nährwert. Eine sehr bittere Zucchini ist bei allen Kürbisgewächsen eine seltene Ausnahme, denn Bitterkeit kann auf viel Cucurbitacin hinweisen; werfen Sie bittere Exemplare weg, statt sie zu verfüttern. Schimmeliges oder schleimiges Gemüse gehört in den Müll.
+q: Dürfen Hühner rohe Zucchini essen?
+a: Ja. Aufschneiden oder in Scheiben schneiden.
+q: Dürfen Hühner Zucchiniblätter und -blüten essen?
+a: Die Blüten ja. Die Blätter sind stachelig und bleiben meist liegen.
+q: Dürfen Pfauen Zucchini essen?
+a: Ja, in Scheiben oder aufgeschnitten, als Teil ihres Gemüses.

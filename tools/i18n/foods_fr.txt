@@ -890,3 +890,199 @@ q: Le marc de café usagé est-il sans danger dans le poulailler ?
 a: Gardez-le à l’écart. Le marc usagé contient encore de la caféine, et un usage sans danger autour des poules n’est pas établi.
 q: Les paons peuvent-ils manger du marc de café ?
 a: Non. Évitez toute caféine.
+
+## sweet-potatoes
+name: Patate douce
+obj: de la patate douce
+lab: Plutôt cuite
+summary: Oui, cuite et nature. Écartez la peau et les parties vertes ou germées.
+answer: Oui. La patate douce cuite et nature est une friandise sûre pour les poules et les paons, et la plupart adorent sa chair orange et tendre. Cuite, elle se digère et se picore plus facilement. Proposez-la en purée ou en petits dés après l’aliment complet, sans beurre, sucre ni sel.
+amount: Poules : une ou deux cuillerées de purée ou de dés par oiseau, dans la limite de ce que le groupe finit en 20 minutes environ.
+amount: Paons : quelques cuillerées pour le groupe, comme une partie des légumes que les recommandations d’extension prévoient en plus d’une ration complète.
+amount: La patate douce est riche en amidon et compte dans la limite d’environ 10 % de friandises.
+prep: Faites-la cuire au four, à l’eau ou à la vapeur, sans beurre, huile, sucre ni sel.
+prep: Laissez-la refroidir complètement puis écrasez-la ou coupez-la en petits dés.
+prep: Retirez les parties vertes, germées ou moisies avant la cuisson.
+prep: Enlevez les restes le jour même : l’amidon cuit tourne vite à la chaleur.
+risks: Cuite et nature, la patate douce présente peu de risques. De grosses portions remplissent les oiseaux d’amidon au lieu d’un aliment équilibré. Une patate douce moisie ou pourrie va à la poubelle : le Manuel vétérinaire Merck cite les mycotoxines comme cause de maladie chez les volailles. Ce n’est pas la même plante que la pomme de terre, mais écarter les morceaux verts ou germés est une bonne habitude avec tout tubercule stocké.
+q: Les poules peuvent-elles manger de la patate douce crue ?
+a: De petits morceaux crus ne sont pas connus pour être toxiques, mais cuite elle est plus tendre et digeste. Nous conseillons cuite.
+q: Les poules peuvent-elles manger la peau de la patate douce ?
+a: La peau propre d’une patate douce cuite convient. Jetez la peau verte, germée ou moisie.
+q: Les paons peuvent-ils manger de la patate douce ?
+a: Oui, cuite et nature, en friandise en plus d’une ration complète pour gibier à plumes ou dindes.
+## cauliflower
+name: Chou-fleur
+obj: du chou-fleur
+lab: Oui
+summary: Oui. Fleurettes, tige et feuilles, le tout en petites quantités.
+answer: Oui. Le chou-fleur est un légume sûr pour les poules et les paons, cru ou cuit. Les oiseaux préfèrent souvent les feuilles et les fleurettes tendres. Hachez-le finement ou suspendez une tête entière à picorer, et donnez-le en en-cas après l’aliment complet.
+amount: Poules : quelques fleurettes ou feuilles par oiseau, dans la limite des 20 minutes.
+amount: Paons : une poignée de fleurettes et de feuilles hachées pour le groupe.
+amount: Verdure et légumes ensemble sous 10 % environ de la ration du jour.
+prep: Lavez-le bien, surtout les feuilles du jardin.
+prep: Hachez les fleurettes et la tige, ou suspendez une tête entière.
+prep: Le chou-fleur cuit à la vapeur et refroidi convient aussi. Sans sauce au fromage ni sel.
+prep: Retirez les restes mous ou visqueux.
+risks: Le chou-fleur présente peu de risques. Comme les autres choux, en très grande quantité il remplace l’aliment et peut ramollir les fientes. Les crucifères au goût prononcé en grosses portions peuvent parfumer les œufs, donc restez modéré si vous mangez les œufs. Le gratin de chou-fleur ou le chou-fleur au beurre apportent sel et graisses, que les recommandations d’extension conseillent d’éviter.
+q: Les poules peuvent-elles manger du chou-fleur cru ?
+a: Oui. Hachez-le ou suspendez une tête.
+q: Les poules peuvent-elles manger les feuilles de chou-fleur ?
+a: Oui. Les feuilles extérieures sont souvent leur partie préférée. Lavez-les avant.
+q: Les paons peuvent-ils manger du chou-fleur ?
+a: Oui, haché, dans la part de légumes de leur alimentation.
+## pears
+name: Poires
+obj: des poires
+lab: Oui, sans pépins
+summary: Oui. La chair de poire mûre est une friandise sucrée. Retirez le trognon et les pépins.
+answer: Oui. La poire mûre est un fruit sûr pour les poules et les paons. Comme ceux de la pomme, les pépins de poire contiennent des composés qui peuvent libérer du cyanure une fois mâchés : retirez donc le trognon. Quelques morceaux après l’aliment complet suffisent, car la poire est surtout faite de sucre et d’eau.
+amount: Poules : quelques petits morceaux par oiseau, dans la limite des 20 minutes.
+amount: Paons : quelques morceaux pour le groupe.
+amount: Les fruits comptent dans la limite d’environ 10 % de friandises.
+prep: Lavez la poire.
+prep: Retirez le trognon et les pépins.
+prep: Coupez-la en tranches ou en morceaux. Plus petits pour les poussins et les poules naines.
+prep: Ramassez dans l’enclos les poires tombées qui fermentent.
+risks: Les pépins sont la raison d’enlever le trognon : ceux de la pomme et de la poire contiennent de l’amygdaline, qui peut libérer du cyanure une fois écrasée. Quelques pépins avalés ont peu de chances de nuire à un oiseau, mais rien ne justifie de les donner. Les fruits tombés fermentent et attirent les guêpes, et les fruits moisis contiennent des mycotoxines que le Manuel vétérinaire Merck associe à des maladies des volailles. Trop de fruits donnent des fientes liquides.
+q: Les poules peuvent-elles manger des pépins de poire ?
+a: Mieux vaut pas. Comme ceux de la pomme, ils contiennent de l’amygdaline. Retirez le trognon.
+q: Les poules peuvent-elles manger la peau de la poire ?
+a: Oui. Lavez le fruit et laissez la peau.
+q: Les paons peuvent-ils manger des poires ?
+a: Oui, sans trognon et en morceaux, en friandise sucrée.
+## cantaloupe
+name: Melon
+obj: du melon
+lab: Oui
+summary: Oui. La chair, les graines et l’intérieur de l’écorce font une friandise d’été.
+answer: Oui. Le melon charentais (cantaloup) et les autres melons sucrés sont sûrs pour les poules et les paons. Les oiseaux mangent la chair et les graines et nettoient l’écorce. C’est un en-cas pour les jours chauds, surtout de l’eau et du sucre : donnez une tranche après l’aliment complet et retirez l’écorce le jour même.
+amount: Poules : une tranche pour quelques oiseaux, ou ce que le groupe finit en 20 minutes environ.
+amount: Paons : une ou deux tranches pour le groupe.
+amount: Le melon compte, avec les autres fruits, dans la limite d’environ 10 %.
+prep: Lavez l’écorce, qui a touché la terre et les mains.
+prep: Coupez une tranche ou un petit melon en deux. Les graines peuvent rester.
+prep: Servez-le à l’ombre et retirez l’écorce avant qu’elle ne fermente.
+risks: Le melon présente peu de risques, mais en grande quantité il donne des fientes liquides et remplit les oiseaux de sucre au lieu d’aliment. L’écorce s’abîme vite à la chaleur et attire mouches, guêpes et rats. Le melon moisi contient des mycotoxines, que le Manuel vétérinaire Merck cite comme cause de maladie chez les volailles. Le melon est une friandise, pas un substitut à l’eau propre.
+q: Les poules peuvent-elles manger des graines de melon ?
+a: Oui. Laissez-les ; les oiseaux les picorent.
+q: Les poules peuvent-elles manger l’écorce du melon ?
+a: Elles picorent l’intérieur tendre. L’écorce dure reste souvent, retirez-la le jour même.
+q: Les paons peuvent-ils manger du melon ?
+a: Oui, en friandise d’été, en petites tranches.
+## pomegranate
+name: Grenade
+obj: de la grenade
+lab: Oui
+summary: Oui. Les grains (arilles) sont très appréciés. L’écorce coriace reste souvent.
+answer: Oui. Les grains de grenade sont une friandise fruitée sûre pour les poules et les paons, et beaucoup d’oiseaux adorent extraire les arilles rouges d’un fruit ouvert. Ils sont sucrés : quelques cuillerées ou une demi-grenade pour un petit groupe suffisent après l’aliment complet.
+amount: Poules : une cuillerée de grains par oiseau, ou une demi-grenade ouverte pour un petit groupe.
+amount: Paons : quelques cuillerées de grains pour le groupe.
+amount: Les fruits restent dans la limite d’environ 10 % de friandises.
+prep: Ouvrez le fruit pour que les oiseaux atteignent les grains.
+prep: Ou égrenez-le dans une coupelle.
+prep: Retirez ensuite l’écorce et les membranes ; les oiseaux les mangent rarement.
+prep: Jetez les fruits fendus moisis ou fermentés.
+risks: La grenade présente peu de risques en petites quantités. Les grains sont sucrés : une grosse portion signifie des fientes liquides et moins d’appétit pour l’aliment. Les fruits qui éclatent sur l’arbre moisissent souvent à l’intérieur, et les fruits moisis contiennent des mycotoxines que le Manuel vétérinaire Merck associe à des maladies des volailles. Le jus rouge tache plumes et œufs, sans danger.
+q: Les poules peuvent-elles manger des grains de grenade ?
+a: Oui. Les arilles rouges sont la partie qu’elles mangent.
+q: Les poules peuvent-elles manger l’écorce de grenade ?
+a: Elles la laissent en général. Nous n’avons trouvé aucune source avicole qui la recommande, retirez-la donc.
+q: Les paons peuvent-ils manger de la grenade ?
+a: Oui, quelques grains en friandise.
+## figs
+name: Figues
+obj: des figues
+lab: Quelques-unes
+summary: Quelques figues mûres, ça va. Elles sont très sucrées et peuvent ramollir les fientes.
+answer: Oui, quelques-unes. Les figues mûres ne sont pas toxiques pour les poules ni pour les paons, et les oiseaux se jettent sur celles qui tombent. Elles sont très sucrées et légèrement laxatives : donnez-les de temps en temps après l’aliment complet et évitez que les oiseaux se gavent sous un figuier chargé.
+amount: Poules : une figue pour deux ou trois oiseaux, de temps en temps.
+amount: Paons : une ou deux figues pour le groupe.
+amount: Les figues sèches sont du sucre concentré. Donnez-en beaucoup moins, hachées.
+prep: Utilisez des figues fraîches et mûres. Ouvrez-les à la main ou au couteau.
+prep: Hachez les figues sèches et faites-les tremper un peu si elles sont dures.
+prep: Ratissez sous l’arbre les figues tombées qui fermentent.
+risks: Le sucre et les fibres posent problème : beaucoup de figues d’un coup donnent des fientes molles et collantes, et les oiseaux délaissent leur aliment. Les figues tombées fermentent vite à la chaleur, attirent les guêpes et moisissent, et le Manuel vétérinaire Merck cite les mycotoxines comme cause de maladie chez les volailles. La sève laiteuse des feuilles et des fruits verts peut irriter la peau, donc ne proposez que des fruits mûrs.
+q: Les poules peuvent-elles manger les figues du figuier ?
+a: Quelques figues mûres, oui. Ramassez les fruits tombés qui fermentent.
+q: Les poules peuvent-elles manger des figues sèches ?
+a: Seulement un peu, hachées. Les fruits secs sont du sucre concentré.
+q: Les paons peuvent-ils manger des figues ?
+a: Oui, une figue mûre de temps en temps en friandise.
+## yogurt
+name: Yaourt
+obj: du yaourt
+lab: Nature, un peu
+summary: Une cuillerée de yaourt nature de temps en temps. Sucré ou aromatisé, non.
+answer: Un peu seulement. Le yaourt nature non sucré n’est pas nocif pour les poules ni les paons, mais les oiseaux digèrent mal le sucre du lait et trop de produits laitiers ramollissent les fientes. Une cuillerée pour quelques oiseaux de temps en temps suffit. Évitez les yaourts aromatisés, sucrés ou aux édulcorants.
+amount: Poules : une cuillerée pour quelques oiseaux, de temps en temps.
+amount: Paons : une ou deux cuillerées pour le groupe.
+amount: Les produits laitiers comptent dans la limite d’environ 10 % et sont à éviter la plupart des jours.
+prep: Utilisez un yaourt nature, sans fruits, sucre ni édulcorant ajoutés.
+prep: Servez-en un peu dans une coupelle propre, ou mélangez une cuillerée à de l’aliment trempé.
+prep: Retirez les restes dans l’heure par temps chaud.
+risks: Le lactose est le principal souci : les oiseaux ont peu de l’enzyme qui digère le sucre du lait, donc beaucoup de yaourt donne des fientes liquides. Les yaourts aromatisés ajoutent du sucre et certains allégés contiennent des édulcorants. Un yaourt au soleil se gâte vite. Les sources consultées n’appuient pas l’idée que le yaourt guérit les maladies des volailles ; un oiseau malade a besoin d’un vétérinaire.
+q: Le yaourt est-il bon pour les poules ?
+a: Un peu de yaourt nature convient, mais c’est une friandise, pas un médicament.
+q: Les poules peuvent-elles manger du yaourt grec ?
+a: Du yaourt grec nature, une cuillerée de temps en temps. Sans miel ni fruits.
+q: Les paons peuvent-ils manger du yaourt ?
+a: Une petite cuillerée en friandise occasionnelle.
+## pumpkin-seeds
+name: Graines de courge
+obj: des graines de courge
+lab: Oui
+summary: Oui. Les graines crues d’une courge sont une friandise croquante. Les graines salées d’apéritif, non.
+answer: Oui. Les graines de courge crues, tout juste sorties du fruit, sont une friandise sûre pour les poules et les paons. Les oiseaux les mangent entières avec la pulpe filandreuse. Grillées, elles conviennent aussi si elles sont nature. Les graines salées d’apéritif, non.
+amount: Poules : une petite poignée pour quelques oiseaux, ou les graines et la pulpe d’une courge pour un groupe.
+amount: Paons : une poignée pour le groupe.
+amount: Les graines sont riches en graisses et comptent dans la limite d’environ 10 %.
+prep: Videz une courge fraîche et servez les graines et la pulpe telles quelles.
+prep: Ou faites-les griller sans huile ni sel, puis laissez refroidir.
+prep: N’utilisez pas de graines d’apéritif salées, assaisonnées ou aromatisées.
+risks: Nature, les graines de courge présentent peu de risques. Les graines salées posent un problème de sel : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles. Elles sont riches en graisses, donc une grosse portion quotidienne déséquilibre la ration. On dit souvent qu’elles vermifugent les poules ; les sources consultées ne le confirment pas, utilisez donc un vermifuge conseillé par un vétérinaire.
+q: Les graines de courge vermifugent-elles les poules ?
+a: Les sources consultées ne le montrent pas. Demandez au vétérinaire un vermifuge adapté.
+q: Les poules peuvent-elles manger des graines de courge grillées ?
+a: Oui, sans sel, huile ni assaisonnement.
+q: Les paons peuvent-ils manger des graines de courge ?
+a: Oui, crues ou grillées nature, en friandise.
+## rhubarb
+name: Rhubarbe
+obj: de la rhubarbe
+lab: À ne pas donner
+summary: À ne pas donner. Les feuilles de rhubarbe sont riches en acide oxalique ; gardez la plante hors de l’enclos.
+answer: Non. Ne donnez pas de rhubarbe aux poules ni aux paons. Les feuilles de rhubarbe sont connues pour leur forte teneur en acide oxalique et considérées comme toxiques pour l’homme et les animaux. Les tiges en contiennent moins, mais il n’y a aucune bonne raison d’offrir une partie de la plante. Clôturez la rhubarbe du potager.
+amount: Poules : rien, ni feuilles ni tiges.
+amount: Paons : rien. Il n’existe pas d’étude sur les paons, la réponse prudente s’applique donc.
+amount: Les tartes et desserts à la rhubarbe ajoutent en plus sucre et graisses.
+prep: Clôturez les plants de rhubarbe ou mettez-les hors de portée des oiseaux en liberté.
+prep: Ne jetez pas de feuilles de rhubarbe sur le compost où grattent les oiseaux.
+prep: Si un oiseau a mangé beaucoup de feuilles, appelez un vétérinaire en précisant quoi et combien.
+risks: L’acide oxalique fixe le calcium. Chez les pondeuses, le calcium compte pour la coquille autant que pour l’oiseau, une raison de plus d’écarter une plante riche en oxalates. Les oiseaux en liberté ignorent en général la rhubarbe, mais les jeunes ou ceux qui s’ennuient peuvent picorer les jeunes feuilles. Considérez toute la plante comme interdite.
+q: Les poules peuvent-elles manger des feuilles de rhubarbe ?
+a: Non. Les feuilles sont la partie la plus toxique.
+q: Les poules peuvent-elles manger des tiges de rhubarbe ?
+a: Nous le déconseillons. Elles contiennent moins d’acide oxalique, mais n’apportent rien dont l’oiseau ait besoin.
+q: Les paons peuvent-ils manger de la rhubarbe ?
+a: Non. Tenez les paons éloignés de la plante.
+## zucchini
+name: Courgette
+obj: de la courgette
+lab: Oui
+summary: Oui. Crue ou cuite, en rondelles ou ouverte, même les courgettes trop grosses.
+answer: Oui. La courgette est un légume sûr et gorgé d’eau pour les poules et les paons. Ouvrez dans la longueur une courgette trop grosse et les oiseaux en extrairont les graines et la chair tendre. Proposez-la après l’aliment complet, crue ou cuite nature.
+amount: Poules : une demi-courgette ouverte pour quelques oiseaux, dans la limite des 20 minutes.
+amount: Paons : quelques rondelles ou une courgette ouverte pour le groupe.
+amount: Les légumes comptent dans la limite d’environ 10 % de friandises.
+prep: Lavez-la.
+prep: Ouvrez-la dans la longueur ou coupez-la en rondelles. Râpez-la pour les poussins.
+prep: La courgette cuite et refroidie, sans huile, sel ni ail, convient aussi.
+prep: Retirez les restes mous le jour même.
+risks: La courgette présente peu de risques. Elle est presque entièrement faite d’eau : en grande quantité elle donne des fientes molles et peu de nutriments. Une courgette très amère est une exception rare chez toutes les cucurbitacées, car l’amertume peut signaler beaucoup de cucurbitacine ; jetez-la plutôt que de la donner. Les légumes moisis ou visqueux vont à la poubelle.
+q: Les poules peuvent-elles manger de la courgette crue ?
+a: Oui. Ouvrez-la ou coupez-la en rondelles.
+q: Les poules peuvent-elles manger les feuilles et fleurs de courgette ?
+a: Les fleurs, oui. Les feuilles piquent et restent souvent.
+q: Les paons peuvent-ils manger de la courgette ?
+a: Oui, en rondelles ou ouverte, dans leur part de légumes.

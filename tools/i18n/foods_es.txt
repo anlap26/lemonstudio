@@ -890,3 +890,199 @@ q: ¿Son seguros los posos de café usados en el gallinero?
 a: Manténgalos fuera. Los posos usados aún llevan cafeína, y no está establecido un uso seguro alrededor de las gallinas.
 q: ¿Pueden los pavos reales comer posos de café?
 a: No. Evite toda cafeína.
+
+## sweet-potatoes
+name: Boniato
+obj: boniato
+lab: Mejor cocido
+summary: Sí, cocido y sin nada. Deje fuera la piel y las partes verdes o brotadas.
+answer: Sí. El boniato cocido y sin condimentos es un premio seguro para gallinas y pavos reales, y a la mayoría les encanta su pulpa naranja y blanda. Cocido se digiere mejor y se picotea más fácil. Ofrézcalo en puré o en dados pequeños después del pienso completo, sin mantequilla, azúcar ni sal.
+amount: Gallinas: una o dos cucharadas de puré o dados por ave, dentro de lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: unas cucharadas para el grupo, como parte de las verduras que las guías de extensión sugieren además de una ración completa.
+amount: El boniato es rico en almidón, así que cuenta dentro del límite de premios de alrededor del 10 %.
+prep: Hornéelo, hiérvalo o cuézalo al vapor sin mantequilla, aceite, azúcar ni sal.
+prep: Déjelo enfriar del todo y aplástelo o córtelo en dados pequeños.
+prep: Corte las partes verdes, brotadas o con moho antes de cocinarlo.
+prep: Retire las sobras el mismo día: el almidón cocido se agria rápido con calor.
+risks: El boniato cocido y sin condimentos es de bajo riesgo. Las raciones grandes llenan a las aves de almidón en lugar de pienso equilibrado. El boniato con moho o podrido va a la basura: el Manual Veterinario Merck cita las micotoxinas como causa de enfermedad en aves de corral. No es la misma planta que la patata, pero descartar los trozos verdes o brotados es un buen hábito con cualquier tubérculo almacenado.
+q: ¿Pueden las gallinas comer boniato crudo?
+a: No se conoce que los trozos crudos pequeños sean tóxicos, pero cocido es más blando y digerible. Recomendamos cocido.
+q: ¿Pueden las gallinas comer la piel del boniato?
+a: La piel limpia de un boniato cocido está bien. Tire la piel verde, brotada o con moho.
+q: ¿Pueden los pavos reales comer boniato?
+a: Sí, cocido y sin nada, como premio además de una ración completa para aves de caza o pavos.
+## cauliflower
+name: Coliflor
+obj: coliflor
+lab: Sí
+summary: Sí. Ramilletes, tallo y hojas, todo en pequeñas cantidades.
+answer: Sí. La coliflor es una verdura segura para gallinas y pavos reales, cruda o cocida. Las aves suelen preferir las hojas y los ramilletes tiernos. Píquela pequeña o cuelgue una cabeza entera para que la picoteen, y trátela como un tentempié después del pienso completo.
+amount: Gallinas: unos ramilletes u hojas por ave, dentro del límite de 20 minutos.
+amount: Pavos reales: un puñado de ramilletes y hojas picados para el grupo.
+amount: Verduras y hojas juntas, por debajo de alrededor del 10 % de la dieta diaria.
+prep: Lávela bien, sobre todo las hojas del huerto.
+prep: Pique pequeños los ramilletes y el tallo, o cuelgue una cabeza entera.
+prep: La coliflor cocida al vapor y fría también vale. Sin salsa de queso ni sal.
+prep: Retire las sobras blandas o babosas.
+risks: La coliflor es de bajo riesgo. Como otras coles, en cantidades muy grandes desplaza al pienso y puede ablandar las heces. Las crucíferas de sabor fuerte en raciones grandes pueden dar sabor a los huevos, así que modere si come los huevos. La coliflor gratinada o con mantequilla añade sal y grasa, que las guías de extensión aconsejan evitar.
+q: ¿Pueden las gallinas comer coliflor cruda?
+a: Sí. Píquela pequeña o cuelgue una cabeza.
+q: ¿Pueden las gallinas comer hojas de coliflor?
+a: Sí. Las hojas exteriores suelen ser su parte favorita. Lávelas antes.
+q: ¿Pueden los pavos reales comer coliflor?
+a: Sí, picada, como parte de las verduras de su dieta.
+## pears
+name: Peras
+obj: peras
+lab: Sí, sin semillas
+summary: Sí. La pulpa de pera madura es un premio dulce. Quite el corazón y las semillas.
+answer: Sí. La pera madura es una fruta segura para gallinas y pavos reales. Igual que las de manzana, las semillas de pera contienen compuestos que pueden liberar cianuro al masticarse, así que quite el corazón. Unos trozos después del pienso completo bastan, porque la pera es sobre todo azúcar y agua.
+amount: Gallinas: unos trozos pequeños por ave, dentro del límite de 20 minutos.
+amount: Pavos reales: unos trozos para el grupo.
+amount: La fruta cuenta dentro del límite de premios de alrededor del 10 %.
+prep: Lave la pera.
+prep: Quite el corazón y las semillas.
+prep: Córtela en láminas o trozos. Para pollitos y gallinas enanas, trozos más pequeños.
+prep: Recoja del corral las peras caídas que fermentan.
+risks: Las semillas son el motivo para quitar el corazón: las de manzana y pera contienen amigdalina, que puede liberar cianuro al triturarse. Unas pocas semillas tragadas difícilmente dañan a un ave, pero no hay razón para darlas. La fruta caída fermenta y atrae avispas, y la fruta con moho contiene micotoxinas que el Manual Veterinario Merck relaciona con enfermedades de las aves. Demasiada fruta significa heces acuosas.
+q: ¿Pueden las gallinas comer semillas de pera?
+a: Mejor no. Como las de manzana, contienen amigdalina. Quite el corazón.
+q: ¿Pueden las gallinas comer la piel de la pera?
+a: Sí. Lave la fruta y deje la piel.
+q: ¿Pueden los pavos reales comer peras?
+a: Sí, sin corazón y en trozos, como premio dulce.
+## cantaloupe
+name: Melón
+obj: melón
+lab: Sí
+summary: Sí. La pulpa, las semillas y el interior de la corteza son un premio de verano.
+answer: Sí. El melón cantalupo y otros melones dulces son seguros para gallinas y pavos reales. Las aves comen la pulpa y las semillas y dejan la corteza limpia. Es un tentempié para el calor, casi todo agua y azúcar, así que dé una tajada después del pienso completo y retire la corteza el mismo día.
+amount: Gallinas: una tajada para varias aves, o lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: una o dos tajadas para el grupo.
+amount: El melón cuenta, con el resto de la fruta, dentro del límite de alrededor del 10 %.
+prep: Lave la corteza, que ha tocado tierra y manos.
+prep: Corte una tajada o parta un melón pequeño por la mitad. Las semillas pueden quedarse.
+prep: Sírvalo a la sombra y retire la corteza antes de que fermente.
+risks: El melón es de bajo riesgo, pero mucho da heces acuosas y llena a las aves de azúcar en lugar de pienso. La corteza se estropea rápido con calor y atrae moscas, avispas y ratas. El melón con moho contiene micotoxinas, que el Manual Veterinario Merck cita como causa de enfermedad en aves. El melón es un premio, no un sustituto del agua limpia.
+q: ¿Pueden las gallinas comer semillas de melón?
+a: Sí. Déjelas; las aves las buscan.
+q: ¿Pueden las gallinas comer la corteza del melón?
+a: Picotean la parte blanda interior. La corteza dura casi siempre queda, así que retírela el mismo día.
+q: ¿Pueden los pavos reales comer melón?
+a: Sí, como premio de verano en tajadas pequeñas.
+## pomegranate
+name: Granada
+obj: granada
+lab: Sí
+summary: Sí. Los granos (arilos) son un favorito. La cáscara dura casi siempre queda.
+answer: Sí. Los granos de granada son un premio de fruta seguro para gallinas y pavos reales, y a muchas aves les encanta sacar los arilos rojos de una fruta abierta. Son dulces, así que unas cucharadas o media granada para un grupo pequeño bastan después del pienso completo.
+amount: Gallinas: una cucharada de granos por ave, o media granada abierta para un grupo pequeño.
+amount: Pavos reales: unas cucharadas de granos para el grupo.
+amount: La fruta se mantiene dentro del límite de premios de alrededor del 10 %.
+prep: Abra la fruta para que lleguen a los granos.
+prep: O saque los granos a un plato.
+prep: Retire después la cáscara y la piel blanca; las aves casi no las comen.
+prep: Tire las frutas rajadas que tengan moho o fermenten.
+risks: La granada es de bajo riesgo en pequeñas cantidades. Los granos son azucarados, así que una ración grande significa heces acuosas y menos apetito por el pienso. La fruta que se raja en el árbol suele enmohecerse por dentro, y la fruta con moho contiene micotoxinas que el Manual Veterinario Merck relaciona con enfermedades de las aves. El zumo rojo mancha plumas y huevos, lo cual es inofensivo.
+q: ¿Pueden las gallinas comer granos de granada?
+a: Sí. Los arilos rojos son la parte que comen.
+q: ¿Pueden las gallinas comer la cáscara de granada?
+a: Suelen dejarla. No encontramos ninguna fuente avícola que la recomiende, así que retírela.
+q: ¿Pueden los pavos reales comer granada?
+a: Sí, unos granos como premio.
+## figs
+name: Higos
+obj: higos
+lab: Unos pocos
+summary: Unos pocos higos maduros están bien. Son muy dulces y pueden ablandar las heces.
+answer: Sí, unos pocos. Los higos maduros no son tóxicos para gallinas ni pavos reales, y las aves se lanzan a por los caídos. Tienen mucho azúcar y son algo laxantes, así que trátelos como un tentempié ocasional después del pienso completo y evite que se atiborren bajo una higuera cargada.
+amount: Gallinas: un higo para dos o tres aves, de vez en cuando.
+amount: Pavos reales: uno o dos higos para el grupo.
+amount: Los higos secos son azúcar concentrado. Dé mucho menos y bien picados.
+prep: Use higos frescos y maduros. Ábralos con la mano o con un cuchillo.
+prep: Pique pequeños los higos secos y remójelos un poco si están duros.
+prep: Rastrille los higos caídos que fermentan bajo el árbol.
+risks: El azúcar y la fibra son el problema: muchos higos a la vez dan heces blandas y pegajosas y aves que no comen su pienso. Los higos caídos fermentan rápido con calor, atraen avispas y crían moho, y el Manual Veterinario Merck cita las micotoxinas como causa de enfermedad en aves. La savia lechosa de las hojas y de la fruta verde puede irritar la piel, así que mejor solo fruta madura.
+q: ¿Pueden las gallinas comer higos de la higuera?
+a: Unos pocos maduros, sí. Recoja la fruta caída que fermenta.
+q: ¿Pueden las gallinas comer higos secos?
+a: Solo un poco y bien picados. La fruta seca es azúcar concentrado.
+q: ¿Pueden los pavos reales comer higos?
+a: Sí, algún higo maduro de vez en cuando como premio.
+## yogurt
+name: Yogur
+obj: yogur
+lab: Natural, poco
+summary: Una cucharada de yogur natural de vez en cuando. Endulzado o de sabores, no.
+answer: Solo un poco. El yogur natural sin azúcar no es dañino para gallinas ni pavos reales, pero las aves digieren mal el azúcar de la leche y demasiado lácteo ablanda las heces. Una cucharada para varias aves de vez en cuando basta. Evite los yogures de sabores, azucarados o con edulcorantes.
+amount: Gallinas: una cucharada para varias aves, de vez en cuando.
+amount: Pavos reales: una o dos cucharadas para el grupo.
+amount: Los lácteos cuentan dentro del límite de alrededor del 10 % y es mejor no darlos casi ningún día.
+prep: Use yogur natural, sin fruta, azúcar ni edulcorante añadidos.
+prep: Sirva un poco en un plato limpio, o mezcle una cucharada con pienso remojado.
+prep: Retire lo que sobre en una hora si hace calor.
+risks: La lactosa es el problema principal: las aves tienen poca enzima para digerir el azúcar de la leche, así que mucho yogur da heces acuosas. Los yogures de sabores añaden azúcar y algunos desnatados llevan edulcorantes. El yogur al sol se estropea rápido. Las fuentes que consultamos no respaldan que el yogur cure enfermedades de las aves; un ave enferma necesita un veterinario.
+q: ¿Es bueno el yogur para las gallinas?
+a: Un poco de yogur natural está bien, pero es un premio, no un medicamento.
+q: ¿Pueden las gallinas comer yogur griego?
+a: Yogur griego natural, una cucharada de vez en cuando. Sin miel ni fruta.
+q: ¿Pueden los pavos reales comer yogur?
+a: Una cucharadita como premio ocasional.
+## pumpkin-seeds
+name: Semillas de calabaza
+obj: semillas de calabaza
+lab: Sí
+summary: Sí. Las semillas crudas de una calabaza son un premio crujiente. Las saladas de aperitivo, no.
+answer: Sí. Las semillas de calabaza crudas, recién sacadas de la fruta, son un premio seguro para gallinas y pavos reales. Las comen enteras junto con la pulpa fibrosa. Tostadas también valen si no llevan nada. Las semillas saladas de aperitivo, no.
+amount: Gallinas: un puñadito para varias aves, o las semillas y la pulpa de una calabaza para un grupo.
+amount: Pavos reales: un puñado para el grupo.
+amount: Las semillas son ricas en grasa, así que cuentan dentro del límite de alrededor del 10 %.
+prep: Saque las semillas y la pulpa de una calabaza fresca y sírvalas tal cual.
+prep: O tuéstelas sin aceite ni sal y déjelas enfriar.
+prep: No use semillas de aperitivo saladas, condimentadas o con sabores.
+risks: Las semillas de calabaza son de bajo riesgo si no llevan nada. Las saladas son un problema de sal: el Manual Veterinario Merck describe la intoxicación por sodio en aves de corral. Son ricas en grasa, así que una ración grande diaria desequilibra la dieta. Se dice a menudo que desparasitan a las gallinas; las fuentes que consultamos no lo respaldan, así que use un antiparasitario recomendado por un veterinario.
+q: ¿Desparasitan las semillas de calabaza a las gallinas?
+a: Las fuentes que consultamos no lo demuestran. Pregunte al veterinario por un antiparasitario adecuado.
+q: ¿Pueden las gallinas comer semillas de calabaza tostadas?
+a: Sí, si no llevan sal, aceite ni condimentos.
+q: ¿Pueden los pavos reales comer semillas de calabaza?
+a: Sí, crudas o tostadas sin nada, como premio.
+## rhubarb
+name: Ruibarbo
+obj: ruibarbo
+lab: No dar
+summary: No dar. Las hojas de ruibarbo tienen mucho ácido oxálico; mantenga la planta fuera del corral.
+answer: No. No dé ruibarbo a gallinas ni pavos reales. Las hojas de ruibarbo son conocidas por su alto contenido de ácido oxálico y se consideran venenosas para personas y animales. Los tallos tienen menos, pero no hay ninguna buena razón para ofrecer ninguna parte de la planta. Valle el ruibarbo del huerto.
+amount: Gallinas: nada, ni hojas ni tallos.
+amount: Pavos reales: nada. No hay estudios en pavos reales, así que se aplica la respuesta prudente.
+amount: Las tartas y postres de ruibarbo añaden además azúcar y grasa.
+prep: Valle los bancales de ruibarbo o póngalos fuera del alcance de las aves sueltas.
+prep: No eche hojas de ruibarbo al compost donde escarban las aves.
+prep: Si un ave comió muchas hojas, llame al veterinario y explique qué y cuánto comió.
+risks: El ácido oxálico se une al calcio. En las ponedoras el calcio importa para la cáscara del huevo además de para el ave, otra razón para alejar una planta rica en oxalatos. Las aves que pastan libres suelen ignorar el ruibarbo, pero las jóvenes o aburridas pueden picar las hojas nuevas. Considere toda la planta fuera del menú.
+q: ¿Pueden las gallinas comer hojas de ruibarbo?
+a: No. Las hojas son la parte más venenosa.
+q: ¿Pueden las gallinas comer tallos de ruibarbo?
+a: No lo recomendamos. Tienen menos ácido oxálico, pero no aportan nada que el ave necesite.
+q: ¿Pueden los pavos reales comer ruibarbo?
+a: No. Mantenga a los pavos reales lejos de la planta.
+## zucchini
+name: Calabacín
+obj: calabacín
+lab: Sí
+summary: Sí. Crudo o cocido, en rodajas o abierto, también los calabacines demasiado grandes.
+answer: Sí. El calabacín es una verdura segura y jugosa para gallinas y pavos reales. Abra a lo largo uno demasiado grande y las aves sacarán las semillas y la pulpa blanda. Ofrézcalo después del pienso completo, crudo o cocido sin nada.
+amount: Gallinas: medio calabacín abierto para varias aves, dentro del límite de 20 minutos.
+amount: Pavos reales: unas rodajas o un calabacín abierto para el grupo.
+amount: Las verduras cuentan dentro del límite de premios de alrededor del 10 %.
+prep: Lávelo.
+prep: Ábralo a lo largo o córtelo en rodajas. Rállelo para los pollitos.
+prep: El calabacín cocido y frío, sin aceite, sal ni ajo, también vale.
+prep: Retire las sobras blandas el mismo día.
+risks: El calabacín es de bajo riesgo. Es casi todo agua, así que mucho da heces blandas y poca nutrición. Un calabacín muy amargo es una excepción rara en cualquier calabaza, porque el amargor puede indicar mucha cucurbitacina; tírelo en lugar de dárselo. Las verduras con moho o babosas van a la basura.
+q: ¿Pueden las gallinas comer calabacín crudo?
+a: Sí. Ábralo o córtelo en rodajas.
+q: ¿Pueden las gallinas comer hojas y flores de calabacín?
+a: Las flores, sí. Las hojas pican y suelen dejarlas.
+q: ¿Pueden los pavos reales comer calabacín?
+a: Sí, en rodajas o abierto, como parte de sus verduras.
