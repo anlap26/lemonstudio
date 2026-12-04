@@ -1132,3 +1132,8 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
 .pill-dangerous { background: var(--danger-bg); color: var(--danger); }
 .prose .food-links { columns: 2 12rem; list-style: none; padding-left: 0; }
 @media (max-width: 480px) { .species-verdicts { grid-template-columns: 1fr; } }
+
+/* Language switcher on food pages */
+.lang-switch { margin: 0.2rem 0 1rem; font-size: 0.92rem; color: var(--ink-soft); }
+.lang-switch a, .lang-switch span { display: inline-block; padding: 0.15rem 0.1rem; }
+.lang-switch [aria-current="page"] { font-weight: 700; color: var(--ink); }

@@ -31,8 +31,27 @@ SOURCES = {
                    "https://www.petmd.com/bird/poisoning/can-birds-eat-chocolate"),
     "pmc_tox": ("Avian toxicoses: a review (peer-reviewed, PubMed Central)",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375962/"),
+    "uf": ("Raising backyard chickens for eggs, AN239 (UF/IFAS Extension)",
+           "https://ask.ifas.ufl.edu/publication/AN239.pdf"),
+    "merck_allium": ("Garlic and onion (Allium spp) toxicosis in animals (Merck Veterinary Manual)",
+                     "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals"),
+    "petmd_toxic": ("Toxic foods for birds (PetMD, reviewed by a veterinarian)",
+                    "https://www.petmd.com/bird/foods-are-toxic-birds"),
+    "ucd_toxic": ("Avoid giving these toxic foods to your chickens (UC Davis School of Veterinary Medicine authors, Chickens magazine)",
+                  "https://www.hobbyfarms.com/avoid-giving-these-toxic-foods-to-your-chickens/"),
+    "askext_citrus": ("Can chickens eat grapefruit segments? (Ask Extension, expert answer)",
+                      "https://ask.extension.org/kb/faq.php?id=365894"),
+    "illinois_bad": ("Bad for birds: prevent poisoning in avian pets (University of Illinois Veterinary Medicine)",
+                     "https://vetmed.illinois.edu/pet-health-columns/bad-for-birds-prevent-poisoning-in-avian-pets/"),
+    "ucanr_poultry": ("Poultry (UC ANR, Small Acreage Landowners)",
+                      "https://www.ucanr.edu/site/small-acreage-landowners/poultry"),
+    "ncsu_duck": ("Feeding ducks (NC State Extension, Prestage Department of Poultry Science)",
+                  "https://poultry.ces.ncsu.edu/backyard-flocks-eggs/other-fowl/feeding-ducks/"),
+    "ext_geese": ("Feeding geese (University of Kentucky, eXtension)",
+                  "https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feeding-geese/"),
+    "ucd_cvet": ("Avian, small mammal, and exotics care and feeding guide (UC Davis CVET)",
+                 "https://cvet.vetmed.ucdavis.edu/sites/g/files/dgvnsk13661/files/inline-files/CVET%20Avian%20and%20Exotics%20Animal%20Care%20and%20Feeding%20Guide%20010725.pdf"),
 }
-
 COMMON_PEAFOWL_NOTE = ("Peafowl have been studied far less than chickens. Where this page gives the same answer for peafowl, "
                        "it follows extension guidance that treats peafowl like turkeys and game birds on a complete ration, "
                        "plus grains, chopped greens and vegetables, and insects, not a food-by-food trial.")

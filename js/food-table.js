@@ -20,7 +20,8 @@ if (root && table) {
       row.hidden = !visible;
       if (visible) shown += 1;
     });
-    count.textContent = `${shown} of ${rows.length} foods shown`;
+    const tpl = root.dataset.countText || "{shown} of {total} foods shown";
+    count.textContent = tpl.replace("{shown}", shown).replace("{total}", rows.length);
     if (empty) empty.hidden = shown !== 0;
   }
 

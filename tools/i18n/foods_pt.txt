@@ -1,0 +1,892 @@
+## watermelon
+name: Melancia
+obj: melancia
+lab: Pode
+summary: Sim para ambas: polpa, sementes e casca. Um agrado refrescante no calor, não uma refeição.
+answer: Sim. Galinhas e pavões podem comer a polpa, as sementes e a casca da melancia. Ela é feita principalmente de água e açúcar, então é um petisco para dias quentes, não uma refeição. Ofereça alguns pedaços depois da ração completa e retire as sobras antes que fermentem.
+amount: Galinhas: alguns pedaços por ave, ou o que o bando terminar em cerca de 20 minutos. As orientações de extensão rural usam esse limite para todas as sobras e petiscos.
+amount: Pavões: um ou dois pedaços para cada um, do mesmo jeito. Aves grandes não precisam de petiscos maiores; quem faz o trabalho continua sendo a ração completa.
+amount: Mantenha todos os petiscos juntos em no máximo cerca de 10% da comida do dia. Uma fatia na sombra algumas vezes por semana é suficiente.
+prep: Lave a casca, pois é a parte que encosta na terra e nas mãos.
+prep: Corte uma fatia ou pedaços. As sementes podem ficar.
+prep: As aves bicam a polpa vermelha até chegar à casca. Retire a casca no mesmo dia.
+risks: Em excesso, causa fezes moles e aguadas e enche as aves de açúcar e água em vez de ração. As sobras fermentam e mofam rápido no calor, e as orientações de extensão alertam que sobras apodrecidas podem causar botulismo. O mofo também é um problema de segurança alimentar por si só. Sobras doces atraem vespas, moscas e ratos. A melancia não substitui a água: água limpa para beber vem primeiro.
+q: Galinhas podem comer casca de melancia?
+a: Podem. Lave antes. A maioria das aves come a polpa vermelha e deixa a casca verde, então retire as sobras no mesmo dia.
+q: Galinhas podem comer sementes de melancia?
+a: Podem. Não encontramos nenhuma fonte avícola que as considere prejudiciais. Elas podem ficar na fruta.
+q: Pavões podem comer melancia?
+a: Podem, em pedaços pequenos como petisco. As orientações para pavões põem em primeiro lugar uma ração completa para aves de caça ou perus, com frutas e verduras como extras.
+## grapes
+name: Uvas
+obj: uvas
+lab: Pode, poucas
+summary: Algumas uvas como petisco. Corte ao meio para aves pequenas.
+answer: Sim, em pequenas quantidades. As uvas não são venenosas para galinhas nem para pavões; o alerta sobre uvas vale para cães. Elas são principalmente açúcar e água, então dê algumas depois da ração completa, cortadas ao meio para pintinhos e galinhas anãs.
+amount: Galinhas: algumas uvas por ave, sem passar do que elas terminam em 20 minutos.
+amount: Pavões: um punhado pequeno para o grupo é mais que suficiente.
+amount: As uvas entram no teto de petiscos de cerca de 10%, junto com o milho ou grãos espalhados e as sobras da cozinha.
+prep: Enxágue para tirar resíduos da superfície.
+prep: Corte ao meio para pintinhos, galinhas anãs e filhotes de pavão, para nenhuma uva virar uma rolha na garganta.
+prep: Descarte uvas murchas, rachadas ou mofadas. Não dê nada que você não comeria.
+risks: Uvas têm açúcar, então uma tigela cheia significa fezes aguadas e menos apetite pela ração. O perigo real é a fruta estragada: alimentos mofados podem conter micotoxinas, que o Manual Veterinário Merck lista como causa de doença em aves domésticas. A uva-passa é a mesma fruta sem a água, com o açúcar muito mais concentrado. Ofereça bem menos.
+q: Galinhas podem comer uvas com sementes?
+a: Podem. As sementes não aparecem como risco nas fontes avícolas que consultamos. Mesmo assim, cortar a uva ao meio é sensato para aves pequenas.
+q: Uvas são tóxicas para galinhas?
+a: Não, segundo as fontes avícolas que consultamos. A toxicidade das uvas é um problema dos cães. Só mantenha as porções pequenas e frescas.
+q: Pavões podem comer uvas?
+a: Podem, como petisco. Uvas são um dos alimentos sobre os quais mais se pergunta no caso dos pavões. Trate-as como um extra doce em cima de uma ração completa para aves de caça ou perus.
+## bread
+name: Pão
+obj: pão
+lab: Só um pouco
+summary: Pão simples, seco e sem mofo, em quantidades mínimas. É enchimento, não alimento.
+answer: Só um pouco. Pão simples, seco e sem mofo não envenena galinhas nem pavões, mas tem pouca proteína, vitaminas e minerais. Nunca dê pão mofado ou salgado, e mantenha-o bem abaixo de 10% do que a ave come.
+amount: Galinhas: um punhado pequeno de pão dormido esfarelado para o bando, de vez em quando. As orientações de extensão incluem o pão dormido entre as sobras aceitáveis e limitam todas as sobras ao que as aves terminam em 10 a 20 minutos.
+amount: Pavões: o mesmo, em porções ainda menores. Eles precisam de uma ração completa para aves de caça ou perus, com grãos e verduras como extras.
+amount: Se o pão é o petisco principal todos os dias, o bando está se enchendo de calorias vazias.
+prep: Use só pão simples: sem pão de alho, sem manteiga, sem tempero, sem pãezinhos doces.
+prep: Deixe endurecer e secar, depois rasgue em pedaços pequenos.
+prep: Descarte qualquer fatia com felpa verde ou branca, mesmo que seja só num canto.
+risks: O pão enche a ave sem dar o que uma galinha poedeira ou um filhote em crescimento precisa, e um bando que come muitas sobras pode perder qualidade nos ovos. O sal é o segundo risco: o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas, e pães, biscoitos salgados e torradas costumam ter sal. O mofo é o terceiro. As orientações de extensão dizem para nunca dar alimento estragado, e as toxinas do mofo na comida adoecem as aves.
+q: Pão faz mal para galinhas?
+a: Um pouco de pão simples e seco não é tóxico. Uma dieta com muito pão faz mal, porque dilui os nutrientes da ração.
+q: Galinhas podem comer pão mofado?
+a: Não. O mofo pode conter toxinas que adoecem as aves. Jogue o pão mofado no lixo, não no galinheiro.
+q: Pavões podem comer pão?
+a: Um pouco, simples e seco, como um pequeno extra. Os pavões vão melhor com uma ração completa para aves de caça ou perus, com verduras, grãos e insetos.
+## rice
+name: Arroz
+obj: arroz
+lab: Pode, cozido
+summary: Arroz cozido simples serve como pequeno extra. Sem sal, óleo nem tempero.
+answer: Sim. Arroz cozido simples serve para galinhas e pavões como um pequeno extra ocasional. Deixe de fora sal, óleo, molho e cebola. O arroz é basicamente amido, então dá energia e pouco mais, e precisa estar fresco e sem mofo.
+amount: Galinhas: uma ou duas colheres por ave, dentro da quantidade de petiscos de 20 minutos.
+amount: Pavões: algumas colheres para o grupo, frio. Combina bem com verduras e uma ração completa.
+amount: O arroz entra no orçamento de petiscos de cerca de 10%; não substitui a ração.
+prep: Cozinhe só em água. Sem sal, manteiga, óleo nem caldo.
+prep: Deixe esfriar por completo antes de servir.
+prep: Sirva em um recipiente limpo e retire as sobras no mesmo dia.
+risks: O problema de sempre são o sal e o tempero: sobra de arroz de restaurante, arroz frito ou arroz feito com cebola não é comida de ave. O Manual Veterinário Merck lista o arroz entre as culturas em que pode crescer mofo produtor de aflatoxina e alerta que grãos mofados envenenam aves domésticas. Arroz velho da geladeira ou do comedouro molhado pela chuva deve ser jogado fora.
+q: Galinhas podem comer arroz cozido?
+a: Podem. Arroz simples, sem sal e frio é um bom pequeno extra.
+q: Galinhas podem comer arroz cru?
+a: Não achamos evidência veterinária de que o arroz cru faça mal às aves. O cozido é mais fácil de comer, e qualquer arroz úmido ou mofado deve ser descartado.
+q: Pavões podem comer arroz?
+a: Podem, arroz cozido simples como pequeno extra para pavões adultos. A comida principal deles continua sendo uma ração completa para aves de caça ou perus.
+## oats
+name: Aveia
+obj: aveia
+lab: Pode
+summary: Flocos de aveia simples, crus ou cozidos, são um bom extra de grãos.
+answer: Sim. Aveia simples, crua ou cozida, é um grão comum para galinhas e pavões. As orientações de extensão a incluem entre os grãos para espalhar. Use flocos ou aveia em grão, sem açúcar nem sabor, e mantenha os grãos como uma parte pequena da comida do dia.
+amount: Galinhas: uma concha pequena para o bando à tarde, depois da ração completa. As orientações de extensão sugerem só a quantidade de grãos que as aves terminam em 15 a 20 minutos.
+amount: Pavões: um punhado pequeno para o grupo. As orientações para pavões dizem que só grãos não bastam e que são necessárias uma ração completa e verduras picadas.
+amount: A aveia conta como petisco ou grão para espalhar, então fique dentro do teto de cerca de 10%.
+prep: Escolha flocos de aveia simples ou aveia em grão. Evite sachês instantâneos com açúcar, sabor ou frutas secas.
+prep: Sirva seca, ou de molho ou cozida em água e fria. Não sirva quente.
+prep: Mantenha pedrisco (grit) disponível, porque as aves precisam dele para triturar o grão inteiro.
+risks: A aveia não é tóxica, mas dilui uma ração balanceada se for dada em excesso; o artigo de extensão compara isso a batata frita para galinhas. Aveia úmida mofa rápido, e grão mofado é um risco para a saúde das aves. Aveia saborizada, com açúcar, sal ou uvas-passas não é comida de ave. O pedrisco deve estar disponível sempre que houver grãos inteiros no cardápio.
+q: Galinhas podem comer aveia crua?
+a: Podem. Flocos ou aveia em grão crua e simples servem como extra de grãos para espalhar.
+q: Galinhas podem comer mingau de aveia?
+a: Podem, simples e frio, sem açúcar, sal, leite nem sabor.
+q: Pavões podem comer aveia?
+a: Podem. A aveia é um grão comum para pavões em pequenas quantidades, além de uma ração completa e verduras.
+## sunflower-seeds
+name: Sementes de girassol
+obj: sementes de girassol
+lab: Pode, poucas
+summary: Sementes cruas e sem sal em pequenas quantidades. Têm muita gordura: só como petisco.
+answer: Sim, em pequenas quantidades. Sementes de girassol cruas e sem sal servem para galinhas e pavões como petisco. Têm muita gordura, então dê algumas, não uma tigela. Nunca dê sementes torradas, salgadas ou temperadas.
+amount: Galinhas: um pequeno punhado espalhado para o bando, dentro da quantidade de petiscos de 20 minutos.
+amount: Pavões: um punhado pequeno para o grupo, espalhado para as aves ciscarem.
+amount: As sementes entram no orçamento de petiscos de cerca de 10%. Não use como comida principal.
+prep: Compre sementes cruas e simples, sem sal, óleo nem sabor. A semente de girassol preta (de óleo) é o tipo usual para aves.
+prep: Espalhe no chão ou ponha num recipiente.
+prep: Mantenha secas e em recipiente fechado, porque semente úmida mofa.
+risks: As sementes são ricas em gordura, então um bando alimentado principalmente com elas fica desequilibrado e pesado. Sementes salgadas de petisco humano são um problema de sal: o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas. Sementes velhas ou úmidas podem ter mofo, um problema de segurança alimentar. Pintinhos precisam de ração inicial completa, não de sementes.
+q: Galinhas podem comer sementes de girassol com casca?
+a: Podem, em pequenas quantidades como petisco. As galinhas conseguem quebrar a casca. Mantenha secas e sem sal.
+q: Galinhas podem comer sementes de girassol torradas e salgadas?
+a: Não. Sal faz mal às aves domésticas. Use só sementes cruas e sem sal.
+q: Pavões podem comer sementes de girassol?
+a: Podem, algumas como petisco. Os pavões precisam de uma ração completa, com verduras e insetos, para o resto.
+## pumpkin
+name: Abóbora
+obj: abóbora
+lab: Pode
+summary: A polpa e as sementes, cruas ou cozidas, servem. Evite abóboras decoradas ou mofadas.
+answer: Sim. A polpa e as sementes de abóbora, cruas ou cozidas, servem para galinhas e pavões. Corte ou abra a abóbora para as aves poderem bicar. Não dê abóboras esculpidas que ficaram do lado de fora, nem nenhuma pintada, encerada ou mofada.
+amount: Galinhas: alguns pedaços para bicar ou meia abóbora pequena para o bando dividir. Abóbora é um petisco de legume, então conta no teto de petiscos de cerca de 10%.
+amount: Pavões: alguns pedaços para o grupo. As orientações para pavões recomendam legumes picados como parte da dieta, além de uma ração completa.
+amount: Sementes: um pequeno punhado espalhado está bem.
+prep: Lave a parte de fora.
+prep: Abra para que a polpa e as sementes fiquem ao alcance. Uma abóbora inteira é uma caixa fechada.
+prep: Crua serve. Cozida e fria, sem açúcar, tempero nem manteiga, também.
+risks: A abóbora fresca tem risco baixo. Os problemas são o apodrecimento e os acréscimos: uma abóbora que foi esculpida, tomou chuva, foi pintada ou queimada por uma vela deixa de ser comida. Açúcar, sal, mistura de temperos e recheio de torta não são comida de ave. Sobras estragadas carregam mofo e bactérias, e as orientações de extensão alertam que podem causar botulismo.
+q: Galinhas podem comer abóbora crua?
+a: Podem. Polpa e sementes cruas servem. Abra a abóbora para as aves alcançarem.
+q: Galinhas podem comer sementes de abóbora?
+a: Podem, sem sal. São um petisco. Não está provado que sirvam como vermífugo.
+q: Pavões podem comer abóbora?
+a: Podem. Pavões podem comer polpa e sementes de abóbora como extra, além da ração completa.
+## lettuce
+name: Alface
+obj: alface
+lab: Pode
+summary: Sim, como verdura. Alface-crespa ou romana é melhor que americana, que é quase só água.
+answer: Sim. A alface é uma boa verdura para galinhas e pavões. Folhas mais escuras, como a romana, rendem mais que a americana, pálida e quase só água. Ofereça folhas frescas e limpas depois da ração completa, não no lugar dela.
+amount: Galinhas: uma ou duas folhas por ave, ou um pé inteiro pendurado para o bando. As orientações de extensão alertam que excesso de sobras e verduras pode reduzir a postura.
+amount: Pavões: um punhado de folhas picadas para o grupo. As orientações de extensão para pavões recomendam especificamente verduras e legumes picados além dos grãos e de uma ração completa.
+amount: As verduras entram no orçamento de petiscos de cerca de 10%.
+prep: Enxágue as folhas.
+prep: Pique para pintinhos, filhotes de pavão e aves pequenas. Adultos podem bicar uma folha inteira ou um pé pendurado.
+prep: Retire folhas murchas, babosas ou marrons no mesmo dia.
+risks: A alface em si tem risco baixo. A americana dá pouca nutrição e muita água, e verdura aguada demais amolece as fezes. Alface murcha e babosa é comida estragada, e as orientações de extensão dizem para nunca dar alimento estragado. Lave resíduos de produtos químicos se a alface vier de embalagem de supermercado ou de horta pulverizada.
+q: Galinhas podem comer alface?
+a: Podem. Romana e crespa são as melhores. A americana é permitida, mas tem pouca nutrição.
+q: Alface americana faz mal para galinhas?
+a: Não é tóxica, mas é quase só água e tem pouca nutrição. Ofereça antes as folhas mais escuras.
+q: Pavões podem comer alface?
+a: Podem. As orientações para pavões recomendam verduras e legumes picados como parte da dieta.
+## blueberries
+name: Mirtilos
+obj: mirtilos
+lab: Pode
+summary: Sim. Alguns mirtilos frescos ou descongelados são um lanche saudável.
+answer: Sim. Mirtilos são um lanche saudável para galinhas e pavões quando dados com moderação. Alguns mirtilos frescos ou descongelados por ave já bastam. Lave-os e jogue fora os mofados ou moles.
+amount: Galinhas: alguns mirtilos por ave. Uma empresa de ração que publica orientações de petiscos para galinhas cita os mirtilos como lanche de uso moderado.
+amount: Pavões: um punhado pequeno para o grupo.
+amount: Os mirtilos entram na cota de petiscos de cerca de 10%.
+prep: Enxágue os mirtilos frescos.
+prep: Os congelados devem ser descongelados, para as aves não comerem gelo.
+prep: Amasse ou corte ao meio para pintinhos e filhotes de pavão, quando já tiverem idade para petiscos.
+risks: Mirtilos têm risco baixo. Têm açúcar, então uma quantidade grande amolece as fezes e tira o apetite pela ração. Mirtilos mofados são um perigo real, porque toxinas do mofo adoecem aves domésticas. Geleia, recheio de torta e mirtilos secos adoçados são outros alimentos, com açúcar adicionado.
+q: Galinhas podem comer mirtilos?
+a: Podem. Frescos ou descongelados, com moderação.
+q: Galinhas podem comer mirtilos congelados?
+a: Podem, descongelados. Mirtilos congelados duros são difíceis de comer.
+q: Pavões podem comer mirtilos?
+a: Podem. Pavões podem comer alguns mirtilos como petisco, além de uma ração completa.
+## strawberries
+name: Morangos
+obj: morangos
+lab: Pode
+summary: Sim. Morangos maduros em pequenas quantidades; lave antes.
+answer: Sim. Morangos maduros são um lanche saudável para galinhas e pavões quando dados com moderação. Lave, corte os grandes e dê alguns, não uma tigela. Jogue fora frutas mofadas ou moles.
+amount: Galinhas: um ou dois morangos por ave. Uma grande empresa de ração inclui os morangos entre os lanches saudáveis para galinhas com moderação.
+amount: Pavões: alguns morangos para cada ave, cortados se forem grandes.
+amount: Frutas fazem parte do teto de petiscos de cerca de 10%.
+prep: Enxágue bem, principalmente os comprados em loja.
+prep: Corte os morangos grandes em pedaços.
+prep: As folhinhas verdes frescas costumam ser comidas junto com a fruta.
+risks: Morangos frescos têm risco baixo. O açúcar é o limite principal: muita fruta significa fezes aguadas e menos interesse pela ração. Fruta estragada é mais perigosa que a fresca, porque toxinas do mofo adoecem aves domésticas. Geleia de morango, iogurte com fruta e sobremesas não são comida de ave.
+q: Galinhas podem comer morangos?
+a: Podem. Morangos maduros com moderação.
+q: Galinhas podem comer as folhinhas do morango?
+a: As folhinhas verdes frescas costumam ser comidas junto com o morango. Lave-as antes.
+q: Pavões podem comer morangos?
+a: Podem, como pequeno petisco além de uma ração completa.
+## apples
+name: Maçãs
+obj: maçãs
+lab: Pode, sem sementes
+summary: A polpa e a casca servem. Tire o miolo e as sementes.
+answer: Sim. A polpa e a casca da maçã servem para galinhas e pavões como petisco. Tire o miolo e as sementes, porque contêm um composto que libera cianeto. Corte a fruta em pedaços e dê só um pouco.
+amount: Galinhas: algumas fatias ou meia maçã para várias aves.
+amount: Pavões: fatias ou pedaços pequenos para cada ave.
+amount: A fruta conta no teto de petiscos de cerca de 10%. Maçãs são doces, então dê em pequenas quantidades.
+prep: Lave a maçã.
+prep: Corte em pedaços e tire o miolo e as sementes.
+prep: Deixe a casca.
+risks: As sementes de maçã contêm amigdalina, que libera cianeto quando esmagada. Poucas sementes não são uma emergência para uma ave grande, mas tirar o miolo é um seguro fácil. Maçãs caídas, estragadas e fermentadas são um problema prático maior: toxinas do mofo adoecem aves domésticas, e fruta fermentada pode causar problemas. Purê de maçã adoçado e torta de maçã não são comida de ave.
+q: Galinhas podem comer maçã?
+a: Podem. Corte a polpa e a casca, sem sementes nem miolo.
+q: Galinhas podem comer sementes de maçã?
+a: Melhor não. As sementes contêm um composto que libera cianeto. Tire o miolo.
+q: Pavões podem comer maçã?
+a: Podem, cortada e sem sementes, como petisco além de uma ração completa.
+## bananas
+name: Bananas
+obj: bananas
+lab: Pode, um pouco
+summary: Um pedaço de polpa madura serve. A casca é dura e costuma ter resíduos.
+answer: Sim, em pequenas quantidades. A polpa madura da banana serve para galinhas e pavões como petisco ocasional. A casca não é venenosa, mas é dura e costuma ter resíduos, então a maioria dos criadores a descarta. Ofereça alguns pedaços, não uma penca inteira.
+amount: Galinhas: alguns pedaços pequenos por ave, ou uma banana para um bando pequeno dividir.
+amount: Pavões: alguns pedaços para cada um.
+amount: Bananas são doces e macias, então conte-as na cota de petiscos de cerca de 10%.
+prep: Descasque. A polpa é o que vale a pena dar.
+prep: Amasse ou pique para pintinhos e aves pequenas.
+prep: Se der a casca, lave bem e pique bem pequena; ela é difícil de digerir.
+risks: Bananas têm risco baixo, mas também dão pouco do que as aves domésticas precisam. Por causa do açúcar, devem continuar sendo petisco. Cascas de fruta de supermercado podem ter resíduo de agrotóxico e são difíceis para as aves digerirem. Banana mofada é comida estragada. Bolo de banana, chips e banana seca adoçada não são comida de ave.
+q: Galinhas podem comer banana?
+a: Podem. Polpa madura em pedaços pequenos como petisco.
+q: Galinhas podem comer casca de banana?
+a: Não é venenosa, mas é dura e pode ter resíduos. A maioria dos criadores a evita ou dá lavada e bem picada.
+q: Pavões podem comer banana?
+a: Podem, alguns pedaços como petisco além de uma ração completa.
+## tomatoes
+name: Tomates
+obj: tomates
+lab: Só maduros
+summary: Fruto vermelho maduro em pequenas quantidades. Fruto verde, folhas e caules não são comida.
+answer: Só os maduros, em pequenas quantidades. Um pouco de tomate vermelho maduro serve para galinhas e pavões. Tomates verdes, folhas, caules e ramas contêm tomatina, um glicoalcaloide do tipo solanina, e devem ficar fora da comida deles.
+amount: Galinhas: algumas fatias maduras para várias aves, como petisco.
+amount: Pavões: alguns pedaços maduros para o grupo.
+amount: Tomates contam no teto de petiscos de cerca de 10%. Escolha frutos vermelhos e bem maduros.
+prep: Lave o fruto.
+prep: Corte o tomate maduro em pedaços ou ao meio, se for tomate-cereja.
+prep: Tire o cálice verde (a coroa de folhinhas) e o cabinho.
+risks: Os tomates pertencem à família das solanáceas, e as páginas de plantas tóxicas da Universidade Cornell listam o tomate entre as plantas com glicoalcaloides do tipo solanina. As partes verdes têm mais. O fruto maduro é o petisco padrão, mas fruto verde, folhas e caules não. Aves com acesso à horta podem bicar os pés de tomate, então cerque-os. Molho de tomate e ketchup acrescentam sal e açúcar.
+q: Galinhas podem comer tomate?
+a: Podem, os vermelhos e maduros em pequenas quantidades.
+q: Galinhas podem comer tomate verde?
+a: Não. Tomates verdes e as folhas e os caules da planta contêm compostos do tipo solanina.
+q: Pavões podem comer tomate?
+a: Tomate vermelho maduro em pequenas quantidades, sim. Mantenha-os longe da planta.
+## cucumbers
+name: Pepinos
+obj: pepino
+lab: Pode
+summary: Sim. Um legume fresco e aguado como petisco. Nunca picles.
+answer: Sim. Pepino fresco é um petisco aguado e seguro para galinhas e pavões. Corte em rodelas ou pendure um pedaço para eles bicarem. Não dê picles, que têm sal e vinagre.
+amount: Galinhas: algumas rodelas para cada uma, ou um pepino para um bando pequeno dividir. Uma grande empresa de ração inclui o pepino entre os favoritos das galinhas.
+amount: Pavões: algumas rodelas ou pedaços para o grupo.
+amount: O pepino tem pouca nutrição, então mantenha-o dentro da cota de petiscos de cerca de 10%.
+prep: Lave.
+prep: Corte em rodelas, ao meio ou pendure. A casca e as sementes podem ficar.
+prep: Retire as sobras quando amolecerem.
+risks: O pepino fresco tem risco baixo. É quase só água, então em quantidade grande amolece as fezes e dá pouca nutrição. Picles são um problema de sal: o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas. Pepino mole, babado e estragado deve ser jogado fora.
+q: Galinhas podem comer pepino?
+a: Podem. Rodelas frescas, com casca e sementes.
+q: Galinhas podem comer picles?
+a: Não. Sal e vinagre não são comida de ave.
+q: Pavões podem comer pepino?
+a: Podem, em rodelas ou pedaços como petisco.
+## potatoes
+name: Batatas
+obj: batata
+lab: Só cozida
+summary: Batata cozida simples em pequenas quantidades. Nunca verde, brotada nem cascas cruas.
+answer: Só cozida, e um pouco. Batata cozida simples serve para galinhas e pavões em pequenas quantidades. Nunca dê batatas verdes, brotos, folhas nem cascas cruas, porque contêm solanina e chaconina. Evite sal, manteiga e óleo.
+amount: Galinhas: uma ou duas colheres de batata cozida simples e fria por ave, de vez em quando.
+amount: Pavões: algumas colheres para o grupo.
+amount: A batata é amido, então conte-a no teto de petiscos de cerca de 10%.
+prep: Use batata sem casca verde e sem brotos.
+prep: Cozinhe só em água, sem sal, manteiga, óleo nem tempero.
+prep: Deixe esfriar antes de servir.
+risks: As páginas de plantas tóxicas da Universidade Cornell identificam a solanina e a chaconina da batata como os glicoalcaloides venenosos. Eles se concentram na casca verde, nos brotos e nas folhas. Cascas cruas são o jeito mais comum de as aves os ingerirem. Batata frita, chips e purê com manteiga são problemas de sal e gordura. Batata cozida estragada é mofo e bactérias.
+q: Galinhas podem comer batata?
+a: Cozida e simples, em pequenas quantidades. Nunca verde, brotada nem cascas cruas.
+q: Galinhas podem comer batata crua?
+a: Melhor não. A casca crua é onde a solanina se concentra, e batata crua é difícil de digerir.
+q: Pavões podem comer batata?
+a: Cozida e simples, em pequenas quantidades. Nunca verde nem brotada.
+## corn
+name: Milho
+obj: milho
+lab: Pode
+summary: Sim. Milho quebrado ou em grão é um grão comum para espalhar. O risco é o mofo.
+answer: Sim. O milho é um grão comum para galinhas e pavões. As orientações de extensão o incluem entre os grãos para espalhar. Dê milho seco e sem mofo em pequenas quantidades à tarde, depois da ração completa. Milho mofado é perigoso.
+amount: Galinhas: só a quantidade de milho que o bando terminar em 15 a 20 minutos, depois da ração completa.
+amount: Pavões: um punhado pequeno para o grupo. As orientações de extensão dizem que pavões adultos podem comer grãos inteiros, mas que só grãos são insuficientes.
+amount: O milho faz parte do teto de petiscos e grãos para espalhar de cerca de 10%.
+prep: Use milho seco e limpo, sem cheiro de mofo nem grãos descoloridos.
+prep: Milho quebrado serve para pintinhos e aves pequenas; grão inteiro, para adultos. Pintinhos de um dia não devem receber grão inteiro.
+prep: Espiga de milho, fresca ou cozida sem nada, serve como petisco para bicar.
+risks: O mofo é o risco principal. O Manual Veterinário Merck diz que o mofo produtor de aflatoxina cresce com frequência no milho, no amendoim, nas nozes e no arroz, e que os níveis toleráveis na dieta são muito baixos. Milho úmido no comedouro ou num saco velho aberto é o perigo. Dar milho demais, rico em energia e pobre em proteína, desequilibra a ração. Pipoca salgada ou com manteiga não é comida de ave.
+q: Galinhas podem comer milho?
+a: Podem. Quebrado ou em grão, seco e sem mofo, em pequenas quantidades depois da ração completa.
+q: Galinhas podem comer espiga de milho?
+a: Podem. Fresca ou cozida sem nada, como petisco para bicar.
+q: Pavões podem comer milho?
+a: Podem. É um grão comum para pavões em pequenas quantidades, além de uma ração completa.
+## nuts
+name: Castanhas e nozes (amendoim, nozes, amêndoas)
+obj: castanhas e nozes
+lab: Simples, poucas
+summary: Castanhas e nozes simples e sem sal em quantidades mínimas. Salgadas ou mofadas, não.
+answer: Só as simples, em pequenas quantidades. Amendoim, nozes e amêndoas doces sem sal são petiscos aceitáveis para galinhas e pavões, picados para as aves pequenas. Nunca dê castanhas e nozes salgadas, temperadas ou mofadas: o mofo nelas pode produzir aflatoxina, um veneno para aves domésticas.
+amount: Galinhas: algumas castanhas picadas por ave, no máximo algumas vezes por semana.
+amount: Pavões: algumas castanhas para cada um, picadas ou quebradas.
+amount: Castanhas e nozes têm muita gordura, então conte-as no teto de petiscos de cerca de 10% e mantenha as porções pequenas.
+prep: Use castanhas simples, cruas ou torradas a seco, sem sal, óleo, açúcar nem tempero.
+prep: Tire a casca e pique ou quebre, principalmente para pintinhos, galinhas anãs e aves jovens.
+prep: Guarde secas e bem fechadas. Jogue fora as que tiverem cheiro de mofo ou aparência mofada.
+risks: Castanhas mofadas são o risco principal. O Manual Veterinário Merck diz que o Aspergillus produtor de aflatoxina invade o amendoim e outras castanhas e pode produzir rapidamente altas concentrações de aflatoxina. Castanhas salgadas acrescentam sódio; o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas. Castanhas inteiras são risco de engasgo para pintinhos. São ricas em gordura, então uma tigela cheia desequilibra a ração.
+q: Galinhas podem comer amendoim?
+a: Podem, simples e sem sal, sem casca ou picado, e só se estiver fresco e sem mofo.
+q: Galinhas podem comer nozes e amêndoas?
+a: Podem, simples e frescas em pequenas quantidades. Pique para aves pequenas e evite amêndoas amargas.
+q: Pavões podem comer castanhas e nozes?
+a: Algumas simples e sem sal como petisco. São gordurosas, então dê raramente.
+## cottage-cheese
+name: Queijo cottage
+obj: queijo cottage
+lab: Pode, uma colher
+summary: Uma colher de queijo cottage simples e sem sal é um petisco de proteína. Nada de tigelas de laticínios.
+answer: Sim, em pequenas quantidades. Uma colher de queijo cottage fresco e simples é um petisco de proteína aceitável para galinhas e pavões. As aves digerem mal os laticínios, então não ofereça muito. Evite queijo salgado, saborizado ou vencido.
+amount: Galinhas: uma colher para várias aves, de vez em quando.
+amount: Pavões: uma ou duas colheres para o grupo. Não encontramos pesquisas específicas sobre pavões, então o conselho segue as orientações gerais para aves domésticas.
+amount: Laticínios ficam dentro do teto de petiscos de cerca de 10%.
+prep: Escolha queijo cottage simples, sem sal adicionado, sem fruta e, se possível, sem sabor.
+prep: Sirva uma pequena quantidade num recipiente limpo e retire o que sobrar.
+prep: Não dê nada vencido ou azedo do jeito ruim.
+risks: Laticínios não são um alimento natural das aves. As orientações de extensão mencionam o leite azedo como aceitável para galinhas, mas não tratam do queijo cottage industrializado, então o conselho é cauteloso. O sal é a preocupação prática: o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas, e muitos queijos cottage são salgados. Laticínio demais amolece as fezes. Laticínio estragado carrega bactérias, e as orientações de extensão dizem para nunca dar alimento estragado.
+q: Galinhas podem comer queijo cottage?
+a: Podem, uma colherzinha de queijo cottage simples e sem sal de vez em quando.
+q: Galinhas podem comer iogurte e queijo?
+a: Em pequenas quantidades, simples e sem sal. As aves digerem mal os laticínios, então dê raramente.
+q: Pavões podem comer queijo cottage?
+a: Uma colher como petisco ocasional. Não há pesquisas específicas sobre pavões, então mantenha a quantidade pequena.
+## avocado
+name: Abacate
+obj: abacate
+lab: Não dar
+summary: Não dar. O abacate contém persina, que pode danificar o coração das aves.
+answer: Não. Não dê abacate a galinhas nem a pavões. O Manual Veterinário Merck diz que o abacate contém persina e pode causar lesão cardíaca em aves. As galinhas parecem mais resistentes que as aves de gaiola, mas ninguém demonstrou uma dose segura, e os pavões não foram testados.
+amount: Galinhas: nada. Alguns guias de alimentação dizem que a polpa é aceitável, mas o Manual Veterinário Merck cita as galinhas como suscetíveis, então não recomendamos.
+amount: Pavões: nada. Não encontramos nenhum estudo com pavões, e aves aparentadas, como avestruzes, morreram em testes com abacate.
+amount: Não existe uma quantidade segura de petisco para citar.
+prep: Mantenha abacate, guacamole, cascas, caroços e folhas longe do galinheiro e da composteira.
+prep: Jogue no lixo.
+prep: Se você tem um abacateiro, cerque-o para as aves não alcançarem; as folhas são a parte mais tóxica.
+risks: A persina é a toxina. O Manual Veterinário Merck lista galinhas, perus e avestruzes como suscetíveis e diz que as aves de gaiola parecem as mais sensíveis, enquanto galinhas e perus parecem mais resistentes. Os sinais nas aves incluem letargia, dificuldade para respirar, perda de apetite e inchaço sob a pele do pescoço e do peito. Não existe teste nem antídoto específico. Se uma ave comeu abacate e parece mal, chame um veterinário de aves.
+q: Galinhas podem comer abacate?
+a: Recomendamos que não. As galinhas parecem mais resistentes que as aves de gaiola, mas o manual veterinário as lista como suscetíveis.
+q: Galinhas podem comer casca ou caroço de abacate?
+a: Não. Todas as partes do abacateiro estão associadas a intoxicação, e a casca e o caroço são o que os guias de alimentação mais alertam.
+q: Pavões podem comer abacate?
+a: Não. Pavões não foram estudados, e aves aparentadas, como avestruzes, morreram em testes.
+## chocolate
+name: Chocolate
+obj: chocolate
+lab: Não dar
+summary: Não dar. A teobromina e a cafeína são venenosas para as aves.
+answer: Não. Não dê chocolate a galinhas nem a pavões. Ele contém teobromina e cafeína, que são tóxicas para as aves e podem causar tremores, convulsões e problemas cardíacos. Chocolate mais escuro e cacau em pó são os mais perigosos.
+amount: Galinhas: nada.
+amount: Pavões: nada. Pavões são grandes, mas não se conhece dose segura, e uma ave que comeu chocolate deve ser tratada como caso de veterinário.
+amount: Bolo, biscoitos e cremes com chocolate são o mesmo problema.
+prep: Mantenha chocolate, cacau e doces com chocolate longe do galinheiro e da composteira.
+prep: Se uma ave comer um pouco, retire o resto e ligue na hora para um veterinário ou centro de intoxicações. Não espere aparecerem sinais.
+risks: O chocolate contém teobromina e cafeína, que superestimulam o sistema nervoso e o coração. O PetMD, com revisão de um toxicologista veterinário, lista tremores, convulsões, batimento cardíaco acelerado, arritmia e morte entre os sinais, e diz que chocolate mais escuro e cacau em pó têm mais. Uma revisão aviária revisada por pares observa que os poucos casos relatados de intoxicação por chocolate em aves foram fatais na maioria. As aves podem mostrar sinais em poucas horas. O tratamento veterinário precoce faz diferença.
+q: Galinhas podem comer chocolate?
+a: Não. A teobromina e a cafeína são tóxicas para as aves.
+q: Galinhas podem comer bolo ou biscoito de chocolate?
+a: Não. Contêm chocolate, açúcar e gordura. Ofereça frutas ou legumes no lugar.
+q: Pavões podem comer chocolate?
+a: Não. Pavões são grandes, mas não se conhece dose segura.
+## cabbage
+name: Repolho
+obj: repolho
+lab: Pode
+summary: Sim. Repolho cru é uma boa verdura; pendure uma cabeça para as aves bicarem.
+answer: Sim. Repolho cru é uma verdura segura para galinhas e pavões. Ofereça folhas frescas ou pendure uma cabeça inteira para as aves bicarem. Mantenha as porções moderadas, porque as orientações de extensão alertam que verduras e sobras demais podem reduzir a postura.
+amount: Galinhas: algumas folhas para cada uma, ou uma cabeça pendurada para o bando. Fique no que as aves terminam em cerca de 20 minutos.
+amount: Pavões: um punhado de folhas picadas para o grupo. As orientações para pavões recomendam verduras e legumes picados além de uma ração completa.
+amount: Verduras contam no teto de petiscos de cerca de 10%.
+prep: Enxágue as folhas.
+prep: Pendure uma cabeça inteira, ou pique para pintinhos e aves pequenas.
+prep: Retire folhas murchas, babosas ou mofadas no mesmo dia.
+risks: O repolho fresco tem risco baixo. Grandes quantidades tiram o lugar da ração e amolecem as fezes. Repolho estragado é comida estragada: as orientações de extensão dizem para nunca dar sobras podres, que podem causar botulismo. Legumes de sabor forte podem dar gosto aos ovos, algo que as orientações de extensão apontam para a cebola, então mantenha as porções moderadas se você come os ovos.
+q: Galinhas podem comer repolho cru?
+a: Podem. Folhas frescas ou uma cabeça pendurada, com moderação.
+q: Galinhas podem comer repolho cozido?
+a: Podem, simples e frio, sem sal, manteiga nem óleo. Cru é mais simples e distrai as aves.
+q: Pavões podem comer repolho?
+a: Podem. Verduras picadas fazem parte da dieta normal dos pavões ao lado de uma ração completa.
+## carrots
+name: Cenouras
+obj: cenoura
+lab: Pode
+summary: Sim. Crua, cozida ou as folhas, tudo serve em pequenas quantidades.
+answer: Sim. Cenouras são um legume seguro para galinhas e pavões, cruas ou cozidas. Rale ou pique, e as folhas verdes também servem. São um petisco, não um alimento básico, então ofereça alguns pedaços depois da ração completa.
+amount: Galinhas: alguns pedaços ralados ou picados por ave, dentro do limite de petiscos de 20 minutos. Uma grande empresa de ração inclui as cenouras entre as favoritas do bando.
+amount: Pavões: um punhado de cenoura picada para o grupo, como parte dos legumes que as orientações de extensão recomendam.
+amount: Conte as cenouras no teto de petiscos de cerca de 10%.
+prep: Lave ou esfregue.
+prep: Rale, pique pequeno ou corte fino. Cenouras inteiras e duras são difíceis de bicar.
+prep: Cenoura cozida e fria, sem sal nem manteiga, serve.
+risks: Cenouras têm risco baixo. Pedaços grandes e duros são difíceis para pintinhos e aves pequenas, então corte pequeno. Legumes doces em grande quantidade também tiram o lugar da ração. Cenoura estragada ou mofada deve ser jogada fora.
+q: Galinhas podem comer cenoura crua?
+a: Podem. Rale ou pique para as aves bicarem com facilidade.
+q: Galinhas podem comer folhas de cenoura?
+a: Podem, as folhas verdes frescas costumam ser dadas. Lave antes.
+q: Pavões podem comer cenoura?
+a: Podem, picada ou ralada, como petisco além de uma ração completa.
+## cheese
+name: Queijo
+obj: queijo
+lab: Um pouco
+summary: Um pedacinho de queijo simples de vez em quando. O problema são o sal e a gordura.
+answer: Só um pouco. Um pedaço pequeno de queijo simples não é venenoso para galinhas nem para pavões, mas é salgado e gorduroso, e as aves digerem mal os laticínios. Ofereça uma ou duas migalhas, nunca queijo processado ou saborizado.
+amount: Galinhas: um pouquinho esfarelado para o bando, de vez em quando.
+amount: Pavões: um pouquinho esfarelado para o grupo. Não encontramos pesquisas específicas sobre pavões, então o conselho segue as orientações gerais para aves domésticas.
+amount: O queijo conta no teto de petiscos de cerca de 10%, e na maioria das semanas é melhor deixar de fora.
+prep: Escolha queijo simples e suave. Evite queijo azul, defumado, saborizado ou fatias processadas.
+prep: Esfarele bem pequeno.
+prep: Sirva num recipiente limpo e retire o que sobrar.
+risks: O sal é o risco principal: o Manual Veterinário Merck descreve a intoxicação por sódio em aves domésticas, e muitos queijos são salgados. Gordura e lactose amolecem as fezes. Queijo mofado é mofo, diga o que disser a casca. Pizza, salgadinhos de queijo e cheesecake acrescentam sal, gordura e açúcar. As orientações de extensão dizem para evitar alimentos gordurosos e salgados.
+q: Galinhas podem comer queijo?
+a: Um pouco de queijo simples de vez em quando. É salgado e gorduroso, então dê raramente.
+q: Galinhas podem comer casca de queijo ou queijo mofado?
+a: Não. Jogue fora comida mofada; toxinas do mofo adoecem aves domésticas.
+q: Pavões podem comer queijo?
+a: Uma migalha como petisco raro. Não há pesquisas específicas sobre pavões.
+## eggs
+name: Ovos
+obj: ovos
+lab: Só cozidos
+summary: Ovo cozido, frio e picado é um petisco de proteína. Ovo cru ensina a comer os próprios ovos.
+answer: Sim, cozido. Um ovo cozido duro ou mexido, frio e picado, sem sal nem manteiga, é um petisco de proteína seguro para galinhas e pavões. Não dê ovos crus: eles ensinam as aves a comer a própria postura. Os petiscos ficam abaixo de 10%.
+amount: Galinhas: um ovo picado dividido entre algumas aves, de vez em quando.
+amount: Pavões: um ovo picado para o grupo. Pavões comem insetos e outras proteínas animais, mas o trabalho principal é da ração completa.
+amount: Ovos contam no teto de petiscos de cerca de 10%.
+prep: Cozinhe duro ou mexa sem nada: sem sal, manteiga, leite nem óleo.
+prep: Esfrie e pique pequeno; com casca só se estiver limpa (veja o guia sobre cascas de ovo).
+prep: Sirva num recipiente, longe do ninho, e retire as sobras.
+risks: O problema é o ovo cru. Nosso guia sobre cascas de ovo explica por que um ovo cru quebrado no ninho pode iniciar o hábito de comer ovos, e por que a clara crua é um mau alimento regular. Ovo mexido salgado ou com manteiga é um problema de sal e gordura. Ovo cozido velho estraga rápido no calor.
+q: Galinhas podem comer ovos?
+a: Podem, cozidos, frios e picados. Ovos crus podem ensinar a comer ovos.
+q: Galinhas podem comer casca de ovo?
+a: Podem, se for lavada, fervida, seca e triturada. Veja nosso guia sobre cascas de ovo para o método.
+q: Pavões podem comer ovos?
+a: Ovo cozido em pequenas quantidades é um bom petisco de proteína além de uma ração completa.
+## mealworms
+name: Tenébrios
+obj: tenébrios
+lab: Pode
+summary: Sim, como petisco de proteína. Secos ou vivos, em pequenas quantidades.
+answer: Sim. Tenébrios (larvas de farinha), vivos ou secos, são um petisco de proteína seguro para galinhas e pavões. Uma empresa de ração compara petiscos como os tenébrios a doces, então dê um punhado pequeno depois da ração completa, não uma tigela todo dia.
+amount: Galinhas: um punhado pequeno para o bando, no máximo algumas vezes por semana. Os petiscos devem ficar perto de 10% da dieta.
+amount: Pavões: um punhado pequeno para o grupo. As orientações de extensão dizem que os pavões gostam de insetos e os comem quando há bastante.
+amount: Tenébrios secos são concentrados, então dê menos que dos vivos.
+prep: Compre tenébrios secos ou vivos, sem nada mais, numa loja de animais ou de ração.
+prep: Espalhe para as aves ciscarem.
+prep: Guarde os secos num recipiente seco e fechado, porque os úmidos mofam.
+risks: Tenébrios têm risco baixo, mas para o tamanho têm muita proteína e gordura, então um bando alimentado principalmente com eles fica desequilibrado. O Manual Veterinário Merck lista as toxinas do mofo como causa de doença em aves domésticas, então confira os secos guardados. Use os tenébrios como ajuda sazonal na muda e depois volte à ração completa. Veja nosso guia sobre a muda.
+q: Galinhas podem comer tenébrios todo dia?
+a: Um punhado pequeno está bem, mas os petiscos devem ficar perto de 10% da dieta. Tigelas diárias desequilibram a ração.
+q: Galinhas podem comer tenébrios secos?
+a: Podem. Dê menos que dos vivos, porque os secos são concentrados, e mantenha-os secos.
+q: Pavões podem comer tenébrios?
+a: Podem. Os pavões gostam de insetos, e os tenébrios são um petisco prático.
+## pasta
+name: Macarrão
+obj: macarrão
+lab: Cozido, simples
+summary: Um pouco de macarrão cozido simples serve. Sem molho, sal nem queijo.
+answer: Só um pouco. Macarrão cozido simples e frio não faz mal a galinhas nem a pavões, mas é enchimento de amido. Nunca dê macarrão com molho, sal, queijo, alho ou cebola. Macarrão cru e seco é duro e não vale a pena dar.
+amount: Galinhas: uma ou duas colheres por ave, de vez em quando.
+amount: Pavões: algumas colheres para o grupo.
+amount: O macarrão conta no teto de petiscos de cerca de 10%.
+prep: Cozinhe em água pura, sem sal nem óleo.
+prep: Deixe esfriar e corte os fios compridos.
+prep: Sirva num recipiente limpo e retire as sobras no mesmo dia.
+risks: O macarrão do prato costuma ter sal, óleo, molho de tomate, alho ou cebola. O sal é veneno para aves domésticas em doses altas, e alho e cebola são tóxicos. Macarrão cozido velho estraga rápido. O macarrão é basicamente amido, então muito dele dilui a nutrição da ração completa.
+q: Galinhas podem comer macarrão cozido?
+a: Podem, simples e frio, em pequenas quantidades.
+q: Galinhas podem comer macarrão com molho?
+a: Não. O molho costuma ter sal, açúcar, alho ou cebola.
+q: Galinhas podem comer espaguete cru?
+a: É duro e não vale a pena dar. O macarrão cozido simples é mais fácil.
+## onions
+name: Cebolas
+obj: cebola
+lab: Não dar
+summary: Não dar. A cebola pode danificar os glóbulos vermelhos e dar gosto aos ovos.
+answer: Não. Não dê cebola a galinhas nem a pavões. A cebola e outras plantas do gênero Allium podem danificar os glóbulos vermelhos e causar anemia em grandes quantidades, e as orientações de extensão dizem que sobras de sabor forte, como a cebola, podem dar gosto aos ovos. Crua ou cozida, evite.
+amount: Galinhas: nada. Uma pequena bicada acidental dificilmente causa problema, mas não há motivo para oferecer cebola.
+amount: Pavões: nada. Não encontramos nenhum estudo com pavões, então vale a resposta cautelosa.
+amount: Pratos cozidos com cebola também contam: sopas, molhos e macarrão.
+prep: Mantenha cascas, sobras e pratos cozidos com cebola longe do galinheiro e da composteira.
+prep: Jogue no lixo.
+prep: Se uma ave comeu uma quantidade grande, observe nos dias seguintes se a crista fica pálida, se há fraqueza ou dificuldade para respirar, e chame um veterinário.
+risks: O Manual Veterinário Merck descreve a intoxicação por Allium: compostos de enxofre oxidam os glóbulos vermelhos, e sinais como fraqueza e palidez aparecem alguns dias depois de comer uma quantidade grande. Ele relata intoxicação em animais de produção, e um estudo veterinário em que gansos reprodutores receberam cebolinha verde encontrou anemia e lesão no fígado. O gosto é o problema prático para quem come os ovos: as orientações de extensão recomendam não dar a galinhas poedeiras sobras de sabor forte, como cebola.
+q: Galinhas podem comer cebola?
+a: Recomendamos que não. A cebola pode causar anemia em grandes quantidades e dar gosto aos ovos.
+q: Galinhas podem comer cebola cozida?
+a: Não. Cebola cozida e seca continua tóxica para animais suscetíveis.
+q: Pavões podem comer cebola?
+a: Não. Pavões não foram estudados, então evite.
+## garlic
+name: Alho
+obj: alho
+lab: Não dar
+summary: Não dar como petisco. O alho é um Allium e pode danificar os glóbulos vermelhos.
+answer: Não. Não dê alho como petisco a galinhas nem a pavões. É um Allium como a cebola, e o Manual Veterinário Merck diz que o alho é de 3 a 5 vezes mais tóxico que a cebola em animais. O alho também dá gosto aos ovos, e seus supostos benefícios à saúde não estão provados.
+amount: Galinhas: nada, nem como petisco nem como suplemento.
+amount: Pavões: nada. Não há estudo com pavões.
+amount: Pão de alho, molho de alho e alho em pó também contam.
+prep: Mantenha alho e pratos com alho longe dos comedouros e da composteira.
+prep: Jogue as sobras no lixo.
+prep: Se uma ave comeu muito, chame um veterinário e observe se a crista fica pálida e se há fraqueza.
+risks: O Manual Veterinário Merck diz que alho e cebola são as plantas Allium mais associadas a intoxicação, e que o alho é de 3 a 5 vezes mais tóxico que a cebola. Ele descreve um dano aos glóbulos vermelhos que aparece dias depois. O alho é um remédio popular contra vermes e ácaros, mas não encontramos evidência veterinária de que funcione em aves domésticas. Uma grande empresa de ração lista alho e cebola como as duas causas mais comuns de ovos com gosto estranho.
+q: Galinhas podem comer alho?
+a: Recomendamos que não. O alho é um Allium, pode danificar os glóbulos vermelhos e dá gosto aos ovos.
+q: O alho é um vermífugo natural para galinhas?
+a: Não encontramos evidência veterinária de que funcione. Pergunte a um veterinário sobre um exame de fezes.
+q: Pavões podem comer alho?
+a: Não. Pavões não foram estudados, então evite.
+## oranges
+name: Laranjas (cítricos)
+obj: laranja
+lab: Um pouco
+summary: Alguns gomos servem se as aves quiserem. Cítricos são ácidos.
+answer: Sim, em pequenas quantidades. Uma resposta de especialista do Ask Extension diz que galinhas podem comer cítricos, mas muitas vezes recusam comida muito ácida. Ofereça alguns gomos descascados de laranja, tangerina ou toranja e veja se as aves querem. Mantenha as porções pequenas.
+amount: Galinhas: alguns gomos para o bando, como petisco raro.
+amount: Pavões: alguns gomos para o grupo. Não encontramos pesquisas específicas sobre pavões.
+amount: A fruta conta no teto de petiscos de cerca de 10%.
+prep: Descasque a fruta e separe em gomos.
+prep: Tire as sementes para as aves pequenas, se quiser.
+prep: Evite produtos cristalizados, em calda ou em suco.
+risks: Os cítricos não aparecem como tóxicos nas fontes de extensão que consultamos. São ácidos e açucarados, então as aves muitas vezes deixam de lado, e em grandes quantidades podem amolecer as fezes. Algumas páginas na internet afirmam que cítricos deixam a casca do ovo fina; não encontramos fonte veterinária para isso, então trate como não comprovado. A fruta podre é o perigo real.
+q: Galinhas podem comer laranja?
+a: Podem, alguns gomos descascados. Galinhas muitas vezes rejeitam comida muito ácida.
+q: Galinhas podem comer casca de laranja?
+a: São duras e amargas e podem ter cera ou resíduos. A maioria dos criadores evita.
+q: Pavões podem comer laranja?
+a: Alguns gomos como petisco servem. Não há pesquisas específicas sobre pavões.
+## mango
+name: Manga
+obj: manga
+lab: Pode, um pouco
+summary: Polpa madura em pedaços pequenos. Retire o caroço grande.
+answer: Sim, em pequenas quantidades. A polpa madura da manga é um petisco açucarado que galinhas e pavões podem comer em pedaços pequenos. Retire o caroço grande, corte a fruta e dê só um pouco, porque a manga tem muito açúcar.
+amount: Galinhas: alguns pedaços pequenos por ave.
+amount: Pavões: alguns pedaços para cada um. Não encontramos pesquisas específicas sobre pavões.
+amount: A fruta conta no teto de petiscos de cerca de 10%.
+prep: Descasque se quiser e separe a polpa do caroço.
+prep: Corte em pedaços pequenos.
+prep: Jogue fora o caroço e qualquer fruta passada ou fermentada.
+risks: A manga tem risco baixo, mas é muito doce, então demais significa fezes moles e um bando que ignora a ração. Fruta fermentada ou mofada é comida estragada. Manga seca e seus derivados são açúcar concentrado e muitas vezes têm açúcar adicionado ou sulfitos, então evite.
+q: Galinhas podem comer manga?
+a: Podem, polpa madura em pedaços pequenos, como petisco.
+q: Galinhas podem comer casca de manga?
+a: A casca é dura. A maioria dos criadores dá só a polpa.
+q: Pavões podem comer manga?
+a: Alguns pedaços pequenos servem como petisco ocasional.
+## pineapple
+name: Abacaxi
+obj: abacaxi
+lab: Pode, um pouco
+summary: Polpa madura em pedaços pequenos. Evite a casca dura e o miolo.
+answer: Sim, em pequenas quantidades. A polpa madura do abacaxi é um petisco seguro, ácido e açucarado para galinhas e pavões. Ofereça pedaços pequenos e deixe de lado a casca espinhosa e o miolo fibroso. Como com todas as frutas do tipo cítrico, as aves podem recusar.
+amount: Galinhas: alguns pedaços pequenos por ave, de vez em quando.
+amount: Pavões: alguns pedaços para cada um. Não encontramos pesquisas específicas sobre pavões.
+amount: A fruta conta no teto de petiscos de cerca de 10%.
+prep: Corte fora a casca e o miolo duro.
+prep: Pique a polpa bem pequena.
+prep: Retire as sobras que começarem a fermentar.
+risks: O abacaxi não aparece como tóxico nas fontes que consultamos. É ácido e açucarado, então demais amolece as fezes. A casca e o miolo são difíceis de comer. Abacaxi em calda e suco acrescentam açúcar e não são comida de ave.
+q: Galinhas podem comer abacaxi?
+a: Podem, polpa madura em pedaços pequenos.
+q: Galinhas podem comer casca ou miolo de abacaxi?
+a: São duros e não vale a pena dar. Ofereça a polpa macia.
+q: Pavões podem comer abacaxi?
+a: Alguns pedaços pequenos servem como petisco ocasional.
+## peppers
+name: Pimentões
+obj: pimentão
+lab: Só fruto maduro
+summary: O fruto maduro serve. Folhas, caules e partes verdes, não.
+answer: Só o fruto maduro. Pimentões maduros são um petisco seguro para galinhas e pavões. A UF/IFAS Extension lista as folhas de pimentão entre as partes de solanáceas que não se deve dar, então mantenha as aves longe dos pés de pimentão e ofereça só o fruto maduro.
+amount: Galinhas: algumas tiras ou um pimentão dividido entre várias aves.
+amount: Pavões: algumas tiras ou pedaços para o grupo.
+amount: Pimentões contam no teto de petiscos de cerca de 10%.
+prep: Lave o pimentão.
+prep: Corte em tiras ou pedaços. As sementes costumam ser dadas.
+prep: Retire caules, folhas e a coroa, e não dê fruto verde imaturo tirado da planta.
+risks: Pimentões são solanáceas. A UF/IFAS Extension diz para nunca dar folhas de solanáceas, incluindo as de pimentão. As folhas são a parte a evitar, como no tomate e na batata (veja a página da Cornell sobre alcaloides do tipo solanina). Pimentas ardidas costumam ser descritas como inofensivas para as aves, que parecem não se incomodar com a capsaicina, mas não trazem nenhum benefício alimentar, então ofereça pimentões suaves.
+q: Galinhas podem comer pimentão?
+a: Podem, o fruto maduro como petisco. Deixe de fora caules e folhas.
+q: Galinhas podem comer pimenta ardida?
+a: Costumam ser descritas como inofensivas para as aves, mas não há benefício comprovado. Pimentões suaves são o petisco mais seguro.
+q: Galinhas podem comer folhas ou pés de pimentão?
+a: Não. A UF/IFAS Extension lista as folhas de pimentão entre as partes de solanáceas que não se deve dar.
+## celery
+name: Aipo
+obj: aipo
+lab: Pode
+summary: Sim. Pique curto; é quase só água.
+answer: Sim. O aipo (salsão) é um legume seguro e aguado para galinhas e pavões. Pique os talos e as folhas em pedaços curtos, porque fios compridos são difíceis de engolir. Dá pouca nutrição, então ofereça como pequeno extra.
+amount: Galinhas: alguns pedaços picados por ave, dentro do limite de petiscos de 20 minutos.
+amount: Pavões: um punhado de aipo picado para o grupo, como parte dos legumes picados.
+amount: O aipo conta no teto de petiscos de cerca de 10%.
+prep: Enxágue os talos e as folhas.
+prep: Pique em pedaços curtos, de um ou dois centímetros.
+prep: Retire os pedaços murchos.
+risks: O aipo tem risco baixo. É quase só água, então em quantidade grande dá pouca nutrição e amolece as fezes. Aipo murcho ou baboso é comida estragada, e sobras podres podem causar botulismo, segundo as orientações de extensão.
+q: Galinhas podem comer aipo?
+a: Podem, picado curto, como pequeno extra.
+q: Galinhas podem comer folhas de aipo?
+a: Podem. Folhas frescas servem.
+q: Pavões podem comer aipo?
+a: Podem, picado, como parte dos legumes além de uma ração completa.
+## spinach
+name: Espinafre
+obj: espinafre
+lab: Pode
+summary: Sim, com moderação. Ofereça variedade de verduras, não só espinafre.
+answer: Sim. O espinafre é uma folhosa segura para galinhas e pavões com moderação. Misture com outras verduras em vez de torná-lo a principal, porque as orientações de extensão alertam que verduras demais podem reduzir a postura.
+amount: Galinhas: algumas folhas para cada uma, como uma entre várias verduras. Folhosas escuras estão na lista de boas verduras de uma empresa de ração.
+amount: Pavões: um punhado de folhas picadas para o grupo; as orientações de extensão dizem que pavões precisam de verduras e legumes picados.
+amount: As verduras contam no teto de petiscos de cerca de 10%.
+prep: Enxágue as folhas.
+prep: Pique para pintinhos e aves pequenas, ou dê folhas inteiras aos adultos.
+prep: Retire as folhas murchas.
+risks: O espinafre fresco tem risco baixo. As orientações de extensão dizem que excesso de verduras pode reduzir a postura porque ocupa o lugar da ração. Espinafre murcho e baboso é comida estragada. Lave qualquer produto químico da horta.
+q: Galinhas podem comer espinafre?
+a: Podem, folhas frescas com moderação.
+q: Galinhas podem comer espinafre cozido?
+a: Simples e frio, sim. Cru é mais fácil.
+q: Pavões podem comer espinafre?
+a: Podem. Folhosas são parte normal da dieta dos pavões.
+## broccoli
+name: Brócolis
+obj: brócolis
+lab: Pode
+summary: Sim. Buquês e talos, crus ou cozidos.
+answer: Sim. O brócolis é um legume seguro para galinhas e pavões, cru ou cozido. Ofereça buquês, folhas ou um talo picado. Mantenha as porções pequenas e dentro do teto de petiscos de cerca de 10% da dieta.
+amount: Galinhas: alguns buquês por ave, ou uma cabeça pendurada para o bando. Uma empresa de ração inclui o brócolis entre os favoritos do bando.
+amount: Pavões: um punhado de brócolis picado para o grupo.
+amount: O brócolis conta no teto de petiscos de cerca de 10%.
+prep: Enxágue.
+prep: Pendure uma cabeça, ou pique os talos pequenos.
+prep: Cozido e frio, sem sal nem manteiga, também serve.
+risks: O brócolis tem risco baixo. Talos duros precisam ser picados para aves pequenas. Quantidades grandes ocupam o lugar da ração. Brócolis estragado é comida estragada e deve ser jogado fora.
+q: Galinhas podem comer brócolis?
+a: Podem, cru ou cozido, buquês e talos picados.
+q: Galinhas podem comer talos de brócolis?
+a: Podem, picados pequenos.
+q: Pavões podem comer brócolis?
+a: Podem, picado, como parte dos legumes além de uma ração completa.
+## kale
+name: Couve
+obj: couve
+lab: Pode
+summary: Sim. Uma das verduras que as empresas de ração citam para galinhas.
+answer: Sim. A couve é uma folhosa segura para galinhas e pavões. Uma grande empresa de ração a inclui entre as boas verduras para galinhas. Pendure um maço ou pique as folhas, e mantenha as verduras como pequeno extra da ração completa.
+amount: Galinhas: algumas folhas para cada uma, ou um maço pendurado para o bando.
+amount: Pavões: um punhado de couve picada para o grupo.
+amount: As verduras contam no teto de petiscos de cerca de 10%.
+prep: Enxágue as folhas.
+prep: Pendure um maço ou pique para as aves menores.
+prep: Retire os talos velhos e duros se as aves os ignorarem.
+risks: A couve tem risco baixo. As orientações de extensão dizem que excesso de verduras pode reduzir a postura porque ocupa o lugar da ração. Folhas murchas ou babosas são comida estragada. Lave as folhas da horta.
+q: Galinhas podem comer couve?
+a: Podem. Folhas cruas são uma boa verdura.
+q: Galinhas podem comer talos de couve?
+a: Podem, picados, se elas quiserem comer.
+q: Pavões podem comer couve?
+a: Podem. Verduras picadas fazem parte da dieta dos pavões.
+## peas
+name: Ervilhas
+obj: ervilha
+lab: Pode, frescas
+summary: Ervilhas frescas ou descongeladas servem. Cozinhe as secas como feijão.
+answer: Sim. Ervilhas verdes frescas ou descongeladas são um petisco seguro para galinhas e pavões. Ofereça um punhado pequeno. Ervilhas secas e outras leguminosas secas devem ser cozidas: a UF/IFAS Extension e uma empresa de ração alertam contra feijões crus, secos ou mal cozidos.
+amount: Galinhas: um punhado pequeno de ervilhas verdes para várias aves.
+amount: Pavões: um punhado para o grupo.
+amount: As ervilhas contam no teto de petiscos de cerca de 10%.
+prep: Use ervilhas frescas ou congeladas descongeladas à temperatura ambiente.
+prep: Debulhe as vagens frescas se as aves tiverem dificuldade.
+prep: Cozinhe bem as ervilhas secas e deixe esfriar antes de servir.
+risks: Ervilhas verdes frescas têm risco baixo. A preocupação são as leguminosas cruas, secas ou mal cozidas: a orientação de uma empresa de ração diz que feijões mal cozidos ou secos contêm hemaglutinina, que pode inibir a digestão. Ervilhas enlatadas com sal acrescentam sódio, e ervilhas estragadas têm mofo.
+q: Galinhas podem comer ervilha?
+a: Podem, ervilhas verdes frescas ou descongeladas em pequenas quantidades.
+q: Galinhas podem comer ervilha congelada?
+a: Podem, descongelada. Ervilhas congeladas duras são difíceis de bicar.
+q: Pavões podem comer ervilha?
+a: Podem, um punhado pequeno de ervilhas verdes é um bom petisco.
+## beans
+name: Feijão
+obj: feijão
+lab: Só cozido
+summary: Feijão cozido, sim. Feijão cru, seco ou mal cozido faz mal.
+answer: Só cozido. Feijão bem cozido serve para galinhas e pavões em pequenas quantidades. Feijão cru, seco ou mal cozido faz mal: uma empresa de ração explica que contém hemaglutinina, e a UF/IFAS Extension o lista entre os alimentos que nunca se deve dar.
+amount: Galinhas: uma ou duas colheres de feijão cozido simples por ave, de vez em quando.
+amount: Pavões: algumas colheres para o grupo. Não encontramos pesquisas específicas sobre pavões.
+amount: Vagem fresca é outro petisco, diferente e mais seguro.
+prep: Ferva o feijão seco até ficar completamente macio.
+prep: Deixe esfriar e sirva simples, sem sal, molho nem cebola.
+prep: Nunca sirva feijão cru ou só de molho.
+risks: Feijões crus e mal cozidos contêm lectinas como a hemaglutinina, que segundo a nutricionista da Purina pode inibir a digestão de tudo o que a ave come, e a UF/IFAS Extension lista feijão cru, seco ou mal cozido entre os alimentos que nunca se deve dar. Feijão enlatado costuma ter sal e molho. Feijão cozido em molho acrescenta açúcar e cebola.
+q: Galinhas podem comer feijão cru?
+a: Não. Feijão cru e seco contém compostos que atrapalham a digestão e consta entre os alimentos que nunca se deve dar.
+q: Galinhas podem comer feijão cozido?
+a: Podem, simples e bem cozido, em pequenas quantidades.
+q: Galinhas podem comer vagem?
+a: Vagens frescas costumam ser dadas em pequenas quantidades. Não são o mesmo que o feijão seco.
+## cherries
+name: Cerejas
+obj: cerejas
+lab: Sem caroço
+summary: A polpa em pequenas quantidades. Nunca os caroços nem as sementes.
+answer: Só a polpa, sem caroço. A polpa da cereja é um petisco doce para galinhas e pavões em pequenas quantidades. Os caroços e as sementes da cereja contêm amigdalina, que libera cianeto, então tire todos os caroços e mantenha as aves longe das frutas caídas da cerejeira.
+amount: Galinhas: algumas cerejas sem caroço por ave, como petisco raro.
+amount: Pavões: algumas cerejas sem caroço para cada um. Não encontramos pesquisas específicas sobre pavões.
+amount: Conte-as no teto de petiscos de cerca de 10%.
+prep: Enxágue a fruta.
+prep: Tire o caroço e o cabinho; corte as cerejas ao meio para aves pequenas.
+prep: Recolha do chão as frutas caídas para as aves não engolirem cerejas inteiras com caroço.
+risks: Os caroços de frutas de caroço contêm amigdalina, um glicosídeo cianogênico. Um artigo veterinário da UC Davis diz que ela se decompõe em cianeto de hidrogênio na digestão e aconselha tirar todos os caroços e sementes, e o PetMD lista caroços e sementes de cereja entre os alimentos tóxicos para aves. Galinhas que recebem uma dose letal morrem em minutos. Folhas de cerejeira e folhagem murcha também são um risco.
+q: Galinhas podem comer cerejas?
+a: Podem, sem caroço e em pequenas quantidades.
+q: Galinhas podem comer caroços de cereja?
+a: Não. Os caroços contêm amigdalina, que libera cianeto.
+q: Pavões podem comer cerejas?
+a: Cerejas sem caroço como petisco raro. Tire todos os caroços.
+## peaches
+name: Pêssegos
+obj: pêssegos
+lab: Sem caroço
+summary: Polpa madura em pequenas quantidades. O caroço é venenoso.
+answer: Só a polpa, sem caroço. A polpa madura do pêssego é um petisco doce para galinhas e pavões em pequenas quantidades. O caroço do pêssego contém amigdalina, que libera cianeto, então nunca deixe as aves bicarem nem engolirem.
+amount: Galinhas: algumas fatias por ave, como petisco raro.
+amount: Pavões: algumas fatias para cada um. Não encontramos pesquisas específicas sobre pavões.
+amount: Conte os pêssegos no teto de petiscos de cerca de 10%.
+prep: Enxágue a fruta.
+prep: Corte a polpa do caroço e descarte o caroço onde as aves não alcancem.
+prep: Retire frutas passadas e fermentadas.
+risks: Um artigo veterinário da UC Davis lista caroços de pêssego entre os caroços de frutas que contêm amigdalina, que se decompõe em cianeto de hidrogênio, e o PetMD diz que caroços e sementes de pêssego não devem ser dados às aves. Pêssegos inteiros caídos sob a árvore ainda podem ter o caroço. Frutas caídas cheias de vespas ou fermentadas são comida estragada.
+q: Galinhas podem comer pêssego?
+a: Podem, a polpa sem o caroço.
+q: Galinhas podem comer caroço de pêssego?
+a: Não. O caroço contém amigdalina, que libera cianeto.
+q: Pavões podem comer pêssego?
+a: Só a polpa, em pequenas quantidades.
+## plums
+name: Ameixas
+obj: ameixas
+lab: Sem caroço
+summary: A polpa em pequenas quantidades. Tire o caroço.
+answer: Só a polpa, sem caroço. A polpa madura da ameixa é um petisco doce para galinhas e pavões em pequenas quantidades. Os caroços de ameixa contêm amigdalina, que libera cianeto, então corte a fruta e descarte o caroço antes de oferecer.
+amount: Galinhas: algumas fatias por ave, como petisco raro.
+amount: Pavões: algumas fatias para cada um. Não encontramos pesquisas específicas sobre pavões.
+amount: Conte as ameixas no teto de petiscos de cerca de 10%.
+prep: Enxágue a fruta.
+prep: Corte a polpa do caroço e descarte o caroço.
+prep: Recolha as ameixas caídas que estiverem podres ou fermentadas.
+risks: Um artigo veterinário da UC Davis lista caroços de ameixa entre os que contêm amigdalina, um glicosídeo cianogênico, e o PetMD desaconselha dar às aves os caroços e as sementes de ameixa. Ameixas são açucaradas, e frutas caídas fermentadas são comida estragada.
+q: Galinhas podem comer ameixa?
+a: Podem, sem caroço e em pequenas quantidades.
+q: Galinhas podem comer caroço de ameixa?
+a: Não. Os caroços de ameixa contêm amigdalina, que libera cianeto.
+q: Pavões podem comer ameixa?
+a: Só a polpa, em pequenas quantidades.
+## raspberries
+name: Framboesas
+obj: framboesas
+lab: Pode
+summary: Sim. Algumas framboesas maduras são um lanche saudável.
+answer: Sim. Framboesas são um lanche saudável para galinhas e pavões em pequenas quantidades. Ofereça algumas frescas ou descongeladas depois da ração completa e jogue fora as mofadas ou moles. Elas contam no teto de petiscos de 10%.
+amount: Galinhas: algumas framboesas por ave. Uma empresa de ração cita frutas vermelhas como morango e mirtilo como lanches de uso moderado, e as framboesas recebem o mesmo tratamento.
+amount: Pavões: um punhado pequeno para o grupo.
+amount: As frutas vermelhas contam no teto de petiscos de cerca de 10%.
+prep: Enxágue as framboesas frescas.
+prep: Descongele as congeladas.
+prep: Retire as mofadas.
+risks: Framboesas têm risco baixo. Têm açúcar, então uma tigela grande amolece as fezes e tira o apetite pela ração. Framboesas mofadas são um perigo real, porque toxinas do mofo adoecem aves domésticas. Geleia e produtos adoçados não são comida de ave.
+q: Galinhas podem comer framboesas?
+a: Podem, algumas frescas ou descongeladas.
+q: Galinhas podem comer folhas de framboesa?
+a: Aves criadas soltas costumam mordiscar as folhas frescas. Mantenha-as longe de plantas pulverizadas.
+q: Pavões podem comer framboesas?
+a: Podem, algumas como petisco além de uma ração completa.
+## raisins
+name: Uvas-passas
+obj: uvas-passas
+lab: Bem poucas
+summary: Algumas como petisco raro. São açúcar concentrado.
+answer: Só algumas. Uvas-passas não são venenosas para galinhas nem para pavões, mas são uvas secas com açúcar concentrado, então dê só algumas como petisco raro. O alerta que existe sobre passas é para cães, não para aves domésticas.
+amount: Galinhas: duas ou três passas por ave, de vez em quando.
+amount: Pavões: uma pitada pequena para o grupo. Não encontramos pesquisas específicas sobre pavões.
+amount: Conte as passas no teto de petiscos de cerca de 10%; elas o consomem rápido.
+prep: Escolha passas simples, sem cobertura de açúcar, chocolate ou iogurte.
+prep: Deixe de molho um pouco ou pique para pintinhos e aves pequenas.
+prep: Jogue fora as mofadas ou grudentas pela idade.
+risks: Passas são basicamente açúcar, então grandes quantidades amolecem as fezes e ocupam o lugar da ração. Passas cobertas de chocolate ou iogurte não são comida de ave; veja nossa página sobre chocolate. O mofo em frutas secas velhas é um risco para a saúde das aves domésticas.
+q: Galinhas podem comer uvas-passas?
+a: Algumas, como petisco raro. São açúcar concentrado.
+q: Uvas-passas são tóxicas para galinhas?
+a: Não encontramos nenhuma fonte avícola que as considere tóxicas. O alerta sobre os rins é para cães.
+q: Pavões podem comer uvas-passas?
+a: Uma pitada pequena como petisco raro.
+## popcorn
+name: Pipoca
+obj: pipoca
+lab: Só simples
+summary: Pipoca simples, estourada no ar, em pequenas quantidades. Sem sal nem manteiga.
+answer: Só simples. Pipoca estourada no ar quente, sem sal, manteiga nem tempero, não faz mal a galinhas nem a pavões, mas tem pouca nutrição. Nunca dê pipoca de cinema ou de micro-ondas, que leva sal, manteiga e aromatizantes.
+amount: Galinhas: um punhado pequeno para o bando, de vez em quando.
+amount: Pavões: um punhado pequeno para o grupo.
+amount: A pipoca conta no teto de petiscos de cerca de 10%.
+prep: Estoure no ar, ou numa panela sem óleo, sal nem manteiga.
+prep: Deixe esfriar.
+prep: Jogue fora pipoca velha, úmida ou mofada.
+risks: Os riscos são o que se acrescenta. O sal é veneno para aves domésticas em doses altas, e manteiga e aromatizantes acrescentam gordura e açúcar. Pipoca velha e úmida pode mofar, e produtos de milho são um risco conhecido de aflatoxina segundo o Manual Veterinário Merck. Grãos que não estouraram são apenas milho inteiro, que as aves adultas conseguem comer.
+q: Galinhas podem comer pipoca?
+a: Podem, simples e estourada no ar, em pequenas quantidades.
+q: Galinhas podem comer pipoca salgada ou com manteiga?
+a: Não. Sal, manteiga e aromatizantes não são comida de ave.
+q: Pavões podem comer pipoca?
+a: Pipoca simples em pequenas quantidades serve como petisco raro.
+## cat-food
+name: Ração de gato
+obj: ração de gato
+lab: Raramente
+summary: Um punhado ocasional num aperto. Não é comida de rotina.
+answer: Raramente. Um punhado pequeno de ração de gato não envenena galinhas nem pavões, e aves domésticas são onívoras, mas ela não é formulada para elas e costuma ser salgada e gordurosa. Use só num aperto, nunca como comida regular.
+amount: Galinhas: alguns grãos por ave, raramente.
+amount: Pavões: alguns grãos para o grupo, raramente. As orientações de extensão dizem que os pavões comem proteína animal, como insetos, quando podem.
+amount: Mantenha dentro do teto de petiscos de cerca de 10%, e bem abaixo dele na maioria das semanas.
+prep: Ofereça ração seca simples de um pacote novo, não comida úmida que fica exposta.
+prep: Sirva num recipiente e retire as sobras, que também atraem ratos e moscas.
+prep: Não use rações com sabor de peixe nem com molho.
+risks: Uma página de extensão da Universidade da Califórnia observa que aves domésticas são onívoras e comem matéria vegetal e animal, mas uma ração completa deve fornecer a maior parte das calorias. A ração de gato não é balanceada para aves domésticas, e as orientações de extensão dizem para evitar alimentos gordurosos e salgados. Comida úmida estraga rápido e atrai pragas. Ração mofada é risco de toxinas do mofo.
+q: Galinhas podem comer ração de gato?
+a: Alguns grãos num aperto. Ela não é formulada para galinhas e costuma ser salgada e gordurosa.
+q: Galinhas podem comer ração úmida de gato?
+a: Melhor não. Estraga rápido e atrai ratos e moscas.
+q: Pavões podem comer ração de gato?
+a: Alguns grãos, raramente. Use uma ração completa para aves de caça ou perus como base.
+## dog-food
+name: Ração de cachorro
+obj: ração de cachorro
+lab: Raramente
+summary: Um punhado ocasional num aperto. Não é comida de rotina.
+answer: Raramente. Um punhado pequeno de ração seca de cachorro não envenena galinhas nem pavões, mas ela não é formulada para eles. Use só num aperto, nunca como comida regular, e evite a úmida, a salgada ou a gordurosa.
+amount: Galinhas: alguns grãos por ave, raramente.
+amount: Pavões: alguns grãos para o grupo, raramente.
+amount: Mantenha dentro do teto de petiscos de cerca de 10%, e bem abaixo dele na maioria das semanas.
+prep: Ofereça ração seca simples de um pacote novo.
+prep: Deixe de molho um pouco em água se os grãos forem grandes e duros.
+prep: Retire as sobras, que atraem ratos e moscas.
+risks: A ração de cachorro é formulada para cães, não para aves domésticas, e as orientações de extensão dizem para evitar alimentos gordurosos e salgados. Uma página de extensão da Universidade da Califórnia observa que aves domésticas vão melhor quando uma ração comercial balanceada fornece a maior parte das calorias. Comida úmida estraga rápido, e ração mofada carrega toxinas do mofo. Rações com alho ou cebola em pó são uma preocupação; confira o rótulo.
+q: Galinhas podem comer ração de cachorro?
+a: Alguns grãos secos num aperto. Ela não é formulada para galinhas.
+q: Galinhas podem comer ração úmida de cachorro?
+a: Melhor não. Estraga rápido e atrai pragas.
+q: Pavões podem comer ração de cachorro?
+a: Alguns grãos secos, raramente. A base deve ser uma ração completa para aves de caça ou perus.
+## coffee-grounds
+name: Borra de café
+obj: borra de café
+lab: Não dar
+summary: Não dar. A cafeína é tóxica para as aves; mantenha a borra fora do alcance.
+answer: Não. Não dê borra de café a galinhas nem a pavões, e mantenha-a longe da cama e dos comedouros. O café contém cafeína, uma metilxantina que uma revisão revisada por pares lista como tóxica para aves. O preparo do café não a remove toda.
+amount: Galinhas: nada, nem a borra já usada.
+amount: Pavões: nada.
+amount: Café, chá, energéticos e comprimidos de cafeína são o mesmo problema.
+prep: Composte a borra num recipiente tampado, longe do galinheiro.
+prep: Não use a borra como cama nem como material para o banho de terra.
+prep: Se uma ave comer uma quantidade relevante, chame um veterinário sem demora.
+risks: Uma revisão revisada por pares na Frontiers in Veterinary Science lista o café como fonte de metilxantinas em aves, que podem causar hiperatividade, tremores, convulsões e morte súbita. A faculdade de veterinária da Universidade de Illinois diz que cafeína e chocolate são estimulantes em aves que podem causar hiperexcitabilidade, tremores ou convulsões. Não há nenhum benefício alimentar, e a borra usada retém alguma cafeína.
+q: Galinhas podem comer borra de café?
+a: Não. A cafeína é tóxica para as aves.
+q: A borra de café usada é segura no galinheiro?
+a: Mantenha longe. A borra usada ainda tem cafeína, e o uso seguro perto de galinhas não está estabelecido.
+q: Pavões podem comer borra de café?
+a: Não. Evite toda cafeína.

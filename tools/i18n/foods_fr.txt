@@ -1,0 +1,892 @@
+## watermelon
+name: Pastèque
+obj: de la pastèque
+lab: Oui
+summary: Oui pour les deux : chair, graines et écorce. Une friandise fraîche par temps chaud, pas un repas.
+answer: Oui. Les poules et les paons peuvent manger la chair, les graines et l’écorce de la pastèque. Elle est surtout faite d’eau et de sucre : c’est un en-cas pour les jours de chaleur, pas un repas. Proposez quelques morceaux après l’aliment complet et retirez les restes avant qu’ils ne fermentent.
+amount: Poules : quelques morceaux par oiseau, ou ce que le groupe finit en 20 minutes environ. Les recommandations d’extension fixent cette limite pour tous les restes et friandises.
+amount: Paons : un ou deux morceaux chacun, de la même façon. Les grands oiseaux n’ont pas besoin de friandises plus grosses ; c’est toujours l’aliment complet qui fait le travail.
+amount: Gardez toutes les friandises ensemble à 10 % environ de la ration du jour, au maximum. Une tranche à l’ombre quelques fois par semaine suffit largement.
+prep: Lavez l’écorce, car c’est la partie qui touche la terre et les mains.
+prep: Coupez une tranche ou des morceaux. Les graines peuvent rester.
+prep: Les oiseaux picorent la chair rose jusqu’à l’écorce. Retirez l’écorce le jour même.
+risks: Trop de pastèque donne des fientes molles et liquides et remplit les oiseaux de sucre et d’eau au lieu d’aliment. Les restes fermentent et moisissent vite par temps chaud, et les recommandations d’extension avertissent que des restes en décomposition peuvent provoquer un botulisme. La moisissure est aussi un problème de sécurité alimentaire en soi. Les restes sucrés attirent guêpes, mouches et rats. La pastèque ne remplace pas l’eau : l’eau propre à boire passe d’abord.
+q: Les poules peuvent-elles manger l’écorce de pastèque ?
+a: Oui. Lavez-la d’abord. La plupart des oiseaux mangent la chair rose et laissent l’écorce verte, retirez donc les restes le jour même.
+q: Les poules peuvent-elles manger des graines de pastèque ?
+a: Oui. Nous n’avons trouvé aucune source avicole qui les signale comme nocives. Elles peuvent rester dans le fruit.
+q: Les paons peuvent-ils manger de la pastèque ?
+a: Oui, en petits morceaux comme friandise. Les recommandations pour les paons placent d’abord un aliment complet pour gibier à plumes ou dindes, avec fruits et légumes en extras.
+## grapes
+name: Raisin
+obj: du raisin
+lab: Oui, un peu
+summary: Quelques grains de raisin comme friandise. Coupez-les en deux pour les petits oiseaux.
+answer: Oui, en petite quantité. Le raisin n’est pas toxique pour les poules ni pour les paons ; l’avertissement sur le raisin concerne les chiens. C’est surtout du sucre et de l’eau : donnez-en quelques grains après l’aliment complet, coupés en deux pour les poussins et les poules naines.
+amount: Poules : quelques grains par oiseau, sans dépasser ce qu’elles finissent en 20 minutes.
+amount: Paons : une petite poignée pour le groupe suffit largement.
+amount: Le raisin compte dans le plafond de friandises d’environ 10 %, avec les grains à éparpiller et les restes de cuisine.
+prep: Rincez-le pour retirer les résidus de surface.
+prep: Coupez les grains en deux pour les poussins, les poules naines et les jeunes paonneaux, pour qu’aucun ne bouche la gorge.
+prep: Jetez les grains ridés, éclatés ou moisis. Ne donnez rien que vous ne mangeriez pas.
+risks: Le raisin contient du sucre : un grand bol veut dire fientes liquides et moins d’appétit pour l’aliment. Le vrai danger, c’est le fruit abîmé : les produits moisis peuvent contenir des mycotoxines, que le Manuel vétérinaire Merck cite parmi les causes de maladie chez les volailles. Le raisin sec est le même fruit privé d’eau, donc le sucre y est bien plus concentré. Donnez-en moins.
+q: Les poules peuvent-elles manger du raisin avec pépins ?
+a: Oui. Les pépins ne figurent pas comme un danger dans les sources avicoles que nous avons consultées. Couper le grain en deux reste judicieux pour les petits oiseaux.
+q: Le raisin est-il toxique pour les poules ?
+a: Pas d’après les sources avicoles que nous avons consultées. La toxicité du raisin est un problème de chiens. Gardez simplement des portions petites et fraîches.
+q: Les paons peuvent-ils manger du raisin ?
+a: Oui, comme friandise. Le raisin fait partie des aliments sur lesquels on s’interroge le plus pour les paons. Considérez-le comme un extra sucré par-dessus un aliment complet pour gibier à plumes ou dindes.
+## bread
+name: Pain
+obj: du pain
+lab: Seulement un peu
+summary: Du pain nature, sec et sans moisissure, en toutes petites quantités. C’est du remplissage, pas un aliment.
+answer: Seulement un peu. Le pain nature, sec et sans moisissure n’empoisonne ni les poules ni les paons, mais il apporte peu de protéines, de vitamines et de minéraux. Ne donnez jamais de pain moisi ou salé, et gardez-le bien en dessous de 10 % de ce que mange un oiseau.
+amount: Poules : une petite poignée de pain rassis émietté pour le groupe, de temps en temps. Les recommandations d’extension citent le pain rassis parmi les restes acceptables et limitent tous les restes à ce que les oiseaux finissent en 10 à 20 minutes.
+amount: Paons : pareil, en portions encore plus petites. Les paons ont besoin d’un aliment complet pour gibier à plumes ou dindes, avec grains et verdure en extras.
+amount: Si le pain est la friandise principale tous les jours, le groupe se remplit de calories vides.
+prep: Utilisez uniquement du pain nature : pas de pain à l’ail, pas de beurre, pas d’assaisonnement, pas de brioches sucrées.
+prep: Laissez-le rassir et sécher, puis déchirez-le en petits morceaux.
+prep: Écartez toute tranche avec un duvet vert ou blanc, même sur un seul coin.
+risks: Le pain remplit l’oiseau sans apporter ce dont une poule pondeuse ou un jeune paon en croissance a besoin, et un groupe qui mange beaucoup de restes peut perdre en qualité d’œufs. Le sel est le deuxième risque : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles, et le pain, les crackers et les toasts sont souvent salés. La moisissure est le troisième. Les recommandations d’extension disent de ne jamais donner d’aliment avarié, et les toxines des moisissures dans l’aliment rendent les oiseaux malades.
+q: Le pain est-il mauvais pour les poules ?
+a: Un peu de pain nature et sec n’est pas toxique. Une alimentation avec beaucoup de pain est mauvaise, car elle dilue les nutriments de leur aliment.
+q: Les poules peuvent-elles manger du pain moisi ?
+a: Non. La moisissure peut contenir des toxines qui rendent les volailles malades. Jetez le pain moisi à la poubelle, pas dans le poulailler.
+q: Les paons peuvent-ils manger du pain ?
+a: Un peu, nature et sec, comme petit extra. Les paons se portent mieux avec un aliment complet pour gibier à plumes ou dindes, avec verdure, grains et insectes.
+## rice
+name: Riz
+obj: du riz
+lab: Oui, cuit
+summary: Le riz cuit nature convient comme petit extra. Sans sel, huile ni assaisonnement.
+answer: Oui. Le riz cuit nature convient aux poules et aux paons comme petit extra occasionnel. Évitez le sel, l’huile, la sauce et l’oignon. Le riz est surtout de l’amidon : il apporte de l’énergie et peu d’autre chose, et il doit être frais et sans moisissure.
+amount: Poules : une ou deux cuillerées par oiseau, dans la limite des friandises de 20 minutes.
+amount: Paons : quelques cuillerées pour le groupe, refroidi. Il se marie bien avec de la verdure et un aliment complet.
+amount: Le riz entre dans le budget de friandises d’environ 10 % ; il ne remplace pas l’aliment.
+prep: Faites-le cuire nature dans l’eau. Sans sel, beurre, huile ni bouillon.
+prep: Laissez-le refroidir complètement avant de le servir.
+prep: Servez-le dans un plat propre et retirez les restes le jour même.
+risks: Les problèmes habituels sont le sel et l’assaisonnement : le riz de plats à emporter, le riz sauté ou le riz cuit avec de l’oignon n’est pas un aliment pour oiseaux. Le Manuel vétérinaire Merck cite le riz parmi les cultures où peut se développer une moisissure productrice d’aflatoxines et avertit que les grains moisis empoisonnent les volailles. Le vieux riz du réfrigérateur ou celui d’une mangeoire détrempée par la pluie doit être jeté.
+q: Les poules peuvent-elles manger du riz cuit ?
+a: Oui. Le riz nature, non salé et refroidi est un bon petit extra.
+q: Les poules peuvent-elles manger du riz cru ?
+a: Nous n’avons trouvé aucune preuve vétérinaire que le riz cru nuise aux oiseaux. Cuit, il est plus facile à manger, et tout riz humide ou moisi doit être jeté.
+q: Les paons peuvent-ils manger du riz ?
+a: Oui, du riz cuit nature comme petit extra pour les paons adultes. Leur aliment principal doit rester un aliment complet pour gibier à plumes ou dindes.
+## oats
+name: Avoine
+obj: de l’avoine
+lab: Oui
+summary: Les flocons d’avoine nature, crus ou cuits, sont un bon extra de céréales.
+answer: Oui. L’avoine nature, crue ou cuite, est une céréale normale pour les poules et les paons. Les recommandations d’extension la citent parmi les grains à éparpiller. Utilisez des flocons ou de l’avoine entière sans sucre ni arôme, et gardez les céréales à une petite part de la ration du jour.
+amount: Poules : une petite pelle pour le groupe l’après-midi, après l’aliment complet. Les recommandations d’extension suggèrent seulement la quantité de grains que les oiseaux finissent en 15 à 20 minutes.
+amount: Paons : une petite poignée pour le groupe. Les recommandations pour les paons disent que les grains seuls ne suffisent pas et qu’il faut un aliment complet et de la verdure hachée.
+amount: L’avoine compte comme friandise ou grain à éparpiller : restez sous le plafond d’environ 10 %.
+prep: Choisissez des flocons d’avoine nature ou de l’avoine entière. Évitez les sachets instantanés avec sucre, arômes ou fruits secs.
+prep: Servez-la sèche, ou trempée ou cuite dans l’eau puis refroidie. Ne la servez pas chaude.
+prep: Gardez du grit à disposition, car les oiseaux en ont besoin pour broyer les grains entiers.
+risks: L’avoine n’est pas toxique, mais elle dilue une ration équilibrée si on en donne trop ; l’article d’extension la compare à des frites pour les poules. L’avoine humide moisit vite, et les grains moisis sont un risque pour la santé des volailles. Le porridge aromatisé, avec sucre, sel ou raisins secs n’est pas un aliment pour oiseaux. Le grit doit être disponible dès que des grains entiers sont au menu.
+q: Les poules peuvent-elles manger de l’avoine crue ?
+a: Oui. Les flocons ou l’avoine entière crus et nature conviennent comme extra de grains à éparpiller.
+q: Les poules peuvent-elles manger du porridge cuit ?
+a: Oui, nature et refroidi, sans sucre, sel, lait ni arôme.
+q: Les paons peuvent-ils manger de l’avoine ?
+a: Oui. L’avoine est une céréale normale pour les paons en petites quantités, en plus d’un aliment complet et de verdure.
+## sunflower-seeds
+name: Graines de tournesol
+obj: des graines de tournesol
+lab: Oui, un peu
+summary: Graines crues et non salées en petites quantités. Très grasses : seulement en friandise.
+answer: Oui, en petite quantité. Les graines de tournesol crues et non salées conviennent aux poules et aux paons en friandise. Elles sont très grasses : donnez-en quelques-unes, pas un bol. Ne donnez jamais de graines grillées, salées ou aromatisées.
+amount: Poules : une petite poignée éparpillée pour le groupe, dans la limite des friandises de 20 minutes.
+amount: Paons : une petite poignée pour le groupe, éparpillée pour que les oiseaux la cherchent.
+amount: Les graines entrent dans le budget de friandises d’environ 10 %. Ne les utilisez pas comme nourriture principale.
+prep: Achetez des graines nature et crues, sans sel, huile ni arôme. Les graines de tournesol noires (oléagineux) sont le type habituel.
+prep: Éparpillez-les par terre ou mettez-les dans un plat.
+prep: Gardez-les au sec dans un récipient fermé, car les graines humides moisissent.
+risks: Les graines de tournesol sont riches en graisses : un groupe nourri surtout de graines se déséquilibre et grossit. Les graines salées de l’apéritif posent un problème de sel : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles. Les graines vieilles ou humides peuvent porter des moisissures, un problème de sécurité alimentaire. Les poussins ont besoin d’un aliment démarrage complet, pas de graines.
+q: Les poules peuvent-elles manger des graines de tournesol avec leur coque ?
+a: Oui, en petite quantité comme friandise. Les poules savent casser la coque. Gardez-les sèches et non salées.
+q: Les poules peuvent-elles manger des graines de tournesol grillées et salées ?
+a: Non. Le sel est nocif pour les volailles. Utilisez uniquement des graines crues et non salées.
+q: Les paons peuvent-ils manger des graines de tournesol ?
+a: Oui, quelques-unes en friandise. Les paons ont besoin d’un aliment complet, avec de la verdure et des insectes, pour le reste.
+## pumpkin
+name: Citrouille
+obj: de la citrouille
+lab: Oui
+summary: La chair et les graines, crues ou cuites, conviennent. Évitez les citrouilles décorées ou moisies.
+answer: Oui. La chair et les graines de citrouille, crues ou cuites, conviennent aux poules et aux paons. Coupez ou ouvrez la citrouille pour que les oiseaux puissent la picorer. Ne donnez pas de citrouilles sculptées restées dehors, ni aucune citrouille peinte, cirée ou moisie.
+amount: Poules : quelques morceaux à picorer ou une demi-petite citrouille à partager pour le groupe. La citrouille est une friandise de légume : elle compte dans le plafond d’environ 10 %.
+amount: Paons : quelques morceaux pour le groupe. Les recommandations pour les paons conseillent des légumes hachés dans l’alimentation, en plus d’un aliment complet.
+amount: Graines : une petite poignée éparpillée convient.
+prep: Lavez l’extérieur.
+prep: Ouvrez-la pour que la chair et les graines soient accessibles. Une citrouille entière est une boîte fermée.
+prep: Crue, elle convient. Cuite et refroidie, sans sucre, épices ni beurre, aussi.
+risks: La citrouille fraîche présente peu de risques. Les problèmes sont la pourriture et les ajouts : une citrouille sculptée, mouillée par la pluie, peinte ou brûlée par une bougie n’est plus un aliment. Le sucre, le sel, les mélanges d’épices et la garniture de tarte ne sont pas des aliments pour oiseaux. Les restes avariés portent des moisissures et des bactéries, et les recommandations d’extension avertissent qu’ils peuvent provoquer un botulisme.
+q: Les poules peuvent-elles manger de la citrouille crue ?
+a: Oui. La chair et les graines crues conviennent. Ouvrez-la pour que les oiseaux y accèdent.
+q: Les poules peuvent-elles manger des graines de citrouille ?
+a: Oui, non salées. C’est une friandise. Leur effet vermifuge n’est pas démontré.
+q: Les paons peuvent-ils manger de la citrouille ?
+a: Oui. Les paons peuvent manger la chair et les graines de citrouille en extra, en plus de leur aliment complet.
+## lettuce
+name: Laitue
+obj: de la laitue
+lab: Oui
+summary: Oui, comme verdure. La feuille de chêne ou la romaine valent mieux que l’iceberg, presque uniquement de l’eau.
+answer: Oui. La laitue est une bonne verdure pour les poules et les paons. Les feuilles plus foncées, comme la romaine, apportent plus que l’iceberg pâle, presque uniquement de l’eau. Proposez des feuilles fraîches et propres après l’aliment complet, pas à sa place.
+amount: Poules : une ou deux feuilles par oiseau, ou une salade entière suspendue pour le groupe. Les recommandations d’extension avertissent que trop de restes et de verdure peut réduire la ponte.
+amount: Paons : une poignée de feuilles hachées pour le groupe. Les recommandations d’extension pour les paons conseillent précisément de la verdure et des légumes hachés en plus des grains et d’un aliment complet.
+amount: La verdure compte dans le budget de friandises d’environ 10 %.
+prep: Rincez les feuilles.
+prep: Hachez-les pour les poussins, les jeunes paons et les petits oiseaux. Les adultes peuvent picorer une feuille entière ou une salade suspendue.
+prep: Retirez le jour même les feuilles flétries, visqueuses ou brunes.
+risks: La laitue elle-même présente peu de risques. L’iceberg apporte peu de nutriments et beaucoup d’eau, et trop de verdure aqueuse ramollit les fientes. Une laitue flétrie et visqueuse est un aliment avarié, et les recommandations d’extension disent de ne jamais donner d’aliment avarié. Lavez les éventuels produits chimiques si la laitue vient d’un sachet de supermarché ou d’un jardin traité.
+q: Les poules peuvent-elles manger de la laitue ?
+a: Oui. La romaine et la laitue à feuilles sont les meilleures. L’iceberg est permis, mais pauvre en nutriments.
+q: La laitue iceberg est-elle mauvaise pour les poules ?
+a: Elle n’est pas toxique, mais c’est presque uniquement de l’eau, pauvre en nutriments. Proposez d’abord les feuilles plus foncées.
+q: Les paons peuvent-ils manger de la laitue ?
+a: Oui. Les recommandations pour les paons conseillent de la verdure et des légumes hachés dans l’alimentation.
+## blueberries
+name: Myrtilles
+obj: des myrtilles
+lab: Oui
+summary: Oui. Quelques myrtilles fraîches ou décongelées font un en-cas sain.
+answer: Oui. Les myrtilles sont un en-cas sain pour les poules et les paons, données avec modération. Quelques myrtilles fraîches ou décongelées par oiseau suffisent largement. Lavez-les et jetez celles qui sont moisies ou en bouillie.
+amount: Poules : quelques myrtilles par oiseau. Un fabricant d’aliments qui publie des conseils de friandises pour poules cite les myrtilles comme en-cas à usage modéré.
+amount: Paons : une petite poignée pour le groupe.
+amount: Les baies entrent dans la part de friandises d’environ 10 %.
+prep: Rincez les myrtilles fraîches.
+prep: Les myrtilles surgelées doivent être décongelées, pour que les oiseaux ne mangent pas de glace.
+prep: Écrasez-les ou coupez-les en deux pour les poussins et les jeunes paons, quand ils sont assez grands pour les friandises.
+risks: Les myrtilles présentent peu de risques. Elles contiennent du sucre : une grande quantité ramollit les fientes et coupe l’appétit pour l’aliment. Les myrtilles moisies sont un vrai danger, car les toxines des moisissures rendent les volailles malades. La confiture, la garniture de tarte et les baies séchées sucrées sont d’autres aliments, avec du sucre ajouté.
+q: Les poules peuvent-elles manger des myrtilles ?
+a: Oui. Fraîches ou décongelées, avec modération.
+q: Les poules peuvent-elles manger des myrtilles surgelées ?
+a: Oui, décongelées. Les myrtilles congelées dures sont difficiles à manger.
+q: Les paons peuvent-ils manger des myrtilles ?
+a: Oui. Les paons peuvent manger quelques baies en friandise, en plus d’un aliment complet.
+## strawberries
+name: Fraises
+obj: des fraises
+lab: Oui
+summary: Oui. Des fraises mûres en petite quantité ; lavez-les d’abord.
+answer: Oui. Les fraises mûres sont un en-cas sain pour les poules et les paons, données avec modération. Lavez-les, coupez les grosses et donnez-en quelques-unes, pas un bol. Jetez les fruits moisis ou en bouillie.
+amount: Poules : une ou deux fraises par oiseau. Un grand fabricant d’aliments cite les fraises parmi les en-cas sains pour poules avec modération.
+amount: Paons : quelques fraises par oiseau, coupées si elles sont grosses.
+amount: Les fruits font partie du plafond de friandises d’environ 10 %.
+prep: Rincez-les bien, surtout celles achetées en magasin.
+prep: Coupez les grosses fraises en morceaux.
+prep: Les feuilles vertes fraîches sont généralement mangées avec le fruit.
+risks: Les fraises fraîches présentent peu de risques. Le sucre est la principale limite : beaucoup de fruits, ce sont des fientes liquides et moins d’intérêt pour l’aliment. Un fruit avarié est plus dangereux qu’un fruit frais, car les toxines des moisissures rendent les volailles malades. La confiture de fraises, le yaourt aux fruits et les desserts ne sont pas des aliments pour oiseaux.
+q: Les poules peuvent-elles manger des fraises ?
+a: Oui. Des fraises mûres avec modération.
+q: Les poules peuvent-elles manger les feuilles de fraise ?
+a: Les feuilles vertes fraîches sont souvent mangées avec la fraise. Lavez-les d’abord.
+q: Les paons peuvent-ils manger des fraises ?
+a: Oui, en petite friandise en plus d’un aliment complet.
+## apples
+name: Pommes
+obj: des pommes
+lab: Oui, sans pépins
+summary: La chair et la peau conviennent. Retirez le trognon et les pépins.
+answer: Oui. La chair et la peau de la pomme conviennent aux poules et aux paons en friandise. Retirez le trognon et les pépins, car ils contiennent un composé qui libère du cyanure. Coupez le fruit en morceaux et n’en donnez qu’un peu.
+amount: Poules : quelques tranches ou une demi-pomme pour plusieurs oiseaux.
+amount: Paons : des tranches ou de petits morceaux pour chaque oiseau.
+amount: Les fruits comptent dans le plafond de friandises d’environ 10 %. Les pommes sont sucrées : donnez-en de petites quantités.
+prep: Lavez la pomme.
+prep: Coupez-la et retirez le trognon et les pépins.
+prep: Laissez la peau.
+risks: Les pépins de pomme contiennent de l’amygdaline, qui libère du cyanure quand elle est écrasée. Quelques pépins ne sont pas une urgence pour un grand oiseau, mais retirer le trognon est une assurance facile. Les pommes tombées, avariées et en fermentation posent un problème pratique plus grand : les toxines des moisissures rendent les volailles malades et les fruits en fermentation peuvent causer des troubles. La compote sucrée et la tarte aux pommes ne sont pas des aliments pour oiseaux.
+q: Les poules peuvent-elles manger des pommes ?
+a: Oui. Coupez la chair et la peau, sans pépins ni trognon.
+q: Les poules peuvent-elles manger des pépins de pomme ?
+a: Mieux vaut éviter. Les pépins contiennent un composé qui libère du cyanure. Retirez le trognon.
+q: Les paons peuvent-ils manger des pommes ?
+a: Oui, coupées et sans pépins, en friandise en plus d’un aliment complet.
+## bananas
+name: Bananes
+obj: des bananes
+lab: Oui, un peu
+summary: Un morceau de chair mûre convient. La peau est coriace et porte souvent des résidus.
+answer: Oui, en petite quantité. La chair mûre de la banane convient aux poules et aux paons en friandise occasionnelle. La peau n’est pas toxique, mais elle est coriace et porte souvent des résidus : la plupart des éleveurs l’évitent. Proposez quelques morceaux, pas un régime entier.
+amount: Poules : quelques petits morceaux par oiseau, ou une banane à partager pour un petit groupe.
+amount: Paons : quelques morceaux chacun.
+amount: Les bananes sont sucrées et molles : comptez-les dans la part de friandises d’environ 10 %.
+prep: Épluchez-la. La chair est la partie à donner.
+prep: Écrasez-la ou hachez-la pour les poussins et les petits oiseaux.
+prep: Si vous donnez la peau, lavez-la bien et hachez-la finement ; elle est difficile à digérer.
+risks: Les bananes présentent peu de risques, mais elles apportent aussi peu de ce dont les volailles ont besoin. À cause du sucre, elles doivent rester une friandise. Les peaux des fruits de supermarché peuvent porter des résidus de pesticides et sont difficiles à digérer pour les oiseaux. Une banane moisie est un aliment avarié. Le pain à la banane, les chips et la banane séchée sucrée ne sont pas des aliments pour oiseaux.
+q: Les poules peuvent-elles manger des bananes ?
+a: Oui. De la chair mûre en petits morceaux, en friandise.
+q: Les poules peuvent-elles manger des peaux de banane ?
+a: Elles ne sont pas toxiques, mais elles sont coriaces et peuvent porter des résidus. La plupart des éleveurs les évitent ou les donnent lavées et finement hachées.
+q: Les paons peuvent-ils manger des bananes ?
+a: Oui, quelques morceaux en friandise en plus d’un aliment complet.
+## tomatoes
+name: Tomates
+obj: des tomates
+lab: Mûres seulement
+summary: Fruits rouges mûrs en petite quantité. Fruits verts, feuilles et tiges ne sont pas de la nourriture.
+answer: Seulement les mûres, en petite quantité. Un peu de tomate rouge mûre convient aux poules et aux paons. Les tomates vertes, les feuilles, les tiges et les fanes contiennent de la tomatine, un glycoalcaloïde de type solanine, et doivent rester hors de leur nourriture.
+amount: Poules : quelques tranches mûres pour plusieurs oiseaux, en friandise.
+amount: Paons : quelques morceaux mûrs pour le groupe.
+amount: Les tomates comptent dans le plafond de friandises d’environ 10 %. Choisissez un fruit rouge, bien mûr.
+prep: Lavez le fruit.
+prep: Coupez une tomate mûre en morceaux ou une tomate cerise en deux.
+prep: Retirez le calice vert (la petite collerette de feuilles) et la tige.
+risks: Les tomates appartiennent à la famille des solanacées, et les pages sur les plantes toxiques de l’Université Cornell classent la tomate parmi les plantes à glycoalcaloïdes de type solanine. Les parties vertes en contiennent le plus. Le fruit mûr est la friandise habituelle, mais pas le fruit vert, les feuilles ni les tiges. Les oiseaux qui ont accès au potager peuvent picorer les plants de tomate : clôturez-les. La sauce tomate et le ketchup ajoutent du sel et du sucre.
+q: Les poules peuvent-elles manger des tomates ?
+a: Oui, les rouges et mûres en petite quantité.
+q: Les poules peuvent-elles manger des tomates vertes ?
+a: Non. Les tomates vertes ainsi que les feuilles et les tiges de la plante contiennent des composés de type solanine.
+q: Les paons peuvent-ils manger des tomates ?
+a: De la tomate rouge mûre en petite quantité, oui. Tenez-les à l’écart du plant lui-même.
+## cucumbers
+name: Concombres
+obj: du concombre
+lab: Oui
+summary: Oui. Un légume frais et aqueux en friandise. Jamais de cornichons.
+answer: Oui. Le concombre frais est une friandise aqueuse et sans danger pour les poules et les paons. Coupez-le en rondelles ou suspendez un morceau à picorer. Ne donnez pas de cornichons, qui contiennent du sel et du vinaigre.
+amount: Poules : quelques rondelles chacune, ou un concombre à partager pour un petit groupe. Un grand fabricant d’aliments cite le concombre parmi les favoris des poules.
+amount: Paons : quelques rondelles ou morceaux pour le groupe.
+amount: Le concombre est pauvre en nutriments : gardez-le dans la part de friandises d’environ 10 %.
+prep: Lavez-le.
+prep: Coupez-le en rondelles, en deux, ou suspendez-le. La peau et les graines peuvent rester.
+prep: Retirez les restes quand ils ramollissent.
+risks: Le concombre frais présente peu de risques. Il est surtout fait d’eau : en grande quantité, il ramollit les fientes et apporte peu de nutriments. Les cornichons posent un problème de sel : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles. Un concombre mou, visqueux et avarié doit être jeté.
+q: Les poules peuvent-elles manger du concombre ?
+a: Oui. Des rondelles fraîches, avec la peau et les graines.
+q: Les poules peuvent-elles manger des cornichons ?
+a: Non. Le sel et le vinaigre ne sont pas des aliments pour oiseaux.
+q: Les paons peuvent-ils manger du concombre ?
+a: Oui, en rondelles ou en morceaux, en friandise.
+## potatoes
+name: Pommes de terre
+obj: des pommes de terre
+lab: Cuites seulement
+summary: Pomme de terre bouillie nature en petite quantité. Jamais verte, germée ni épluchures crues.
+answer: Seulement cuites, et un peu. La pomme de terre bouillie nature convient aux poules et aux paons en petite quantité. Ne donnez jamais de pommes de terre vertes, de germes, de feuilles ni d’épluchures crues, car elles contiennent de la solanine et de la chaconine. Évitez le sel, le beurre et l’huile.
+amount: Poules : une ou deux cuillerées de pomme de terre bouillie nature refroidie par oiseau, de temps en temps.
+amount: Paons : quelques cuillerées pour le groupe.
+amount: La pomme de terre est de l’amidon : comptez-la dans le plafond de friandises d’environ 10 %.
+prep: Utilisez une pomme de terre sans peau verte ni germes.
+prep: Faites-la bouillir nature, sans sel, beurre, huile ni assaisonnement.
+prep: Laissez-la refroidir avant de la servir.
+risks: Les pages sur les plantes toxiques de l’Université Cornell désignent la solanine et la chaconine de la pomme de terre comme les glycoalcaloïdes toxiques. Ils se concentrent dans la peau verte, les germes et les feuilles. Les épluchures crues sont la voie habituelle par laquelle les oiseaux les ingèrent. Frites, chips et purée au beurre posent des problèmes de sel et de gras. Une pomme de terre cuite avariée, c’est des moisissures et des bactéries.
+q: Les poules peuvent-elles manger des pommes de terre ?
+a: Cuites et nature, en petite quantité. Jamais vertes, germées ni en épluchures crues.
+q: Les poules peuvent-elles manger des pommes de terre crues ?
+a: Mieux vaut éviter. La solanine se concentre dans la peau crue, et la pomme de terre crue est difficile à digérer.
+q: Les paons peuvent-ils manger des pommes de terre ?
+a: Cuites et nature, en petite quantité. Jamais vertes ni germées.
+## corn
+name: Maïs
+obj: du maïs
+lab: Oui
+summary: Oui. Le maïs concassé ou entier est une céréale normale à éparpiller. Le risque, c’est la moisissure.
+answer: Oui. Le maïs est une céréale normale pour les poules et les paons. Les recommandations d’extension le citent parmi les grains à éparpiller. Donnez du maïs sec et sans moisissure en petite quantité l’après-midi, après l’aliment complet. Le maïs moisi est dangereux.
+amount: Poules : seulement la quantité de maïs que le groupe finit en 15 à 20 minutes, après l’aliment complet.
+amount: Paons : une petite poignée pour le groupe. Les recommandations d’extension disent que les paons adultes peuvent manger des grains entiers, mais que les grains seuls sont insuffisants.
+amount: Le maïs fait partie du plafond de friandises et de grains à éparpiller d’environ 10 %.
+prep: Utilisez du maïs sec et propre, sans odeur de moisi ni grains décolorés.
+prep: Le maïs concassé convient aux poussins et aux petits oiseaux ; les grains entiers aux adultes. Les poussins d’un jour ne doivent pas recevoir de grains entiers.
+prep: L’épi de maïs, frais ou cuit nature, convient comme friandise à picorer.
+risks: La moisissure est le risque principal. Le Manuel vétérinaire Merck indique que la moisissure productrice d’aflatoxines se développe couramment sur le maïs, les cacahuètes, les noix et le riz, et que les niveaux tolérables dans la ration sont très bas. Le maïs humide dans une mangeoire ou dans un vieux sac ouvert est le danger. Trop de maïs, riche en énergie et pauvre en protéines, déséquilibre la ration. Le pop-corn salé ou beurré n’est pas un aliment pour oiseaux.
+q: Les poules peuvent-elles manger du maïs ?
+a: Oui. Concassé ou entier, sec et sans moisissure, en petite quantité après leur aliment complet.
+q: Les poules peuvent-elles manger des épis de maïs ?
+a: Oui. Frais ou cuits nature, en friandise à picorer.
+q: Les paons peuvent-ils manger du maïs ?
+a: Oui. C’est une céréale normale pour les paons en petite quantité, en plus d’un aliment complet.
+## nuts
+name: Fruits à coque (cacahuètes, noix, amandes)
+obj: des fruits à coque
+lab: Nature, peu
+summary: Noix nature et non salées en toutes petites quantités. Les salées ou moisies sont exclues.
+answer: Seulement nature, en petite quantité. Les cacahuètes, noix et amandes douces non salées sont des friandises acceptables pour les poules et les paons, hachées pour les petits oiseaux. Ne donnez jamais de noix salées, aromatisées ou moisies : la moisissure sur les noix peut produire de l’aflatoxine, un poison pour les volailles.
+amount: Poules : quelques noix hachées par oiseau, au maximum quelques fois par semaine.
+amount: Paons : quelques noix chacun, hachées ou brisées.
+amount: Les noix sont riches en graisses : comptez-les dans le plafond de friandises d’environ 10 % et gardez de petites portions.
+prep: Utilisez des noix nature, crues ou grillées à sec, sans sel, huile, sucre ni arôme.
+prep: Décortiquez-les et hachez-les ou brisez-les, surtout pour les poussins, les poules naines et les jeunes oiseaux.
+prep: Conservez-les au sec et fermées. Jetez celles qui sentent le moisi ou en ont l’aspect.
+risks: Les noix moisies sont le risque principal. Le Manuel vétérinaire Merck indique que l’Aspergillus producteur d’aflatoxines envahit les cacahuètes et autres noix et peut produire rapidement de fortes concentrations d’aflatoxine. Les noix salées ajoutent du sodium ; le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles. Les noix entières présentent un risque d’étouffement pour les poussins. Elles sont riches en graisses : un bol entier déséquilibre la ration.
+q: Les poules peuvent-elles manger des cacahuètes ?
+a: Oui, nature et non salées, décortiquées ou hachées, et seulement si elles sont fraîches et sans moisissure.
+q: Les poules peuvent-elles manger des noix et des amandes ?
+a: Oui, nature et fraîches en petite quantité. Hachez-les pour les petits oiseaux et évitez les amandes amères.
+q: Les paons peuvent-ils manger des fruits à coque ?
+a: Quelques noix nature et non salées en friandise. Elles sont grasses : donnez-en rarement.
+## cottage-cheese
+name: Fromage blanc
+obj: du fromage blanc
+lab: Oui, une cuillerée
+summary: Une cuillerée de fromage blanc nature et non salé, en friandise protéinée.
+answer: Oui, en petite quantité. Une cuillerée de fromage blanc frais et nature est une friandise protéinée acceptable pour les poules et les paons. Les oiseaux digèrent mal les produits laitiers : n’en proposez pas beaucoup. Évitez le fromage salé, aromatisé ou périmé.
+amount: Poules : une cuillerée pour plusieurs oiseaux, de temps en temps.
+amount: Paons : une ou deux cuillerées pour le groupe. Nous n’avons trouvé aucune recherche propre aux paons : le conseil suit donc les recommandations générales pour les volailles.
+amount: Les produits laitiers restent dans le plafond de friandises d’environ 10 %.
+prep: Choisissez si possible un fromage blanc nature, sans sel ajouté, sans fruits et sans arôme.
+prep: Servez une petite quantité dans un plat propre et retirez ce qui reste.
+prep: Ne donnez rien de périmé ni d’aigre dans le mauvais sens.
+risks: Les produits laitiers ne sont pas un aliment naturel des oiseaux. Les recommandations d’extension citent le lait aigre comme acceptable pour les poules, mais ne traitent pas du fromage blanc du commerce : le conseil est donc prudent. Le sel est le souci pratique : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles, et beaucoup de fromages blancs en grains sont salés. Trop de produits laitiers ramollit les fientes. Un produit laitier avarié porte des bactéries, et les recommandations d’extension disent de ne jamais donner d’aliment avarié.
+q: Les poules peuvent-elles manger du fromage blanc ?
+a: Oui, une petite cuillerée de fromage blanc nature et non salé de temps en temps.
+q: Les poules peuvent-elles manger du yaourt et du fromage ?
+a: En petite quantité, nature et sans sel. Les oiseaux digèrent mal les produits laitiers : donnez-en rarement.
+q: Les paons peuvent-ils manger du fromage blanc ?
+a: Une cuillerée en friandise occasionnelle. Il n’existe pas de recherche propre aux paons : gardez donc la quantité petite.
+## avocado
+name: Avocat
+obj: de l’avocat
+lab: Ne pas en donner
+summary: Ne pas en donner. L’avocat contient de la persine, qui peut abîmer le cœur des oiseaux.
+answer: Non. Ne donnez pas d’avocat aux poules ni aux paons. Le Manuel vétérinaire Merck indique que l’avocat contient de la persine et peut provoquer des lésions cardiaques chez les oiseaux. Les poules semblent plus résistantes que les oiseaux en cage, mais personne n’a démontré de dose sans danger, et les paons n’ont pas été testés.
+amount: Poules : aucune. Certains guides d’alimentation disent que la chair est acceptable, mais le Manuel vétérinaire Merck cite les poules comme sensibles : nous ne le recommandons donc pas.
+amount: Paons : aucune. Nous n’avons trouvé aucune étude sur les paons, et des oiseaux apparentés comme les autruches sont morts lors d’essais avec de l’avocat.
+amount: Il n’existe pas de quantité de friandise sûre à citer.
+prep: Gardez l’avocat, le guacamole, les peaux, les noyaux et les feuilles hors du poulailler et loin du tas de compost.
+prep: Jetez-les à la poubelle.
+prep: Si vous avez un avocatier, clôturez-le pour que les oiseaux n’y accèdent pas ; les feuilles sont la partie la plus toxique.
+risks: La persine est la toxine. Le Manuel vétérinaire Merck cite les poules, les dindes et les autruches comme sensibles et indique que les oiseaux en cage semblent les plus sensibles, alors que les poules et les dindes semblent plus résistantes. Chez les oiseaux, les signes comprennent la léthargie, des difficultés respiratoires, la perte d’appétit et un gonflement sous la peau du cou et de la poitrine. Il n’existe ni test ni antidote spécifique. Si un oiseau a mangé de l’avocat et semble malade, appelez un vétérinaire pour oiseaux.
+q: Les poules peuvent-elles manger de l’avocat ?
+a: Nous le déconseillons. Les poules semblent plus résistantes que les oiseaux en cage, mais le manuel vétérinaire les cite comme sensibles.
+q: Les poules peuvent-elles manger la peau ou le noyau de l’avocat ?
+a: Non. Toutes les parties de l’avocatier sont associées à des intoxications, et la peau et le noyau sont ce dont les guides d’alimentation se méfient le plus.
+q: Les paons peuvent-ils manger de l’avocat ?
+a: Non. Les paons n’ont pas été étudiés, et des oiseaux apparentés, comme les autruches, sont morts lors d’essais.
+## chocolate
+name: Chocolat
+obj: du chocolat
+lab: Ne pas en donner
+summary: Ne pas en donner. La théobromine et la caféine sont toxiques pour les oiseaux.
+answer: Non. Ne donnez pas de chocolat aux poules ni aux paons. Il contient de la théobromine et de la caféine, toxiques pour les oiseaux, qui peuvent provoquer des tremblements, des convulsions et des problèmes cardiaques. Le chocolat noir et le cacao en poudre sont les plus dangereux.
+amount: Poules : aucune.
+amount: Paons : aucune. Les paons sont grands, mais aucune dose sans danger n’est connue, et un oiseau qui a mangé du chocolat est un cas pour le vétérinaire.
+amount: Gâteaux, biscuits et pâtes à tartiner au chocolat posent le même problème.
+prep: Gardez le chocolat, le cacao et les pâtisseries au chocolat hors du poulailler et du tas de compost.
+prep: Si un oiseau en mange, retirez le reste et appelez tout de suite un vétérinaire ou un centre antipoison. N’attendez pas les signes.
+risks: Le chocolat contient de la théobromine et de la caféine, qui surstimulent le système nerveux et le cœur. PetMD, relu par un toxicologue vétérinaire, cite parmi les signes des tremblements, des convulsions, un rythme cardiaque rapide, des arythmies et la mort, et indique que le chocolat noir et le cacao en poudre en contiennent le plus. Une revue aviaire évaluée par des pairs note que les rares cas d’intoxication au chocolat signalés chez les oiseaux ont été mortels dans la plupart des cas. Les oiseaux peuvent présenter des signes en quelques heures. Un traitement vétérinaire précoce est important.
+q: Les poules peuvent-elles manger du chocolat ?
+a: Non. La théobromine et la caféine sont toxiques pour les oiseaux.
+q: Les poules peuvent-elles manger du gâteau ou des biscuits au chocolat ?
+a: Non. Ils contiennent du chocolat, du sucre et du gras. Proposez plutôt des fruits ou des légumes.
+q: Les paons peuvent-ils manger du chocolat ?
+a: Non. Les paons sont grands, mais aucune dose sans danger n’est connue.
+## cabbage
+name: Chou
+obj: du chou
+lab: Oui
+summary: Oui. Le chou cru est une bonne verdure ; suspendez-en une tête à picorer.
+answer: Oui. Le chou cru est une verdure sans danger pour les poules et les paons. Proposez des feuilles fraîches ou suspendez une tête entière pour que les oiseaux la picorent. Gardez des portions modérées, car les recommandations d’extension avertissent que trop de verdure et de restes peut réduire la ponte.
+amount: Poules : quelques feuilles chacune, ou une tête suspendue pour le groupe. Restez à ce que les oiseaux finissent en 20 minutes environ.
+amount: Paons : une poignée de feuilles hachées pour le groupe. Les recommandations pour les paons conseillent de la verdure et des légumes hachés en plus d’un aliment complet.
+amount: La verdure compte dans le plafond de friandises d’environ 10 %.
+prep: Rincez les feuilles.
+prep: Suspendez une tête entière, ou hachez pour les poussins et les petits oiseaux.
+prep: Retirez le jour même les feuilles flétries, visqueuses ou moisies.
+risks: Le chou frais présente peu de risques. De grandes quantités prennent la place de l’aliment et ramollissent les fientes. Un chou avarié est un aliment avarié : les recommandations d’extension disent de ne jamais donner de restes pourris, qui peuvent provoquer un botulisme. Les légumes au goût fort peuvent parfumer les œufs, ce que les recommandations d’extension notent pour l’oignon : gardez donc des portions modérées si vous mangez les œufs.
+q: Les poules peuvent-elles manger du chou cru ?
+a: Oui. Des feuilles fraîches ou une tête suspendue, avec modération.
+q: Les poules peuvent-elles manger du chou cuit ?
+a: Oui, nature et refroidi, sans sel, beurre ni huile. Cru est plus simple et occupe les oiseaux.
+q: Les paons peuvent-ils manger du chou ?
+a: Oui. La verdure hachée fait partie de l’alimentation normale des paons, avec un aliment complet.
+## carrots
+name: Carottes
+obj: des carottes
+lab: Oui
+summary: Oui. Crues, cuites ou les fanes : tout convient en petite quantité.
+answer: Oui. Les carottes sont un légume sans danger pour les poules et les paons, crues ou cuites. Râpez-les ou hachez-les ; les fanes vertes conviennent aussi. C’est une friandise, pas un aliment de base : proposez quelques morceaux après l’aliment complet.
+amount: Poules : quelques morceaux râpés ou hachés par oiseau, dans la limite des friandises de 20 minutes. Un grand fabricant d’aliments cite les carottes parmi les favorites du groupe.
+amount: Paons : une poignée de carotte hachée pour le groupe, dans le cadre des légumes que recommandent les recommandations d’extension.
+amount: Comptez les carottes dans le plafond de friandises d’environ 10 %.
+prep: Lavez-les ou brossez-les.
+prep: Râpez, hachez petit ou coupez en tranches fines. Les carottes entières et dures sont difficiles à picorer.
+prep: Une carotte cuite et refroidie, sans sel ni beurre, convient.
+risks: Les carottes présentent peu de risques. De gros morceaux durs sont difficiles pour les poussins et les petits oiseaux : coupez-les petit. Les légumes sucrés en grande quantité prennent aussi la place de l’aliment. Une carotte avariée ou moisie doit être jetée.
+q: Les poules peuvent-elles manger des carottes crues ?
+a: Oui. Râpez-les ou hachez-les pour que les oiseaux les picorent facilement.
+q: Les poules peuvent-elles manger des fanes de carotte ?
+a: Oui, les fanes vertes fraîches sont couramment données. Lavez-les d’abord.
+q: Les paons peuvent-ils manger des carottes ?
+a: Oui, hachées ou râpées, en friandise en plus d’un aliment complet.
+## cheese
+name: Fromage
+obj: du fromage
+lab: Un peu
+summary: Un petit morceau de fromage nature de temps en temps. Le sel et le gras sont le problème.
+answer: Seulement un peu. Un petit morceau de fromage nature n’est pas toxique pour les poules ni pour les paons, mais il est salé et gras, et les oiseaux digèrent mal les produits laitiers. Proposez une ou deux miettes, jamais de fromage fondu ou aromatisé.
+amount: Poules : une petite pincée émiettée pour le groupe, de temps en temps.
+amount: Paons : une petite pincée émiettée pour le groupe. Nous n’avons trouvé aucune recherche propre aux paons : le conseil suit donc les recommandations générales pour les volailles.
+amount: Le fromage compte dans le plafond de friandises d’environ 10 %, et il vaut mieux s’en passer la plupart des semaines.
+prep: Choisissez un fromage nature et doux. Évitez le bleu, le fumé, l’aromatisé et les tranches fondues.
+prep: Émiettez-le finement.
+prep: Servez-le sur un plat propre et retirez ce qui reste.
+risks: Le sel est le risque principal : le Manuel vétérinaire Merck décrit l’intoxication au sodium chez les volailles, et beaucoup de fromages sont salés. Le gras et le lactose ramollissent les fientes. Un fromage moisi, c’est de la moisissure, quoi que dise la croûte. Pizza, soufflés au fromage et cheesecake ajoutent sel, gras et sucre. Les recommandations d’extension disent d’éviter les aliments gras et salés.
+q: Les poules peuvent-elles manger du fromage ?
+a: Un peu de fromage nature de temps en temps. Il est salé et gras : donnez-en rarement.
+q: Les poules peuvent-elles manger des croûtes de fromage ou du fromage moisi ?
+a: Non. Jetez les aliments moisis ; les toxines des moisissures rendent les volailles malades.
+q: Les paons peuvent-ils manger du fromage ?
+a: Une miette en friandise rare. Il n’existe pas de recherche propre aux paons.
+## eggs
+name: Œufs
+obj: des œufs
+lab: Cuits seulement
+summary: Un œuf cuit, refroidi et haché est une friandise protéinée. L’œuf cru apprend à manger les œufs.
+answer: Oui, cuit. Un œuf dur ou brouillé, refroidi et haché, sans sel ni beurre, est une friandise protéinée sans danger pour les poules et les paons. Ne donnez pas d’œufs crus : ils apprennent aux oiseaux à manger leur propre couvée. Les friandises restent sous 10 %.
+amount: Poules : un œuf haché partagé entre quelques oiseaux, de temps en temps.
+amount: Paons : un œuf haché pour le groupe. Les paons mangent des insectes et d’autres protéines animales, mais le gros du travail revient à leur aliment complet.
+amount: Les œufs comptent dans le plafond de friandises d’environ 10 %.
+prep: Faites-le durcir ou brouillez-le nature, sans sel, beurre, lait ni huile.
+prep: Laissez refroidir et hachez petit, coquille comprise seulement si elle est propre (voir le guide sur les coquilles d’œuf).
+prep: Servez-le dans un plat, loin du nid, et retirez les restes.
+risks: Le problème, c’est l’œuf cru. Notre guide sur les coquilles d’œuf explique pourquoi un œuf cru cassé dans le nid peut lancer l’habitude de manger les œufs, et pourquoi le blanc cru est un mauvais aliment régulier. Les œufs brouillés salés ou beurrés posent un problème de sel et de gras. Un vieil œuf cuit se gâte vite par temps chaud.
+q: Les poules peuvent-elles manger des œufs ?
+a: Oui, cuits, refroidis et hachés. Les œufs crus peuvent apprendre à manger les œufs.
+q: Les poules peuvent-elles manger des coquilles d’œuf ?
+a: Oui, si elles sont lavées, bouillies, séchées et écrasées. Voir notre guide sur les coquilles d’œuf pour la méthode.
+q: Les paons peuvent-ils manger des œufs ?
+a: Un œuf cuit en petite quantité est une bonne friandise protéinée en plus d’un aliment complet.
+## mealworms
+name: Vers de farine
+obj: des vers de farine
+lab: Oui
+summary: Oui, en friandise protéinée. Séchés ou vivants, en petite quantité.
+answer: Oui. Les vers de farine, vivants ou séchés, sont une friandise protéinée sans danger pour les poules et les paons. Un fabricant d’aliments compare les friandises comme les vers de farine à des bonbons : donnez une petite poignée après l’aliment complet, pas un bol tous les jours.
+amount: Poules : une petite poignée pour le groupe, quelques fois par semaine au maximum. Les friandises doivent rester proches de 10 % de la ration.
+amount: Paons : une petite poignée pour le groupe. Les recommandations d’extension disent que les paons aiment les insectes et en mangent quand il y en a beaucoup.
+amount: Les vers de farine séchés sont concentrés : donnez-en moins que de vivants.
+prep: Achetez des vers de farine séchés ou vivants, rien d’autre, dans une animalerie ou chez un fournisseur d’aliments.
+prep: Éparpillez-les pour que les oiseaux les cherchent.
+prep: Gardez les vers séchés dans un récipient sec et fermé, car les vers humides moisissent.
+risks: Les vers de farine présentent peu de risques, mais ils sont riches en protéines et en graisses pour leur taille : un groupe nourri surtout de vers se déséquilibre. Le Manuel vétérinaire Merck cite les toxines des moisissures parmi les causes de maladie chez les volailles : vérifiez donc les vers séchés stockés. Considérez les vers comme un coup de pouce saisonnier pendant la mue, puis revenez à l’aliment complet. Voir notre guide sur la mue.
+q: Les poules peuvent-elles manger des vers de farine tous les jours ?
+a: Une petite poignée convient, mais les friandises doivent rester proches de 10 % de la ration. Des bols quotidiens déséquilibrent la ration.
+q: Les poules peuvent-elles manger des vers de farine séchés ?
+a: Oui. Donnez-en moins que de vers vivants, car les séchés sont concentrés, et gardez-les au sec.
+q: Les paons peuvent-ils manger des vers de farine ?
+a: Oui. Les paons aiment les insectes, et les vers de farine sont une friandise pratique.
+## pasta
+name: Pâtes
+obj: des pâtes
+lab: Cuites, nature
+summary: Un peu de pâtes cuites nature conviennent. Sans sauce, sel ni fromage.
+answer: Seulement un peu. Les pâtes cuites nature et refroidies ne nuisent ni aux poules ni aux paons, mais ce sont du remplissage féculent. Ne donnez jamais de pâtes avec sauce, sel, fromage, ail ou oignon. Les pâtes sèches crues sont dures et ne valent pas la peine.
+amount: Poules : une ou deux cuillerées par oiseau, de temps en temps.
+amount: Paons : quelques cuillerées pour le groupe.
+amount: Les pâtes comptent dans le plafond de friandises d’environ 10 %.
+prep: Faites-les cuire dans de l’eau nature, sans sel ni huile.
+prep: Laissez-les refroidir et coupez les longs brins.
+prep: Servez-les dans un plat propre et retirez les restes le jour même.
+risks: Les pâtes d’une assiette contiennent généralement du sel, de l’huile, de la sauce tomate, de l’ail ou de l’oignon. Le sel est un poison pour les volailles à forte dose, et l’ail et l’oignon sont toxiques. De vieilles pâtes cuites se gâtent vite. Les pâtes sont surtout de l’amidon : en manger beaucoup dilue les nutriments de l’aliment complet.
+q: Les poules peuvent-elles manger des pâtes cuites ?
+a: Oui, nature et refroidies, en petite quantité.
+q: Les poules peuvent-elles manger des pâtes avec de la sauce ?
+a: Non. La sauce contient généralement du sel, du sucre, de l’ail ou de l’oignon.
+q: Les poules peuvent-elles manger des spaghettis crus ?
+a: Ils sont durs et ne valent pas la peine. Des pâtes cuites nature sont plus faciles.
+## onions
+name: Oignons
+obj: de l’oignon
+lab: Ne pas en donner
+summary: Ne pas en donner. L’oignon peut abîmer les globules rouges et donner mauvais goût aux œufs.
+answer: Non. Ne donnez pas d’oignon aux poules ni aux paons. L’oignon et les autres plantes du genre Allium peuvent abîmer les globules rouges et provoquer une anémie en grande quantité, et les recommandations d’extension disent que les restes au goût fort comme l’oignon peuvent parfumer les œufs. Cru ou cuit, évitez-le.
+amount: Poules : aucune. Une petite bouchée accidentelle a peu de chances de poser problème, mais il n’y a aucune raison d’offrir de l’oignon.
+amount: Paons : aucune. Nous n’avons trouvé aucune étude sur les paons : la réponse prudente s’applique donc.
+amount: Les plats cuisinés à l’oignon comptent aussi : soupes, sauces et pâtes.
+prep: Gardez les épluchures, les restes et les plats cuisinés à l’oignon hors du poulailler et du tas de compost.
+prep: Jetez-les à la poubelle.
+prep: Si un oiseau en a mangé une grande quantité, surveillez les jours suivants une crête pâle, de la faiblesse ou une respiration difficile, et appelez un vétérinaire.
+risks: Le Manuel vétérinaire Merck décrit l’intoxication par les Allium : les composés soufrés oxydent les globules rouges, et des signes comme la faiblesse et la pâleur apparaissent quelques jours après l’ingestion d’une grande quantité. Il signale des intoxications chez les animaux d’élevage, et une étude vétérinaire où des oies reproductrices ont reçu des oignons verts a trouvé de l’anémie et des lésions du foie. Le goût est le problème pratique pour qui mange les œufs : les recommandations d’extension conseillent de ne pas donner aux poules pondeuses des restes au goût fort, comme l’oignon.
+q: Les poules peuvent-elles manger de l’oignon ?
+a: Nous le déconseillons. L’oignon peut provoquer une anémie en grande quantité et donner mauvais goût aux œufs.
+q: Les poules peuvent-elles manger de l’oignon cuit ?
+a: Non. L’oignon cuit et séché reste toxique pour les animaux sensibles.
+q: Les paons peuvent-ils manger de l’oignon ?
+a: Non. Les paons n’ont pas été étudiés : évitez-le.
+## garlic
+name: Ail
+obj: de l’ail
+lab: Ne pas en donner
+summary: Ne pas en donner en friandise. L’ail est un Allium et peut abîmer les globules rouges.
+answer: Non. Ne donnez pas d’ail en friandise aux poules ni aux paons. C’est un Allium comme l’oignon, et le Manuel vétérinaire Merck indique que l’ail est 3 à 5 fois plus toxique que l’oignon chez les animaux. L’ail parfume aussi les œufs, et ses vertus santé supposées ne sont pas démontrées.
+amount: Poules : aucune, ni en friandise ni en complément.
+amount: Paons : aucune. Il n’existe aucune étude sur les paons.
+amount: Le pain à l’ail, la sauce à l’ail et l’ail en poudre comptent aussi.
+prep: Gardez l’ail et les plats à l’ail hors des mangeoires et du compost.
+prep: Jetez les restes à la poubelle.
+prep: Si un oiseau en a beaucoup mangé, appelez un vétérinaire et surveillez une crête pâle et de la faiblesse.
+risks: Le Manuel vétérinaire Merck indique que l’ail et l’oignon sont les plantes Allium le plus souvent liées aux intoxications, et que l’ail est 3 à 5 fois plus toxique que l’oignon. Il décrit une atteinte des globules rouges qui n’apparaît que des jours plus tard. L’ail est un remède de grand-mère populaire contre les vers et les acariens, mais nous n’avons trouvé aucune preuve vétérinaire qu’il fonctionne chez les volailles. Un grand fabricant d’aliments cite l’ail et l’oignon comme les deux causes les plus courantes d’œufs au mauvais goût.
+q: Les poules peuvent-elles manger de l’ail ?
+a: Nous le déconseillons. L’ail est un Allium, peut abîmer les globules rouges et parfume les œufs.
+q: L’ail est-il un vermifuge naturel pour les poules ?
+a: Nous n’avons trouvé aucune preuve vétérinaire qu’il fonctionne. Demandez plutôt à un vétérinaire une analyse de fientes.
+q: Les paons peuvent-ils manger de l’ail ?
+a: Non. Les paons n’ont pas été étudiés : évitez-le.
+## oranges
+name: Oranges (agrumes)
+obj: des oranges
+lab: Un peu
+summary: Quelques quartiers conviennent si les oiseaux en veulent. Les agrumes sont acides.
+answer: Oui, en petite quantité. Une réponse d’expert d’Ask Extension indique que les poules peuvent manger des agrumes, mais refusent souvent les aliments très acides. Proposez quelques quartiers pelés d’orange, de mandarine ou de pamplemousse et voyez si les oiseaux en veulent. Gardez de petites portions.
+amount: Poules : quelques quartiers pour le groupe, en friandise rare.
+amount: Paons : quelques quartiers pour le groupe. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Les fruits comptent dans le plafond de friandises d’environ 10 %.
+prep: Pelez le fruit et séparez-le en quartiers.
+prep: Retirez les pépins pour les petits oiseaux si vous le souhaitez.
+prep: Évitez les produits confits, au sirop ou en jus.
+risks: Les agrumes ne sont pas cités comme toxiques dans les sources d’extension que nous avons consultées. Ils sont acides et sucrés : les oiseaux les laissent souvent, et de grandes quantités peuvent ramollir les fientes. Certaines pages web affirment que les agrumes amincissent la coquille des œufs ; nous n’avons trouvé aucune source vétérinaire à ce sujet : considérez-le comme non démontré. Le fruit pourri est le vrai danger.
+q: Les poules peuvent-elles manger des oranges ?
+a: Oui, quelques quartiers pelés. Les poules refusent souvent les aliments très acides.
+q: Les poules peuvent-elles manger des écorces d’orange ?
+a: Elles sont coriaces et amères et peuvent porter de la cire ou des résidus. La plupart des éleveurs les évitent.
+q: Les paons peuvent-ils manger des oranges ?
+a: Quelques quartiers en friandise conviennent. Il n’existe pas de recherche propre aux paons.
+## mango
+name: Mangue
+obj: de la mangue
+lab: Oui, un peu
+summary: Chair mûre en petits morceaux. Retirez le gros noyau.
+answer: Oui, en petite quantité. La chair mûre de la mangue est une friandise sucrée que les poules et les paons peuvent manger en petits morceaux. Retirez le gros noyau, coupez le fruit et n’en donnez qu’un peu, car la mangue est très riche en sucre.
+amount: Poules : quelques petits morceaux par oiseau.
+amount: Paons : quelques morceaux chacun. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Les fruits comptent dans le plafond de friandises d’environ 10 %.
+prep: Épluchez-la si vous le souhaitez et détachez la chair du noyau.
+prep: Coupez en petits morceaux.
+prep: Jetez le noyau et tout fruit trop mûr ou en fermentation.
+risks: La mangue présente peu de risques, mais elle est très sucrée : trop de mangue, ce sont des fientes molles et un groupe qui néglige son aliment. Un fruit en fermentation ou moisi est un aliment avarié. La mangue séchée et les produits à base de mangue sont du sucre concentré et contiennent souvent du sucre ajouté ou des sulfites : évitez-les.
+q: Les poules peuvent-elles manger de la mangue ?
+a: Oui, de la chair mûre en petits morceaux, en friandise.
+q: Les poules peuvent-elles manger la peau de la mangue ?
+a: La peau est coriace. La plupart des éleveurs ne donnent que la chair.
+q: Les paons peuvent-ils manger de la mangue ?
+a: Quelques petits morceaux conviennent en friandise occasionnelle.
+## pineapple
+name: Ananas
+obj: de l’ananas
+lab: Oui, un peu
+summary: Chair mûre en petits morceaux. Évitez la peau coriace et le cœur.
+answer: Oui, en petite quantité. La chair mûre de l’ananas est une friandise sans danger, acide et sucrée, pour les poules et les paons. Proposez de petits morceaux et laissez de côté la peau piquante et le cœur ligneux. Comme pour tous les fruits de type agrume, les oiseaux peuvent la refuser.
+amount: Poules : quelques petits morceaux par oiseau, de temps en temps.
+amount: Paons : quelques morceaux chacun. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Les fruits comptent dans le plafond de friandises d’environ 10 %.
+prep: Coupez la peau et le cœur coriace.
+prep: Hachez la chair finement.
+prep: Retirez les restes qui commencent à fermenter.
+risks: L’ananas n’est pas cité comme toxique dans les sources que nous avons consultées. Il est acide et sucré : trop d’ananas ramollit les fientes. La peau et le cœur sont difficiles à manger. L’ananas en conserve au sirop et le jus ajoutent du sucre et ne sont pas des aliments pour oiseaux.
+q: Les poules peuvent-elles manger de l’ananas ?
+a: Oui, de la chair mûre en petits morceaux.
+q: Les poules peuvent-elles manger la peau ou le cœur de l’ananas ?
+a: Ils sont coriaces et ne valent pas la peine. Proposez la chair tendre.
+q: Les paons peuvent-ils manger de l’ananas ?
+a: Quelques petits morceaux conviennent en friandise occasionnelle.
+## peppers
+name: Poivrons
+obj: du poivron
+lab: Fruit mûr seulement
+summary: Le fruit mûr convient. Les feuilles, tiges et parties immatures, non.
+answer: Seulement le fruit mûr. Les poivrons mûrs sont une friandise sans danger pour les poules et les paons. UF/IFAS Extension cite les feuilles de poivron parmi les parties de solanacées à ne pas donner : tenez donc les oiseaux à l’écart des plants de poivron et ne proposez que le fruit mûr.
+amount: Poules : quelques lanières ou un poivron partagé entre plusieurs oiseaux.
+amount: Paons : quelques lanières ou morceaux pour le groupe.
+amount: Les poivrons comptent dans le plafond de friandises d’environ 10 %.
+prep: Lavez le poivron.
+prep: Coupez-le en lanières ou en morceaux. Les graines sont couramment données.
+prep: Retirez tiges, feuilles et calice, et ne donnez pas de fruit vert immature prélevé sur le plant.
+risks: Les poivrons sont des solanacées. UF/IFAS Extension dit de ne jamais donner de feuilles de solanacées, y compris de poivron. Les feuilles sont la partie à éviter, comme pour la tomate et la pomme de terre (voir la page de Cornell sur les alcaloïdes de type solanine). Les piments forts sont souvent décrits comme inoffensifs pour les oiseaux, que la capsaïcine ne semble pas gêner, mais ils n’apportent aucun bénéfice alimentaire : proposez donc des poivrons doux.
+q: Les poules peuvent-elles manger du poivron ?
+a: Oui, le fruit mûr en friandise. Laissez de côté tiges et feuilles.
+q: Les poules peuvent-elles manger des piments forts ?
+a: Ils sont souvent décrits comme inoffensifs pour les oiseaux, mais aucun bénéfice n’est démontré. Les poivrons doux sont la friandise la plus sûre.
+q: Les poules peuvent-elles manger des feuilles ou des plants de poivron ?
+a: Non. UF/IFAS Extension cite les feuilles de poivron parmi les parties de solanacées à ne pas donner.
+## celery
+name: Céleri
+obj: du céleri
+lab: Oui
+summary: Oui. Coupez-le court ; il est presque uniquement composé d’eau.
+answer: Oui. Le céleri (en branches) est un légume sans danger, aqueux, pour les poules et les paons. Hachez les branches et les feuilles en morceaux courts, car les longs fils sont difficiles à avaler. Il apporte peu de nutriments : proposez-le comme petit extra.
+amount: Poules : quelques morceaux hachés par oiseau, dans la limite des friandises de 20 minutes.
+amount: Paons : une poignée de céleri haché pour le groupe, dans le cadre des légumes hachés.
+amount: Le céleri compte dans le plafond de friandises d’environ 10 %.
+prep: Rincez les branches et les feuilles.
+prep: Hachez en morceaux courts, d’un ou deux centimètres.
+prep: Retirez les morceaux flétris.
+risks: Le céleri présente peu de risques. Il est surtout fait d’eau : en grande quantité, il apporte peu de nutriments et ramollit les fientes. Un céleri flétri ou visqueux est un aliment avarié, et les restes pourris peuvent provoquer un botulisme, selon les recommandations d’extension.
+q: Les poules peuvent-elles manger du céleri ?
+a: Oui, haché court, comme petit extra.
+q: Les poules peuvent-elles manger des feuilles de céleri ?
+a: Oui. Les feuilles fraîches conviennent.
+q: Les paons peuvent-ils manger du céleri ?
+a: Oui, haché, dans le cadre des légumes en plus d’un aliment complet.
+## spinach
+name: Épinards
+obj: des épinards
+lab: Oui
+summary: Oui, avec modération. Variez les verdures, pas seulement des épinards.
+answer: Oui. Les épinards sont une verdure à feuilles sans danger pour les poules et les paons, avec modération. Mélangez-les à d’autres verdures plutôt que d’en faire la principale, car les recommandations d’extension avertissent que trop de verdure peut réduire la ponte.
+amount: Poules : quelques feuilles chacune, comme une verdure parmi d’autres. Les verdures à feuilles foncées figurent sur la liste de bonnes verdures d’un fabricant d’aliments.
+amount: Paons : une poignée de feuilles hachées pour le groupe ; les recommandations d’extension disent que les paons ont besoin de verdure et de légumes hachés.
+amount: La verdure compte dans le plafond de friandises d’environ 10 %.
+prep: Rincez les feuilles.
+prep: Hachez pour les poussins et les petits oiseaux, ou donnez des feuilles entières aux adultes.
+prep: Retirez les feuilles flétries.
+risks: Les épinards frais présentent peu de risques. Les recommandations d’extension disent que trop de verdure peut réduire la ponte parce qu’elle prend la place de l’aliment. Des épinards flétris et visqueux sont un aliment avarié. Lavez les éventuels produits chimiques du jardin.
+q: Les poules peuvent-elles manger des épinards ?
+a: Oui, des feuilles fraîches avec modération.
+q: Les poules peuvent-elles manger des épinards cuits ?
+a: Nature et refroidis, oui. Crus, c’est plus simple.
+q: Les paons peuvent-ils manger des épinards ?
+a: Oui. Les légumes à feuilles font partie de l’alimentation normale des paons.
+## broccoli
+name: Brocoli
+obj: du brocoli
+lab: Oui
+summary: Oui. Fleurettes et tiges, crues ou cuites.
+answer: Oui. Le brocoli est un légume sans danger pour les poules et les paons, cru ou cuit. Proposez des fleurettes, des feuilles ou une tige hachée. Gardez de petites portions, dans le plafond de friandises d’environ 10 % de la ration.
+amount: Poules : quelques fleurettes par oiseau, ou une tête suspendue pour le groupe. Un fabricant d’aliments cite le brocoli parmi les favoris du groupe.
+amount: Paons : une poignée de brocoli haché pour le groupe.
+amount: Le brocoli compte dans le plafond de friandises d’environ 10 %.
+prep: Rincez-le.
+prep: Suspendez une tête, ou hachez finement les tiges.
+prep: Cuit et refroidi, sans sel ni beurre, convient aussi.
+risks: Le brocoli présente peu de risques. Les tiges dures doivent être hachées pour les petits oiseaux. De grandes quantités prennent la place de l’aliment. Un brocoli avarié est un aliment avarié et doit être jeté.
+q: Les poules peuvent-elles manger du brocoli ?
+a: Oui, cru ou cuit, fleurettes et tiges hachées.
+q: Les poules peuvent-elles manger des tiges de brocoli ?
+a: Oui, hachées finement.
+q: Les paons peuvent-ils manger du brocoli ?
+a: Oui, haché, dans le cadre des légumes en plus d’un aliment complet.
+## kale
+name: Chou kale
+obj: du chou kale
+lab: Oui
+summary: Oui. L’une des verdures que les fabricants d’aliments citent pour les poules.
+answer: Oui. Le chou kale est une verdure à feuilles sans danger pour les poules et les paons. Un grand fabricant d’aliments le cite parmi les bonnes verdures pour poules. Suspendez un bouquet ou hachez les feuilles, et gardez la verdure comme petit extra de l’aliment complet.
+amount: Poules : quelques feuilles chacune, ou un bouquet suspendu pour le groupe.
+amount: Paons : une poignée de chou kale haché pour le groupe.
+amount: La verdure compte dans le plafond de friandises d’environ 10 %.
+prep: Rincez les feuilles.
+prep: Suspendez un bouquet ou hachez pour les plus petits oiseaux.
+prep: Retirez les vieilles tiges dures si les oiseaux les ignorent.
+risks: Le chou kale présente peu de risques. Les recommandations d’extension disent que trop de verdure peut réduire la ponte parce qu’elle prend la place de l’aliment. Des feuilles flétries ou visqueuses sont un aliment avarié. Lavez les feuilles du jardin.
+q: Les poules peuvent-elles manger du chou kale ?
+a: Oui. Les feuilles crues sont une bonne verdure.
+q: Les poules peuvent-elles manger des tiges de chou kale ?
+a: Oui, hachées, si elles veulent les manger.
+q: Les paons peuvent-ils manger du chou kale ?
+a: Oui. La verdure hachée fait partie de l’alimentation des paons.
+## peas
+name: Petits pois
+obj: des petits pois
+lab: Oui, frais
+summary: Les petits pois frais ou décongelés conviennent. Faites cuire les pois secs comme des haricots.
+answer: Oui. Les petits pois frais ou décongelés sont une friandise sans danger pour les poules et les paons. Proposez une petite poignée. Les pois secs et autres légumineuses sèches doivent être cuits : UF/IFAS Extension et un fabricant d’aliments mettent en garde contre les haricots crus, secs ou insuffisamment cuits.
+amount: Poules : une petite poignée de petits pois pour plusieurs oiseaux.
+amount: Paons : une poignée pour le groupe.
+amount: Les petits pois comptent dans le plafond de friandises d’environ 10 %.
+prep: Utilisez des petits pois frais ou surgelés décongelés à température ambiante.
+prep: Écossez les cosses fraîches si les oiseaux ont du mal.
+prep: Faites bien cuire les pois secs et laissez-les refroidir avant de les servir.
+risks: Les petits pois frais présentent peu de risques. Le souci, ce sont les légumineuses crues, sèches ou insuffisamment cuites : les conseils d’un fabricant d’aliments disent que les haricots insuffisamment cuits ou secs contiennent de l’hémagglutinine, qui peut freiner la digestion. Les petits pois en conserve salés ajoutent du sodium, et les petits pois avariés portent des moisissures.
+q: Les poules peuvent-elles manger des petits pois ?
+a: Oui, des petits pois frais ou décongelés en petite quantité.
+q: Les poules peuvent-elles manger des petits pois surgelés ?
+a: Oui, décongelés. Les petits pois congelés durs sont difficiles à picorer.
+q: Les paons peuvent-ils manger des petits pois ?
+a: Oui, une petite poignée de petits pois est une bonne friandise.
+## beans
+name: Haricots
+obj: des haricots
+lab: Cuits seulement
+summary: Les haricots cuits, oui. Les haricots crus, secs ou insuffisamment cuits sont nocifs.
+answer: Seulement cuits. Les haricots bien cuits conviennent aux poules et aux paons en petite quantité. Les haricots crus, secs ou insuffisamment cuits sont nocifs : un fabricant d’aliments explique qu’ils contiennent de l’hémagglutinine, et UF/IFAS Extension les cite parmi les aliments à ne jamais donner.
+amount: Poules : une ou deux cuillerées de haricots cuits nature par oiseau, de temps en temps.
+amount: Paons : quelques cuillerées pour le groupe. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Les haricots verts frais (cosses) sont une friandise à part, plus sûre.
+prep: Faites bouillir les haricots secs jusqu’à ce qu’ils soient bien tendres.
+prep: Laissez-les refroidir et servez-les nature, sans sel, sauce ni oignon.
+prep: Ne servez jamais de haricots crus ou simplement trempés.
+risks: Les haricots crus et insuffisamment cuits contiennent des lectines comme l’hémagglutinine, qui, selon la nutritionniste de Purina, peut freiner la digestion de tout ce que mange l’oiseau, et UF/IFAS Extension cite les haricots crus, secs ou insuffisamment cuits parmi les aliments à ne jamais donner. Les haricots en conserve contiennent souvent du sel et de la sauce. Les haricots à la sauce tomate ajoutent du sucre et de l’oignon.
+q: Les poules peuvent-elles manger des haricots crus ?
+a: Non. Les haricots crus et secs contiennent des composés qui perturbent la digestion et figurent parmi les aliments à ne jamais donner.
+q: Les poules peuvent-elles manger des haricots cuits ?
+a: Oui, nature et bien cuits, en petite quantité.
+q: Les poules peuvent-elles manger des haricots verts ?
+a: Les cosses de haricots verts frais sont couramment données en petite quantité. Ce n’est pas la même chose que les haricots secs.
+## cherries
+name: Cerises
+obj: des cerises
+lab: Sans noyau
+summary: La chair en petite quantité. Jamais les noyaux ni les graines.
+answer: Seulement la chair, sans noyau. La chair de la cerise est une friandise sucrée pour les poules et les paons en petite quantité. Les noyaux et les graines de cerise contiennent de l’amygdaline, qui libère du cyanure : retirez donc tous les noyaux et tenez les oiseaux à l’écart des fruits tombés des cerisiers.
+amount: Poules : quelques cerises dénoyautées par oiseau, en friandise rare.
+amount: Paons : quelques cerises dénoyautées chacun. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Comptez-les dans le plafond de friandises d’environ 10 %.
+prep: Rincez le fruit.
+prep: Retirez le noyau et la queue ; coupez les cerises en deux pour les petits oiseaux.
+prep: Ramassez les fruits tombés pour que les oiseaux n’avalent pas de cerises entières avec leur noyau.
+risks: Les noyaux des fruits à noyau contiennent de l’amygdaline, un glucoside cyanogène. Un article vétérinaire de l’UC Davis indique qu’elle se décompose en cyanure d’hydrogène à la digestion et conseille de retirer tous les noyaux et graines, et PetMD cite les noyaux et graines de cerise parmi les aliments toxiques pour les oiseaux. Les poules qui reçoivent une dose létale meurent en quelques minutes. Les feuilles de cerisier et le feuillage flétri sont aussi un risque.
+q: Les poules peuvent-elles manger des cerises ?
+a: Oui, dénoyautées et en petite quantité.
+q: Les poules peuvent-elles manger des noyaux de cerise ?
+a: Non. Les noyaux contiennent de l’amygdaline, qui libère du cyanure.
+q: Les paons peuvent-ils manger des cerises ?
+a: Des cerises dénoyautées en friandise rare. Retirez tous les noyaux.
+## peaches
+name: Pêches
+obj: des pêches
+lab: Sans noyau
+summary: Chair mûre en petite quantité. Le noyau est toxique.
+answer: Seulement la chair, sans noyau. La chair mûre de la pêche est une friandise sucrée pour les poules et les paons en petite quantité. Le noyau de la pêche contient de l’amygdaline, qui libère du cyanure : ne laissez donc jamais les oiseaux le picorer ni l’avaler.
+amount: Poules : quelques tranches par oiseau, en friandise rare.
+amount: Paons : quelques tranches chacun. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Comptez les pêches dans le plafond de friandises d’environ 10 %.
+prep: Rincez le fruit.
+prep: Détachez la chair du noyau et jetez le noyau hors de portée des oiseaux.
+prep: Retirez les fruits trop mûrs en fermentation.
+risks: Un article vétérinaire de l’UC Davis cite les noyaux de pêche parmi les noyaux de fruits qui contiennent de l’amygdaline, qui se décompose en cyanure d’hydrogène, et PetMD indique que les noyaux et graines de pêche ne doivent pas être donnés aux oiseaux. Les pêches entières tombées sous un arbre peuvent encore contenir le noyau. Les fruits tombés, envahis de guêpes ou en fermentation, sont un aliment avarié.
+q: Les poules peuvent-elles manger des pêches ?
+a: Oui, la chair sans le noyau.
+q: Les poules peuvent-elles manger des noyaux de pêche ?
+a: Non. Le noyau contient de l’amygdaline, qui libère du cyanure.
+q: Les paons peuvent-ils manger des pêches ?
+a: Seulement la chair, en petite quantité.
+## plums
+name: Prunes
+obj: des prunes
+lab: Sans noyau
+summary: La chair en petite quantité. Retirez le noyau.
+answer: Seulement la chair, sans noyau. La chair mûre de la prune est une friandise sucrée pour les poules et les paons en petite quantité. Les noyaux de prune contiennent de l’amygdaline, qui libère du cyanure : coupez donc le fruit et jetez le noyau avant de le proposer.
+amount: Poules : quelques tranches par oiseau, en friandise rare.
+amount: Paons : quelques tranches chacun. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Comptez les prunes dans le plafond de friandises d’environ 10 %.
+prep: Rincez le fruit.
+prep: Détachez la chair du noyau et jetez le noyau.
+prep: Ramassez les prunes tombées qui pourrissent ou fermentent.
+risks: Un article vétérinaire de l’UC Davis cite les noyaux de prune parmi ceux qui contiennent de l’amygdaline, un glucoside cyanogène, et PetMD déconseille de donner aux oiseaux les noyaux et graines de prune. Les prunes sont sucrées, et les fruits tombés en fermentation sont un aliment avarié.
+q: Les poules peuvent-elles manger des prunes ?
+a: Oui, dénoyautées et en petite quantité.
+q: Les poules peuvent-elles manger des noyaux de prune ?
+a: Non. Les noyaux de prune contiennent de l’amygdaline, qui libère du cyanure.
+q: Les paons peuvent-ils manger des prunes ?
+a: Seulement la chair, en petite quantité.
+## raspberries
+name: Framboises
+obj: des framboises
+lab: Oui
+summary: Oui. Quelques framboises mûres font un en-cas sain.
+answer: Oui. Les framboises sont un en-cas sain pour les poules et les paons en petite quantité. Proposez-en quelques-unes fraîches ou décongelées après l’aliment complet, et jetez celles qui sont moisies ou en bouillie. Elles comptent dans le plafond de friandises de 10 %.
+amount: Poules : quelques framboises par oiseau. Un fabricant d’aliments cite des baies comme les fraises et les myrtilles en en-cas à usage modéré, et les framboises sont traitées de la même façon.
+amount: Paons : une petite poignée pour le groupe.
+amount: Les baies comptent dans le plafond de friandises d’environ 10 %.
+prep: Rincez les framboises fraîches.
+prep: Décongelez les framboises surgelées.
+prep: Retirez celles qui sont moisies.
+risks: Les framboises présentent peu de risques. Elles contiennent du sucre : un grand bol ramollit les fientes et coupe l’appétit pour l’aliment. Les framboises moisies sont un vrai danger, car les toxines des moisissures rendent les volailles malades. La confiture et les produits sucrés ne sont pas des aliments pour oiseaux.
+q: Les poules peuvent-elles manger des framboises ?
+a: Oui, quelques-unes fraîches ou décongelées.
+q: Les poules peuvent-elles manger des feuilles de framboisier ?
+a: Les oiseaux en liberté grignotent souvent les feuilles fraîches. Tenez-les à l’écart des plants traités.
+q: Les paons peuvent-ils manger des framboises ?
+a: Oui, quelques-unes en friandise en plus d’un aliment complet.
+## raisins
+name: Raisins secs
+obj: des raisins secs
+lab: Très peu
+summary: Quelques-uns en friandise rare. C’est du sucre concentré.
+answer: Seulement quelques-uns. Les raisins secs ne sont pas toxiques pour les poules ni pour les paons, mais ce sont des raisins séchés au sucre concentré : n’en donnez donc que quelques-uns, en friandise rare. L’avertissement sur les raisins secs qui existe concerne les chiens, pas les volailles.
+amount: Poules : deux ou trois raisins secs par oiseau, de temps en temps.
+amount: Paons : une petite pincée pour le groupe. Nous n’avons trouvé aucune recherche propre aux paons.
+amount: Comptez les raisins secs dans le plafond de friandises d’environ 10 % ; ils l’épuiseront vite.
+prep: Choisissez des raisins secs nature, sans enrobage de sucre, de chocolat ou de yaourt.
+prep: Faites-les tremper brièvement ou hachez-les pour les poussins et les petits oiseaux.
+prep: Jetez ceux qui sont moisis ou collants de vieillesse.
+risks: Les raisins secs sont surtout du sucre : de grandes quantités ramollissent les fientes et prennent la place de l’aliment. Les raisins secs enrobés de chocolat ou de yaourt ne sont pas des aliments pour oiseaux ; voir notre page sur le chocolat. La moisissure sur de vieux fruits secs est un risque pour la santé des volailles.
+q: Les poules peuvent-elles manger des raisins secs ?
+a: Quelques-uns, en friandise rare. C’est du sucre concentré.
+q: Les raisins secs sont-ils toxiques pour les poules ?
+a: Nous n’avons trouvé aucune source avicole qui les cite comme toxiques. L’avertissement sur les reins concerne les chiens.
+q: Les paons peuvent-ils manger des raisins secs ?
+a: Une petite pincée en friandise rare.
+## popcorn
+name: Pop-corn
+obj: du pop-corn
+lab: Nature seulement
+summary: Du pop-corn nature, éclaté à l’air chaud, en petite quantité. Sans sel ni beurre.
+answer: Seulement nature. Le pop-corn éclaté à l’air chaud, sans sel, beurre ni arôme, n’est pas nocif pour les poules ni pour les paons, mais il apporte peu de nutriments. Ne donnez jamais de pop-corn de cinéma ou de micro-ondes, qui contient du sel, du beurre et des arômes.
+amount: Poules : une petite poignée pour le groupe, de temps en temps.
+amount: Paons : une petite poignée pour le groupe.
+amount: Le pop-corn compte dans le plafond de friandises d’environ 10 %.
+prep: Faites-le éclater à l’air chaud, ou dans une poêle sans huile, sel ni beurre.
+prep: Laissez-le refroidir.
+prep: Jetez le pop-corn rassis, humide ou moisi.
+risks: Les risques, ce sont les ajouts. Le sel est un poison pour les volailles à forte dose, et le beurre et les arômes ajoutent du gras et du sucre. Un vieux pop-corn humide peut moisir, et les produits à base de maïs sont un risque connu d’aflatoxines selon le Manuel vétérinaire Merck. Les grains non éclatés sont simplement du maïs entier, que les oiseaux adultes savent manger.
+q: Les poules peuvent-elles manger du pop-corn ?
+a: Oui, nature et éclaté à l’air chaud, en petite quantité.
+q: Les poules peuvent-elles manger du pop-corn salé ou beurré ?
+a: Non. Le sel, le beurre et les arômes ne sont pas des aliments pour oiseaux.
+q: Les paons peuvent-ils manger du pop-corn ?
+a: Du pop-corn nature en petite quantité convient en friandise rare.
+## cat-food
+name: Croquettes pour chat
+obj: des croquettes pour chat
+lab: Rarement
+summary: Une poignée de temps en temps, en dépannage. Pas un aliment de routine.
+answer: Rarement. Une petite poignée de croquettes pour chat n’empoisonnera ni les poules ni les paons, et les volailles sont omnivores, mais elles ne sont pas formulées pour eux et sont souvent salées et grasses. Utilisez-les seulement en dépannage, jamais comme aliment habituel.
+amount: Poules : quelques croquettes par oiseau, rarement.
+amount: Paons : quelques croquettes pour le groupe, rarement. Les recommandations d’extension disent que les paons mangent des protéines animales, comme des insectes, quand ils le peuvent.
+amount: Restez dans le plafond de friandises d’environ 10 %, et bien en dessous la plupart des semaines.
+prep: Proposez des croquettes sèches nature d’un sac frais, pas de la pâtée qui traîne dehors.
+prep: Servez dans un plat et retirez les restes, qui attirent aussi rats et mouches.
+prep: N’utilisez pas de produits au goût de poisson ni avec sauce.
+risks: Une page d’extension de l’Université de Californie note que les volailles sont omnivores et mangent des matières végétales et animales, mais qu’un aliment complet doit fournir l’essentiel de leurs calories. Les croquettes pour chat ne sont pas équilibrées pour les volailles, et les recommandations d’extension disent d’éviter les aliments gras et salés. La pâtée se gâte vite et attire la vermine. Des croquettes moisies présentent un risque de toxines de moisissures.
+q: Les poules peuvent-elles manger des croquettes pour chat ?
+a: Quelques croquettes en dépannage. Elles ne sont pas formulées pour les poules et sont souvent salées et grasses.
+q: Les poules peuvent-elles manger de la pâtée pour chat ?
+a: Mieux vaut éviter. Elle se gâte vite et attire rats et mouches.
+q: Les paons peuvent-ils manger des croquettes pour chat ?
+a: Quelques croquettes, rarement. Utilisez un aliment complet pour gibier à plumes ou dindes comme base.
+## dog-food
+name: Croquettes pour chien
+obj: des croquettes pour chien
+lab: Rarement
+summary: Une poignée de temps en temps, en dépannage. Pas un aliment de routine.
+answer: Rarement. Une petite poignée de croquettes sèches pour chien n’empoisonnera ni les poules ni les paons, mais elles ne sont pas formulées pour eux. Utilisez-les seulement en dépannage, jamais comme aliment habituel, et évitez la pâtée ainsi que les produits salés ou gras.
+amount: Poules : quelques croquettes par oiseau, rarement.
+amount: Paons : quelques croquettes pour le groupe, rarement.
+amount: Restez dans le plafond de friandises d’environ 10 %, et bien en dessous la plupart des semaines.
+prep: Proposez des croquettes sèches nature d’un sac frais.
+prep: Faites-les tremper brièvement dans l’eau si elles sont grosses et dures.
+prep: Retirez les restes, qui attirent rats et mouches.
+risks: Les croquettes pour chien sont formulées pour les chiens, pas pour les volailles, et les recommandations d’extension disent d’éviter les aliments gras et salés. Une page d’extension de l’Université de Californie note que les volailles se portent mieux quand une ration commerciale équilibrée fournit l’essentiel de leurs calories. La pâtée se gâte vite, et des croquettes moisies portent des toxines de moisissures. Les produits contenant de l’ail ou de l’oignon en poudre sont préoccupants ; vérifiez l’étiquette.
+q: Les poules peuvent-elles manger des croquettes pour chien ?
+a: Quelques croquettes sèches en dépannage. Elles ne sont pas formulées pour les poules.
+q: Les poules peuvent-elles manger de la pâtée pour chien ?
+a: Mieux vaut éviter. Elle se gâte vite et attire la vermine.
+q: Les paons peuvent-ils manger des croquettes pour chien ?
+a: Quelques croquettes sèches, rarement. La base doit être un aliment complet pour gibier à plumes ou dindes.
+## coffee-grounds
+name: Marc de café
+obj: du marc de café
+lab: Ne pas en donner
+summary: Ne pas en donner. La caféine est toxique pour les oiseaux ; gardez le marc hors de portée.
+answer: Non. Ne donnez pas de marc de café aux poules ni aux paons, et gardez-le hors de la litière et des mangeoires. Le café contient de la caféine, une méthylxanthine qu’une revue évaluée par des pairs cite comme toxique pour les oiseaux. La préparation du café ne l’élimine pas entièrement.
+amount: Poules : aucune, y compris le marc déjà utilisé.
+amount: Paons : aucune.
+amount: Le café, le thé, les boissons énergisantes et les comprimés de caféine posent le même problème.
+prep: Compostez le marc dans un bac couvert, loin du poulailler.
+prep: N’utilisez pas le marc comme litière ni comme matériau pour le bain de poussière.
+prep: Si un oiseau en mange une quantité notable, appelez rapidement un vétérinaire.
+risks: Une revue évaluée par des pairs dans Frontiers in Veterinary Science cite le café comme source de méthylxanthines chez les oiseaux, qui peuvent provoquer hyperactivité, tremblements, convulsions et mort subite. La faculté vétérinaire de l’Université de l’Illinois indique que la caféine et le chocolat sont des stimulants chez les oiseaux, pouvant causer hyperexcitabilité, tremblements ou convulsions. Il n’y a aucun bénéfice alimentaire, et le marc usagé conserve un peu de caféine.
+q: Les poules peuvent-elles manger du marc de café ?
+a: Non. La caféine est toxique pour les oiseaux.
+q: Le marc de café usagé est-il sans danger dans le poulailler ?
+a: Gardez-le à l’écart. Le marc usagé contient encore de la caféine, et un usage sans danger autour des poules n’est pas établi.
+q: Les paons peuvent-ils manger du marc de café ?
+a: Non. Évitez toute caféine.

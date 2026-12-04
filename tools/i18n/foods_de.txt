@@ -1,0 +1,892 @@
+## watermelon
+name: Wassermelone
+obj: Wassermelone
+lab: Ja
+summary: Ja für beide: Fruchtfleisch, Kerne und Schale. Eine kühle Abwechslung bei Hitze, keine Mahlzeit.
+answer: Ja. Hühner und Pfauen dürfen das Fruchtfleisch, die Kerne und die Schale der Wassermelone fressen. Sie besteht vor allem aus Wasser und Zucker, ist also ein Snack für heiße Tage und keine Mahlzeit. Bieten Sie ein paar Stücke nach dem Alleinfutter an und räumen Sie Reste weg, bevor sie gären.
+amount: Hühner: ein paar Stücke pro Tier oder so viel, wie die Gruppe in etwa 20 Minuten aufbraucht. Die Extension-Empfehlungen setzen diese Grenze für alle Reste und Leckerlis.
+amount: Pfauen: ein bis zwei Stücke pro Tier, auf dieselbe Weise. Große Vögel brauchen keine größeren Leckerlis; die Arbeit macht weiterhin das Alleinfutter.
+amount: Halten Sie alle Leckerlis zusammen bei höchstens etwa 10 % der Tagesration. Ein Stück im Schatten ein paarmal pro Woche reicht völlig.
+prep: Waschen Sie die Schale, denn sie kommt mit Erde und Händen in Berührung.
+prep: Schneiden Sie ein Stück oder Würfel ab. Die Kerne dürfen drin bleiben.
+prep: Die Vögel picken das rosa Fruchtfleisch bis zur Schale ab. Entfernen Sie die Schale noch am selben Tag.
+risks: Zu viel führt zu weichem, wässrigem Kot und füllt die Tiere mit Zucker und Wasser statt mit Futter. Reste gären und schimmeln bei Wärme schnell, und die Extension-Empfehlungen warnen, dass verrottende Reste Botulismus auslösen können. Schimmel ist außerdem für sich genommen ein Problem der Futtersicherheit. Süße Reste locken Wespen, Fliegen und Ratten an. Melone ersetzt kein Wasser: Zuerst kommt sauberes Trinkwasser.
+q: Dürfen Hühner Wassermelonenschalen essen?
+a: Ja. Waschen Sie sie vorher. Die meisten Vögel fressen das rosa Fruchtfleisch und lassen die grüne Schale liegen, räumen Sie die Reste also noch am selben Tag weg.
+q: Dürfen Hühner Wassermelonenkerne essen?
+a: Ja. Wir haben keine Geflügelquelle gefunden, die Wassermelonenkerne als schädlich nennt. Sie können in der Frucht bleiben.
+q: Dürfen Pfauen Wassermelone essen?
+a: Ja, in kleinen Stücken als Leckerli. Die Empfehlungen für Pfauen stellen ein Alleinfutter für Wildgeflügel oder Puten an erste Stelle, Obst und Gemüse sind Ergänzungen.
+## grapes
+name: Trauben
+obj: Trauben
+lab: Ja, wenige
+summary: Ein paar Trauben als Leckerli. Für kleine Vögel halbieren.
+answer: Ja, in kleinen Mengen. Trauben sind für Hühner und Pfauen nicht giftig; die Warnung vor Trauben gilt für Hunde. Sie bestehen vor allem aus Zucker und Wasser, geben Sie also nach dem Alleinfutter nur ein paar, für Küken und Zwerghühner halbiert.
+amount: Hühner: ein paar Trauben pro Tier, höchstens so viel, wie sie in 20 Minuten aufbrauchen.
+amount: Pfauen: eine kleine Handvoll für die Gruppe genügt völlig.
+amount: Trauben zählen zur Leckerli-Obergrenze von etwa 10 %, zusammen mit Streukörnern und Küchenresten.
+prep: Spülen Sie sie ab, um Rückstände von der Oberfläche zu entfernen.
+prep: Halbieren Sie sie für Küken, Zwerghühner und junge Pfauenküken, damit keine Traube den Hals verstopft.
+prep: Werfen Sie schrumpelige, aufgeplatzte oder verschimmelte Trauben weg. Füttern Sie nichts, was Sie selbst nicht essen würden.
+risks: Trauben enthalten Zucker, eine große Schüssel bedeutet also wässrigen Kot und weniger Appetit auf Futter. Die eigentliche Gefahr ist verdorbenes Obst: Verschimmelte Lebensmittel können Mykotoxine enthalten, die das Merck Veterinary Manual als Ursache von Geflügelkrankheiten nennt. Rosinen sind dieselbe Frucht ohne Wasser, der Zucker ist also viel stärker konzentriert. Bieten Sie davon weniger an.
+q: Dürfen Hühner Trauben mit Kernen essen?
+a: Ja. Kerne werden in den geprüften Geflügelquellen nicht als Gefahr genannt. Für kleine Vögel ist Halbieren trotzdem sinnvoll.
+q: Sind Trauben für Hühner giftig?
+a: Nach den geprüften Geflügelquellen nicht. Die Giftigkeit von Trauben ist ein Problem bei Hunden. Halten Sie die Portionen einfach klein und frisch.
+q: Dürfen Pfauen Trauben essen?
+a: Ja, als Leckerli. Trauben gehören zu den Lebensmitteln, nach denen bei Pfauen am häufigsten gefragt wird. Betrachten Sie sie als süße Ergänzung zu einem Alleinfutter für Wildgeflügel oder Puten.
+## bread
+name: Brot
+obj: Brot
+lab: Nur wenig
+summary: Einfaches, trockenes, schimmelfreies Brot in winzigen Mengen. Es ist Füllstoff, kein Futter.
+answer: Nur wenig. Einfaches, trockenes, schimmelfreies Brot vergiftet Hühner und Pfauen nicht, enthält aber kaum Eiweiß, Vitamine und Mineralstoffe. Füttern Sie nie verschimmeltes oder salziges Brot und halten Sie es weit unter 10 % dessen, was ein Vogel frisst.
+amount: Hühner: eine kleine Handvoll zerbröseltes, trockenes Brot für die Gruppe, ab und zu. Die Extension-Empfehlungen zählen altbackenes Brot zu den akzeptablen Resten und begrenzen alle Reste auf das, was die Tiere in 10 bis 20 Minuten aufbrauchen.
+amount: Pfauen: dasselbe, in noch kleineren Portionen. Pfauen brauchen ein Alleinfutter für Wildgeflügel oder Puten, mit Körnern und Grünzeug als Ergänzung.
+amount: Wenn Brot jeden Tag das Hauptleckerli ist, füllt sich die Gruppe mit leeren Kalorien.
+prep: Verwenden Sie nur einfaches Brot: kein Knoblauchbrot, keine Butter, keine Gewürze, keine süßen Brötchen.
+prep: Lassen Sie es trocken und hart werden und zupfen Sie es dann in kleine Stücke.
+prep: Entsorgen Sie jede Scheibe mit grünem oder weißem Flaum, auch wenn er nur an einer Ecke sitzt.
+risks: Brot sättigt, liefert aber nicht, was eine Legehenne oder ein wachsendes Pfauenküken braucht, und eine Gruppe, die viele Reste frisst, kann an Eiqualität verlieren. Salz ist das zweite Risiko: Das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel, und Brot, Cracker und Toast sind oft gesalzen. Schimmel ist das dritte. Die Extension-Empfehlungen sagen, dass man nie verdorbenes Futter geben darf, und Schimmelpilzgifte im Futter machen Vögel krank.
+q: Ist Brot schlecht für Hühner?
+a: Ein wenig einfaches, trockenes Brot ist nicht giftig. Eine Ernährung mit viel Brot ist schlecht, weil sie die Nährstoffe im Futter verdünnt.
+q: Dürfen Hühner verschimmeltes Brot essen?
+a: Nein. Schimmel kann Giftstoffe enthalten, die Geflügel krank machen. Werfen Sie verschimmeltes Brot in den Müll, nicht in den Auslauf.
+q: Dürfen Pfauen Brot essen?
+a: Ein wenig, einfach und trocken, als kleine Ergänzung. Pfauen kommen mit einem Alleinfutter für Wildgeflügel oder Puten samt Grünzeug, Körnern und Insekten am besten zurecht.
+## rice
+name: Reis
+obj: Reis
+lab: Ja, gekocht
+summary: Einfacher gekochter Reis ist als kleine Ergänzung in Ordnung. Ohne Salz, Öl und Gewürze.
+answer: Ja. Einfacher gekochter Reis ist für Hühner und Pfauen als kleine, gelegentliche Ergänzung in Ordnung. Lassen Sie Salz, Öl, Soße und Zwiebeln weg. Reis besteht überwiegend aus Stärke, liefert also Energie und wenig sonst, und er muss frisch und schimmelfrei sein.
+amount: Hühner: ein bis zwei Löffel pro Tier, im Rahmen der 20-Minuten-Leckerli-Menge.
+amount: Pfauen: ein paar Löffel für die Gruppe, abgekühlt. Er passt gut zu Grünzeug und einem Alleinfutter.
+amount: Reis gehört zum Leckerli-Budget von etwa 10 % und ersetzt kein Futter.
+prep: Kochen Sie ihn nur in Wasser. Ohne Salz, Butter, Öl oder Brühe.
+prep: Lassen Sie ihn vor dem Servieren vollständig abkühlen.
+prep: Servieren Sie ihn in einer sauberen Schale und entfernen Sie Reste noch am selben Tag.
+risks: Meist sind es Salz und Gewürze: Reis vom Lieferdienst, gebratener Reis oder mit Zwiebeln gekochter Reis ist kein Vogelfutter. Das Merck Veterinary Manual nennt Reis unter den Pflanzen, auf denen aflatoxinbildender Schimmel wachsen kann, und warnt, dass verschimmeltes Getreide Geflügel vergiftet. Alter Reis aus dem Kühlschrank oder aus einem im Regen durchnässten Futterspender gehört in den Müll.
+q: Dürfen Hühner gekochten Reis essen?
+a: Ja. Einfacher, ungesalzener, abgekühlter Reis ist eine gute kleine Ergänzung.
+q: Dürfen Hühner rohen Reis essen?
+a: Wir haben keinen tierärztlichen Beleg gefunden, dass roher Reis Vögeln schadet. Gekocht ist er leichter zu fressen, und nasser oder verschimmelter Reis muss weggeworfen werden.
+q: Dürfen Pfauen Reis essen?
+a: Ja, einfacher gekochter Reis als kleine Ergänzung für erwachsene Pfauen. Ihr Hauptfutter sollte weiterhin ein Alleinfutter für Wildgeflügel oder Puten sein.
+## oats
+name: Hafer
+obj: Hafer
+lab: Ja
+summary: Einfache Haferflocken, roh oder gekocht, sind eine gute Getreideergänzung.
+answer: Ja. Einfacher Hafer, roh oder gekocht, ist ein normales Getreide für Hühner und Pfauen. Die Extension-Empfehlungen zählen Hafer zu den Streukörnern. Verwenden Sie einfache Haferflocken oder ganzen Hafer ohne Zucker und Aromen und halten Sie Getreide bei einem kleinen Teil der Tagesration.
+amount: Hühner: eine kleine Schaufel für die Gruppe am Nachmittag, nach dem Alleinfutter. Die Extension-Empfehlungen raten nur zu so viel Streugetreide, wie die Tiere in 15 bis 20 Minuten aufbrauchen.
+amount: Pfauen: eine kleine Handvoll für die Gruppe. Die Empfehlungen für Pfauen sagen, dass Getreide allein nicht reicht und ein Alleinfutter sowie gehacktes Grünzeug nötig sind.
+amount: Hafer zählt als Leckerli oder Streugetreide, bleiben Sie also unter der Obergrenze von etwa 10 %.
+prep: Wählen Sie einfache Haferflocken oder ganzen Hafer. Meiden Sie Instant-Päckchen mit Zucker, Aromen oder Trockenfrüchten.
+prep: Servieren Sie ihn trocken oder in Wasser eingeweicht beziehungsweise gekocht und abgekühlt. Nie heiß servieren.
+prep: Halten Sie Grit bereit, denn die Vögel brauchen ihn, um ganzes Getreide zu zerreiben.
+risks: Hafer ist nicht giftig, verdünnt aber bei Überfütterung ein ausgewogenes Futter; der Extension-Artikel vergleicht ihn bei Hühnern mit Pommes frites. Feuchter Hafer schimmelt schnell, und verschimmeltes Getreide ist ein Gesundheitsrisiko für Geflügel. Haferbrei mit Aromen, Zucker, Salz oder Rosinen ist kein Vogelfutter. Grit sollte immer bereitstehen, wenn ganzes Getreide auf dem Speiseplan steht.
+q: Dürfen Hühner rohen Hafer essen?
+a: Ja. Einfache rohe Haferflocken oder ganzer Hafer sind als Streugetreide in Ordnung.
+q: Dürfen Hühner gekochten Haferbrei essen?
+a: Ja, einfach und abgekühlt, ohne Zucker, Salz, Milch oder Aromen.
+q: Dürfen Pfauen Hafer essen?
+a: Ja. Hafer ist für Pfauen in kleinen Mengen ein normales Getreide, zusätzlich zu einem Alleinfutter und Grünzeug.
+## sunflower-seeds
+name: Sonnenblumenkerne
+obj: Sonnenblumenkerne
+lab: Ja, wenige
+summary: Rohe, ungesalzene Kerne in kleinen Mengen. Viel Fett, daher nur als Leckerli.
+answer: Ja, in kleinen Mengen. Rohe, ungesalzene Sonnenblumenkerne sind für Hühner und Pfauen als Leckerli in Ordnung. Sie sind fettreich, geben Sie also ein paar und keine Schüssel voll. Füttern Sie nie geröstete, gesalzene oder aromatisierte Kerne.
+amount: Hühner: eine kleine Menge, für die Gruppe gestreut, im Rahmen der 20-Minuten-Leckerli-Menge.
+amount: Pfauen: eine kleine Handvoll für die Gruppe, gestreut, damit die Vögel danach suchen.
+amount: Kerne gehören zum Leckerli-Budget von etwa 10 %. Verwenden Sie sie nicht als Hauptfutter.
+prep: Kaufen Sie einfache, rohe Kerne ohne Salz, Öl oder Aroma. Schwarze Sonnenblumenkerne (Ölsonnenblume) sind die übliche Futtersorte.
+prep: Streuen Sie sie auf den Boden oder geben Sie sie in eine Schale.
+prep: Bewahren Sie sie trocken und in einem geschlossenen Behälter auf, denn feuchte Kerne schimmeln.
+risks: Sonnenblumenkerne sind reich an Fett, eine Gruppe, die überwiegend damit gefüttert wird, gerät aus dem Gleichgewicht und wird schwer. Gesalzene Kerne aus dem Snackregal sind ein Salzproblem: Das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel. Alte oder feuchte Kerne können Schimmel tragen, ein Problem der Futtersicherheit. Küken brauchen ein vollständiges Starterfutter, keine Kerne.
+q: Dürfen Hühner Sonnenblumenkerne mit Schale essen?
+a: Ja, in kleinen Mengen als Leckerli. Hühner können die Schale knacken. Halten Sie sie trocken und ungesalzen.
+q: Dürfen Hühner geröstete, gesalzene Sonnenblumenkerne essen?
+a: Nein. Salz ist für Geflügel schädlich. Verwenden Sie nur rohe, ungesalzene Kerne.
+q: Dürfen Pfauen Sonnenblumenkerne essen?
+a: Ja, ein paar als Leckerli. Für den Rest brauchen Pfauen ein Alleinfutter mit Grünzeug und Insekten.
+## pumpkin
+name: Kürbis
+obj: Kürbis
+lab: Ja
+summary: Rohes oder gekochtes Fruchtfleisch und Kerne sind in Ordnung. Verzierte oder verschimmelte Kürbisse nicht.
+answer: Ja. Rohes oder gekochtes Kürbisfleisch und Kürbiskerne sind für Hühner und Pfauen in Ordnung. Schneiden oder brechen Sie den Kürbis auf, damit die Vögel daran picken können. Füttern Sie keine geschnitzten Kürbisse, die draußen standen, und keine bemalten, gewachsten oder verschimmelten.
+amount: Hühner: ein paar Stücke zum Anpicken oder ein halber kleiner Kürbis für die Gruppe. Kürbis ist ein Gemüse-Leckerli und zählt zur Obergrenze von etwa 10 %.
+amount: Pfauen: ein paar Stücke für die Gruppe. Die Empfehlungen für Pfauen raten zu gehacktem Gemüse als Teil der Ernährung, zusätzlich zu einem Alleinfutter.
+amount: Kerne: eine kleine Menge gestreut ist in Ordnung.
+prep: Waschen Sie die Außenseite.
+prep: Schneiden Sie ihn auf, damit Fruchtfleisch und Kerne erreichbar sind. Ein ganzer Kürbis ist eine geschlossene Kiste.
+prep: Roh ist in Ordnung. Gekocht und abgekühlt, ohne Zucker, Gewürze oder Butter, ebenfalls.
+risks: Frischer Kürbis ist risikoarm. Die Probleme sind Fäulnis und Zusätze: Ein Kürbis, der geschnitzt, beregnet, bemalt oder mit einer Kerze angebrannt wurde, ist kein Futter mehr. Zucker, Salz, Gewürzmischungen und Kuchenfüllung sind kein Vogelfutter. Verdorbene Reste tragen Schimmel und Bakterien, und die Extension-Empfehlungen warnen, dass sie Botulismus auslösen können.
+q: Dürfen Hühner rohen Kürbis essen?
+a: Ja. Rohes Fruchtfleisch und rohe Kerne sind in Ordnung. Schneiden Sie ihn auf, damit die Vögel herankommen.
+q: Dürfen Hühner Kürbiskerne essen?
+a: Ja, ungesalzen. Sie sind ein Leckerli. Als Entwurmungsmittel sind sie nicht belegt.
+q: Dürfen Pfauen Kürbis essen?
+a: Ja. Pfauen dürfen Kürbisfleisch und Kürbiskerne als Ergänzung zu ihrem Alleinfutter fressen.
+## lettuce
+name: Salat
+obj: Salat
+lab: Ja
+summary: Ja, als Grünfutter. Blattsalat oder Romana ist besser als Eisbergsalat, der fast nur aus Wasser besteht.
+answer: Ja. Salat ist ein gutes Grünfutter für Hühner und Pfauen. Dunklere Blätter wie Romana liefern mehr als heller Eisbergsalat, der fast nur aus Wasser besteht. Bieten Sie frische, saubere Blätter nach dem Alleinfutter an, nicht stattdessen.
+amount: Hühner: ein bis zwei Blätter pro Tier oder ein aufgehängter Kopf für die Gruppe. Die Extension-Empfehlungen warnen, dass zu viele Reste und zu viel Grünzeug die Legeleistung senken können.
+amount: Pfauen: eine Handvoll gehackter Blätter für die Gruppe. Die Extension-Empfehlungen für Pfauen nennen ausdrücklich gehacktes Grünzeug und Gemüse zusätzlich zu Getreide und einem Alleinfutter.
+amount: Grünzeug zählt zum Leckerli-Budget von etwa 10 %.
+prep: Spülen Sie die Blätter ab.
+prep: Hacken Sie sie für Küken, Pfauenküken und kleine Vögel. Erwachsene können ein ganzes Blatt oder einen aufgehängten Kopf bepicken.
+prep: Entfernen Sie schlaffe, schleimige oder braune Blätter noch am selben Tag.
+risks: Salat selbst ist risikoarm. Eisbergsalat liefert wenig Nährstoffe und viel Wasser, und zu viel wässriges Grünzeug macht den Kot weich. Welker, schleimiger Salat ist verdorbenes Futter, und die Extension-Empfehlungen sagen, dass man nie verdorbenes Futter geben darf. Waschen Sie Chemikalienreste ab, wenn der Salat aus einer Supermarktpackung oder einem gespritzten Garten stammt.
+q: Dürfen Hühner Salat essen?
+a: Ja. Romana und Blattsalat sind am besten. Eisbergsalat ist erlaubt, enthält aber wenig Nährstoffe.
+q: Ist Eisbergsalat schlecht für Hühner?
+a: Nicht giftig, aber fast nur Wasser und nährstoffarm. Bieten Sie zuerst dunklere Blätter an.
+q: Dürfen Pfauen Salat essen?
+a: Ja. Die Empfehlungen für Pfauen raten zu gehacktem Grünzeug und Gemüse als Teil der Ernährung.
+## blueberries
+name: Heidelbeeren
+obj: Heidelbeeren
+lab: Ja
+summary: Ja. Ein paar frische oder aufgetaute Beeren sind ein gesunder Snack.
+answer: Ja. Heidelbeeren sind für Hühner und Pfauen ein gesunder Snack, wenn sie in Maßen gefüttert werden. Ein paar frische oder aufgetaute Beeren pro Tier genügen völlig. Waschen Sie sie und werfen Sie verschimmelte oder matschige weg.
+amount: Hühner: ein paar Beeren pro Tier. Ein Futtermittelhersteller, der Leckerli-Empfehlungen für Hühner veröffentlicht, nennt Heidelbeeren als Snack für den mäßigen Gebrauch.
+amount: Pfauen: eine kleine Handvoll für die Gruppe.
+amount: Beeren gehören zur Leckerli-Menge von etwa 10 %.
+prep: Spülen Sie frische Beeren ab.
+prep: Gefrorene Beeren sollten aufgetaut sein, damit die Vögel kein Eis fressen.
+prep: Zerdrücken oder halbieren Sie sie für Küken und Pfauenküken, sobald sie alt genug für Leckerlis sind.
+risks: Heidelbeeren sind risikoarm. Sie enthalten Zucker, eine große Menge macht den Kot weich und senkt den Appetit auf Futter. Verschimmelte Beeren sind eine echte Gefahr, weil Schimmelpilzgifte Geflügel krank machen. Marmelade, Kuchenfüllung und gezuckerte Trockenbeeren sind andere Lebensmittel mit zugesetztem Zucker.
+q: Dürfen Hühner Heidelbeeren essen?
+a: Ja. Frisch oder aufgetaut, in Maßen.
+q: Dürfen Hühner gefrorene Heidelbeeren essen?
+a: Ja, aufgetaut. Hartgefrorene Beeren sind schwer zu fressen.
+q: Dürfen Pfauen Heidelbeeren essen?
+a: Ja. Pfauen dürfen ein paar Beeren als Leckerli zusätzlich zu einem Alleinfutter fressen.
+## strawberries
+name: Erdbeeren
+obj: Erdbeeren
+lab: Ja
+summary: Ja. Reife Beeren in kleinen Mengen; vorher waschen.
+answer: Ja. Reife Erdbeeren sind für Hühner und Pfauen ein gesunder Snack, wenn sie in Maßen gefüttert werden. Waschen Sie sie, schneiden Sie große Beeren klein und geben Sie ein paar, keine Schüssel voll. Werfen Sie verschimmeltes oder matschiges Obst weg.
+amount: Hühner: ein bis zwei Beeren pro Tier. Ein großer Futtermittelhersteller zählt Erdbeeren zu den gesunden Snacks für Hühner in Maßen.
+amount: Pfauen: ein paar Beeren pro Tier, große zerkleinert.
+amount: Obst gehört zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie sie gründlich ab, besonders gekaufte Beeren.
+prep: Schneiden Sie große Beeren in Stücke.
+prep: Das frische grüne Blattwerk wird meist mit der Frucht gefressen.
+risks: Frische Erdbeeren sind risikoarm. Der Zucker ist die Hauptgrenze: viel Obst bedeutet wässrigen Kot und weniger Interesse am Futter. Verdorbenes Obst ist gefährlicher als frisches, weil Schimmelpilzgifte Geflügel krank machen. Erdbeermarmelade, Fruchtjoghurt und Desserts sind kein Vogelfutter.
+q: Dürfen Hühner Erdbeeren essen?
+a: Ja. Reife Beeren in Maßen.
+q: Dürfen Hühner das Erdbeergrün essen?
+a: Das frische grüne Blattwerk wird häufig mit der Beere gefressen. Waschen Sie es vorher.
+q: Dürfen Pfauen Erdbeeren essen?
+a: Ja, als kleines Leckerli zusätzlich zu einem Alleinfutter.
+## apples
+name: Äpfel
+obj: Äpfel
+lab: Ja, ohne Kerne
+summary: Fruchtfleisch und Schale sind in Ordnung. Kerngehäuse und Kerne entfernen.
+answer: Ja. Apfelfleisch und Schale sind für Hühner und Pfauen als Leckerli in Ordnung. Entfernen Sie Kerngehäuse und Kerne, denn Apfelkerne enthalten eine Verbindung, die Blausäure freisetzt. Schneiden Sie das Obst in Stücke und geben Sie nur wenig.
+amount: Hühner: ein paar Scheiben oder ein halber Apfel für mehrere Tiere.
+amount: Pfauen: Scheiben oder kleine Stücke für jedes Tier.
+amount: Obst zählt zur Leckerli-Grenze von etwa 10 %. Äpfel sind süß, geben Sie sie also nur in kleinen Mengen.
+prep: Waschen Sie den Apfel.
+prep: Schneiden Sie ihn auf und entfernen Sie Kerngehäuse und Kerne.
+prep: Lassen Sie die Schale dran.
+risks: Apfelkerne enthalten Amygdalin, das beim Zerkleinern Blausäure freisetzt. Ein paar Kerne sind für einen großen Vogel kein Notfall, aber das Entfernen des Kerngehäuses ist eine einfache Absicherung. Verdorbenes, gärendes Fallobst ist das größere praktische Problem: Schimmelpilzgifte machen Geflügel krank, und gärendes Obst kann Beschwerden auslösen. Gesüßtes Apfelmus und Apfelkuchen sind kein Vogelfutter.
+q: Dürfen Hühner Äpfel essen?
+a: Ja. Schneiden Sie Fruchtfleisch und Schale klein, ohne Kerne und Kerngehäuse.
+q: Dürfen Hühner Apfelkerne essen?
+a: Besser nicht. Apfelkerne enthalten eine Verbindung, die Blausäure freisetzt. Entfernen Sie das Kerngehäuse.
+q: Dürfen Pfauen Äpfel essen?
+a: Ja, klein geschnitten und ohne Kerne, als Leckerli zusätzlich zu einem Alleinfutter.
+## bananas
+name: Bananen
+obj: Bananen
+lab: Ja, wenig
+summary: Ein Stück reifes Fruchtfleisch ist in Ordnung. Die Schale ist zäh und oft belastet.
+answer: Ja, in kleinen Mengen. Reifes Bananenfleisch ist für Hühner und Pfauen als gelegentliches Leckerli in Ordnung. Die Schale ist nicht giftig, aber zäh und oft mit Rückständen belastet, weshalb die meisten Halter sie weglassen. Bieten Sie ein paar Stücke an, keine ganze Staude.
+amount: Hühner: ein paar kleine Stücke pro Tier oder eine Banane für eine kleine Gruppe zum Teilen.
+amount: Pfauen: ein paar Stücke pro Tier.
+amount: Bananen sind süß und weich, rechnen Sie sie also zur Leckerli-Menge von etwa 10 %.
+prep: Schälen Sie sie. Das Fruchtfleisch ist der Teil, den man füttern sollte.
+prep: Zerdrücken oder hacken Sie sie für Küken und kleine Vögel.
+prep: Wenn Sie Schale füttern, waschen Sie sie gründlich und hacken Sie sie klein; sie ist schwer verdaulich.
+risks: Bananen sind risikoarm, enthalten aber auch wenig von dem, was Geflügel braucht. Wegen des Zuckers sollten sie ein Leckerli bleiben. Schalen von Supermarktobst können Pestizidrückstände tragen und sind für Vögel schwer abzubauen. Verschimmelte Banane ist verdorbenes Futter. Bananenbrot, Chips und gezuckerte getrocknete Bananen sind kein Vogelfutter.
+q: Dürfen Hühner Bananen essen?
+a: Ja. Reifes Fruchtfleisch in kleinen Stücken als Leckerli.
+q: Dürfen Hühner Bananenschalen essen?
+a: Sie sind nicht giftig, aber zäh und können Rückstände tragen. Die meisten Halter lassen sie weg oder füttern sie gewaschen und klein gehackt.
+q: Dürfen Pfauen Bananen essen?
+a: Ja, ein paar Stücke als Leckerli zusätzlich zu einem Alleinfutter.
+## tomatoes
+name: Tomaten
+obj: Tomaten
+lab: Nur reif
+summary: Reife rote Früchte in kleinen Mengen. Grüne Früchte, Blätter und Stängel sind kein Futter.
+answer: Nur reife, in kleinen Mengen. Ein wenig reife rote Tomate ist für Hühner und Pfauen in Ordnung. Grüne Tomaten, Blätter, Stängel und Ranken enthalten Tomatin, ein Glykoalkaloid vom Solanin-Typ, und gehören nicht ins Futter.
+amount: Hühner: ein paar reife Scheiben für mehrere Tiere, als Leckerli.
+amount: Pfauen: ein paar reife Stücke für die Gruppe.
+amount: Tomaten zählen zur Leckerli-Obergrenze von etwa 10 %. Wählen Sie eine vollreife, rote Frucht.
+prep: Waschen Sie die Frucht.
+prep: Schneiden Sie eine reife Tomate in Stücke oder halbieren Sie eine Kirschtomate.
+prep: Zupfen Sie den grünen Kelch (das Blätterkäppchen) und den Stiel ab.
+risks: Tomaten gehören zu den Nachtschattengewächsen, und die Seiten der Cornell University zu Pflanzengiften nennen Tomaten unter den Pflanzen mit Glykoalkaloiden vom Solanin-Typ. Die grünen Teile enthalten am meisten. Die reife Frucht ist das übliche Leckerli, grüne Früchte, Blätter und Stängel dagegen nicht. Vögel mit Zugang zum Garten picken vielleicht an Tomatenpflanzen, zäunen Sie sie daher ein. Tomatensoße und Ketchup enthalten zusätzlich Salz und Zucker.
+q: Dürfen Hühner Tomaten essen?
+a: Ja, reife rote in kleinen Mengen.
+q: Dürfen Hühner grüne Tomaten essen?
+a: Nein. Grüne Tomaten sowie Blätter und Stängel der Pflanze enthalten Verbindungen vom Solanin-Typ.
+q: Dürfen Pfauen Tomaten essen?
+a: Reife rote Tomate in kleinen Mengen, ja. Halten Sie sie von der Pflanze selbst fern.
+## cucumbers
+name: Gurken
+obj: Gurken
+lab: Ja
+summary: Ja. Ein kühles, wasserreiches Gemüse-Leckerli. Niemals Essiggurken.
+answer: Ja. Frische Gurke ist ein sicheres, wasserreiches Leckerli für Hühner und Pfauen. Schneiden Sie sie in Scheiben oder hängen Sie ein Stück zum Bepicken auf. Füttern Sie keine Essiggurken, denn sie enthalten Salz und Essig.
+amount: Hühner: ein paar Scheiben pro Tier oder eine Gurke für eine kleine Gruppe zum Teilen. Ein großer Futtermittelhersteller nennt Gurken unter den Lieblingen der Hühner.
+amount: Pfauen: ein paar Scheiben oder Stücke für die Gruppe.
+amount: Gurke enthält wenig Nährstoffe, halten Sie sie also innerhalb der Leckerli-Menge von etwa 10 %.
+prep: Waschen Sie sie.
+prep: Schneiden Sie sie in Scheiben, halbieren Sie sie oder hängen Sie sie auf. Schale und Kerne dürfen bleiben.
+prep: Entfernen Sie die Reste, wenn sie weich werden.
+risks: Frische Gurke ist risikoarm. Sie besteht überwiegend aus Wasser, große Mengen machen den Kot weich und liefern kaum Nährstoffe. Essiggurken sind ein Salzproblem: Das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel. Weiche, schleimige, verdorbene Gurke gehört weggeworfen.
+q: Dürfen Hühner Gurken essen?
+a: Ja. Frische Scheiben, mit Schale und Kernen.
+q: Dürfen Hühner Essiggurken essen?
+a: Nein. Salz und Essig sind kein Vogelfutter.
+q: Dürfen Pfauen Gurke essen?
+a: Ja, in Scheiben oder Stücken als Leckerli.
+## potatoes
+name: Kartoffeln
+obj: Kartoffeln
+lab: Nur gekocht
+summary: Einfache gekochte Kartoffel in kleinen Mengen. Nie grün, gekeimt oder rohe Schalen.
+answer: Nur gekocht, und wenig. Einfache gekochte Kartoffel ist für Hühner und Pfauen in kleinen Mengen in Ordnung. Füttern Sie nie grüne Kartoffeln, Keime, Blätter oder rohe Schalen, denn sie enthalten Solanin und Chaconin. Verzichten Sie auf Salz, Butter und Öl.
+amount: Hühner: ein bis zwei Löffel abgekühlte, einfache gekochte Kartoffel pro Tier, ab und zu.
+amount: Pfauen: ein paar Löffel für die Gruppe.
+amount: Kartoffel ist Stärke, rechnen Sie sie also zur Leckerli-Obergrenze von etwa 10 %.
+prep: Verwenden Sie eine Kartoffel ohne grüne Schale und ohne Keime.
+prep: Kochen Sie sie ohne Salz, Butter, Öl oder Gewürze.
+prep: Lassen Sie sie vor dem Servieren abkühlen.
+risks: Die Seiten der Cornell University zu Pflanzengiften nennen Solanin und Chaconin in Kartoffeln als die giftigen Glykoalkaloide. Sie sammeln sich in grüner Schale, Keimen und Blättern. Rohe Schalen sind der übliche Weg, auf dem Vögel sie aufnehmen. Pommes, Chips und Püree mit Butter sind Salz- und Fettprobleme. Verdorbene gekochte Kartoffel bedeutet Schimmel und Bakterien.
+q: Dürfen Hühner Kartoffeln essen?
+a: Gekochte, einfache Kartoffel in kleinen Mengen. Nie grün, gekeimt oder rohe Schalen.
+q: Dürfen Hühner rohe Kartoffeln essen?
+a: Besser nicht. In der rohen Schale konzentriert sich das Solanin, und rohe Kartoffel ist schwer verdaulich.
+q: Dürfen Pfauen Kartoffeln essen?
+a: Gekocht und einfach in kleinen Mengen. Nie grün oder gekeimt.
+## corn
+name: Mais
+obj: Mais
+lab: Ja
+summary: Ja. Gebrochener oder ganzer Mais ist ein normales Streugetreide. Das Risiko ist Schimmel.
+answer: Ja. Mais ist ein normales Getreide für Hühner und Pfauen. Die Extension-Empfehlungen zählen Mais zu den Streukörnern. Füttern Sie trockenen, schimmelfreien Mais in kleinen Mengen am Nachmittag, nach dem Alleinfutter. Verschimmelter Mais ist gefährlich.
+amount: Hühner: nur so viel Streumais, wie die Gruppe in 15 bis 20 Minuten aufbraucht, nach dem Alleinfutter.
+amount: Pfauen: eine kleine Handvoll für die Gruppe. Die Extension-Empfehlungen sagen, dass erwachsene Pfauen ganze Körner bekommen dürfen, Getreide allein aber nicht ausreicht.
+amount: Mais gehört zur Leckerli- und Streugetreide-Menge von etwa 10 %.
+prep: Verwenden Sie trockenen, sauberen Mais ohne muffigen Geruch und ohne verfärbte Körner.
+prep: Maisbruch eignet sich für Küken und kleine Vögel, ganze Körner für Erwachsene. Eintagsküken sollten kein ganzes Korn bekommen.
+prep: Maiskolben, frisch oder einfach gekocht, sind als Leckerli zum Bepicken in Ordnung.
+risks: Schimmel ist das Hauptrisiko. Das Merck Veterinary Manual sagt, dass aflatoxinbildender Schimmel häufig auf Mais, Erdnüssen, Nüssen und Reis wächst und die tolerierbaren Gehalte im Futter sehr niedrig sind. Feuchter Mais im Futterspender oder in einem alten offenen Sack ist die Gefahr. Zu viel Mais, der energiereich und eiweißarm ist, bringt die Ration aus dem Gleichgewicht. Gesalzenes oder gebuttertes Popcorn ist kein Vogelfutter.
+q: Dürfen Hühner Mais essen?
+a: Ja. Gebrochen oder ganz, trocken und schimmelfrei, in kleinen Mengen nach dem Alleinfutter.
+q: Dürfen Hühner Maiskolben essen?
+a: Ja. Frisch oder einfach gekocht, als Leckerli zum Bepicken.
+q: Dürfen Pfauen Mais essen?
+a: Ja. Er ist für Pfauen in kleinen Mengen ein normales Getreide, zusätzlich zu einem Alleinfutter.
+## nuts
+name: Nüsse (Erdnüsse, Walnüsse, Mandeln)
+obj: Nüsse
+lab: Natur, wenige
+summary: Naturbelassene, ungesalzene Nüsse in winzigen Mengen. Gesalzene oder verschimmelte sind tabu.
+answer: Nur naturbelassene, in kleinen Mengen. Ungesalzene Erdnüsse, Walnüsse und süße Mandeln sind für Hühner und Pfauen akzeptable Leckerlis, für kleine Vögel gehackt. Füttern Sie nie gesalzene, aromatisierte oder verschimmelte Nüsse: Schimmel auf Nüssen kann Aflatoxin bilden, ein Gift für Geflügel.
+amount: Hühner: ein paar gehackte Nüsse pro Tier, höchstens ein paarmal pro Woche.
+amount: Pfauen: ein paar Nüsse pro Tier, gehackt oder gebrochen.
+amount: Nüsse sind fettreich, rechnen Sie sie also zur Leckerli-Grenze von etwa 10 % und halten Sie die Portionen klein.
+prep: Verwenden Sie naturbelassene, rohe oder trocken geröstete Nüsse ohne Salz, Öl, Zucker oder Aromen.
+prep: Knacken und hacken oder brechen Sie sie, besonders für Küken, Zwerghühner und junge Vögel.
+prep: Lagern Sie Nüsse trocken und verschlossen. Werfen Sie alle weg, die muffig riechen oder schimmelig aussehen.
+risks: Verschimmelte Nüsse sind das Hauptrisiko. Das Merck Veterinary Manual sagt, dass aflatoxinbildender Aspergillus Erdnüsse und andere Nüsse befällt und schnell hohe Aflatoxinkonzentrationen bilden kann. Gesalzene Nüsse liefern zusätzlich Natrium; das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel. Ganze Nüsse sind für Küken eine Erstickungsgefahr. Nüsse sind fettreich, eine ganze Schüssel bringt die Ration aus dem Gleichgewicht.
+q: Dürfen Hühner Erdnüsse essen?
+a: Ja, naturbelassen und ungesalzen, geschält oder gehackt, und nur wenn sie frisch und schimmelfrei sind.
+q: Dürfen Hühner Walnüsse und Mandeln essen?
+a: Ja, naturbelassen und frisch in kleinen Mengen. Hacken Sie sie für kleine Vögel und meiden Sie Bittermandeln.
+q: Dürfen Pfauen Nüsse essen?
+a: Ein paar naturbelassene, ungesalzene Nüsse als Leckerli. Sie sind fettig, geben Sie sie also selten.
+## cottage-cheese
+name: Hüttenkäse
+obj: Hüttenkäse
+lab: Ja, ein Löffel
+summary: Ein Löffel naturbelassener, ungesalzener Hüttenkäse ist ein Eiweiß-Leckerli. Keine Schüssel Milchprodukte.
+answer: Ja, in kleinen Mengen. Ein Löffel naturbelassener, frischer Hüttenkäse ist für Hühner und Pfauen ein akzeptables Eiweiß-Leckerli. Vögel verdauen Milchprodukte schlecht, bieten Sie also nicht viel an. Lassen Sie gesalzenen, aromatisierten oder abgelaufenen Käse weg.
+amount: Hühner: ein Löffel für mehrere Tiere, ab und zu.
+amount: Pfauen: ein bis zwei Löffel für die Gruppe. Wir haben keine pfauenspezifische Forschung gefunden, der Rat folgt daher den allgemeinen Geflügel-Empfehlungen.
+amount: Milchprodukte gehören in die Leckerli-Grenze von etwa 10 %.
+prep: Wählen Sie nach Möglichkeit naturbelassenen Hüttenkäse ohne zugesetztes Salz, ohne Früchte und ohne Aromen.
+prep: Servieren Sie eine kleine Menge in einer sauberen Schale und entfernen Sie den Rest.
+prep: Füttern Sie nichts, was abgelaufen oder im schlechten Sinn sauer ist.
+risks: Milchprodukte sind keine natürliche Vogelnahrung. Die Extension-Empfehlungen nennen Sauermilch als akzeptabel für Hühner, behandeln aber keinen handelsüblichen Hüttenkäse, der Rat ist daher vorsichtig. Salz ist das praktische Problem: Das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel, und viele Hüttenkäse sind gesalzen. Zu viel Milchprodukt macht den Kot weich. Verdorbene Milchprodukte tragen Bakterien, und die Extension-Empfehlungen sagen, dass man nie verdorbenes Futter geben darf.
+q: Dürfen Hühner Hüttenkäse essen?
+a: Ja, ab und zu ein kleiner Löffel naturbelassener, ungesalzener Hüttenkäse.
+q: Dürfen Hühner Joghurt und Käse essen?
+a: In kleinen Mengen, naturbelassen und ungesalzen. Vögel verdauen Milchprodukte schlecht, geben Sie sie also selten.
+q: Dürfen Pfauen Hüttenkäse essen?
+a: Ein Löffel als gelegentliches Leckerli. Es gibt keine pfauenspezifische Forschung, halten Sie die Menge also klein.
+## avocado
+name: Avocado
+obj: Avocado
+lab: Nicht füttern
+summary: Nicht füttern. Avocado enthält Persin, das das Herz von Vögeln schädigen kann.
+answer: Nein. Füttern Sie Hühnern und Pfauen keine Avocado. Das Merck Veterinary Manual sagt, dass Avocado Persin enthält und bei Vögeln Herzschäden verursachen kann. Hühner scheinen widerstandsfähiger zu sein als Käfigvögel, aber niemand hat eine sichere Dosis nachgewiesen, und Pfauen sind nicht untersucht.
+amount: Hühner: nichts. Einige Fütterungsratgeber nennen das Fruchtfleisch akzeptabel, aber das Merck Veterinary Manual führt Hühner als empfindlich auf, deshalb empfehlen wir es nicht.
+amount: Pfauen: nichts. Wir haben keine Pfauenstudie gefunden, und verwandte Vögel wie Strauße sind in Avocado-Versuchen gestorben.
+amount: Es gibt keine sichere Leckerli-Menge, die man nennen könnte.
+prep: Halten Sie Avocado, Guacamole, Schalen, Kerne und Blätter aus dem Auslauf und vom Komposthaufen fern.
+prep: Werfen Sie sie in den Müll.
+prep: Wenn Sie einen Avocadobaum haben, zäunen Sie ihn gegen Vögel ab; die Blätter sind der giftigste Teil.
+risks: Persin ist das Gift. Das Merck Veterinary Manual führt Hühner, Puten und Strauße als empfindlich auf und sagt, dass Käfigvögel am empfindlichsten scheinen, Hühner und Puten dagegen widerstandsfähiger. Anzeichen bei Vögeln sind Mattigkeit, Atemnot, Appetitlosigkeit und Schwellungen unter der Haut von Hals und Brust. Es gibt keinen Test und kein spezifisches Gegenmittel. Wenn ein Vogel Avocado gefressen hat und krank wirkt, rufen Sie einen Tierarzt mit Vogelerfahrung.
+q: Dürfen Hühner Avocado essen?
+a: Wir empfehlen es nicht. Hühner scheinen widerstandsfähiger zu sein als Käfigvögel, aber das tierärztliche Handbuch führt sie als empfindlich auf.
+q: Dürfen Hühner Avocadoschale oder -kern essen?
+a: Nein. Alle Teile der Avocadopflanze werden mit Vergiftungen in Verbindung gebracht, und Schale und Kern sind das, wovor Fütterungsratgeber am häufigsten warnen.
+q: Dürfen Pfauen Avocado essen?
+a: Nein. Pfauen sind nicht untersucht, und verwandte Vögel wie Strauße sind in Versuchen gestorben.
+## chocolate
+name: Schokolade
+obj: Schokolade
+lab: Nicht füttern
+summary: Nicht füttern. Theobromin und Koffein sind für Vögel giftig.
+answer: Nein. Füttern Sie Hühnern und Pfauen keine Schokolade. Sie enthält Theobromin und Koffein, die für Vögel giftig sind und Zittern, Krampfanfälle und Herzprobleme auslösen können. Dunklere Schokolade und Kakaopulver sind am gefährlichsten.
+amount: Hühner: nichts.
+amount: Pfauen: nichts. Pfauen sind groß, aber es ist keine sichere Dosis bekannt, und ein Vogel, der Schokolade gefressen hat, ist ein Fall für den Tierarzt.
+amount: Kuchen, Kekse und Aufstriche mit Schokolade sind dasselbe Problem.
+prep: Halten Sie Schokolade, Kakao und Backwaren mit Schokolade aus dem Auslauf und vom Komposthaufen fern.
+prep: Wenn ein Vogel etwas frisst, entfernen Sie den Rest und rufen Sie sofort einen Tierarzt oder eine Giftnotrufzentrale an. Warten Sie nicht auf Anzeichen.
+risks: Schokolade enthält Theobromin und Koffein, die Nervensystem und Herz überstimulieren. PetMD, überprüft von einem veterinärmedizinischen Toxikologen, nennt unter den Anzeichen Zittern, Krampfanfälle, schnellen Herzschlag, Herzrhythmusstörungen und Tod und sagt, dass dunklere Schokolade und Kakaopulver am meisten enthalten. Eine begutachtete Übersichtsarbeit zu Vögeln stellt fest, dass die wenigen berichteten Fälle von Schokoladenvergiftung bei Vögeln überwiegend tödlich verliefen. Vögel können schon innerhalb von Stunden Anzeichen zeigen. Eine frühe tierärztliche Behandlung ist wichtig.
+q: Dürfen Hühner Schokolade essen?
+a: Nein. Theobromin und Koffein sind für Vögel giftig.
+q: Dürfen Hühner Schokoladenkuchen oder -kekse essen?
+a: Nein. Sie enthalten Schokolade, Zucker und Fett. Bieten Sie stattdessen Obst oder Gemüse an.
+q: Dürfen Pfauen Schokolade essen?
+a: Nein. Pfauen sind groß, aber es ist keine sichere Dosis bekannt.
+## cabbage
+name: Kohl
+obj: Kohl
+lab: Ja
+summary: Ja. Roher Kohl ist ein gutes Grünfutter; hängen Sie einen Kopf zum Bepicken auf.
+answer: Ja. Roher Kohl ist ein sicheres Grünfutter für Hühner und Pfauen. Bieten Sie frische Blätter an oder hängen Sie einen ganzen Kopf auf, damit die Vögel daran picken können. Halten Sie die Portionen mäßig, denn die Extension-Empfehlungen warnen, dass zu viel Grünzeug und zu viele Reste die Legeleistung senken können.
+amount: Hühner: ein paar Blätter pro Tier oder ein aufgehängter Kopf für die Gruppe. Bleiben Sie bei dem, was die Tiere in etwa 20 Minuten aufbrauchen.
+amount: Pfauen: eine Handvoll gehackter Blätter für die Gruppe. Die Empfehlungen für Pfauen raten zu gehacktem Grünzeug und Gemüse zusätzlich zu einem Alleinfutter.
+amount: Grünzeug zählt zur Leckerli-Obergrenze von etwa 10 %.
+prep: Spülen Sie die Blätter ab.
+prep: Hängen Sie einen ganzen Kopf auf oder hacken Sie ihn für Küken und kleine Vögel.
+prep: Entfernen Sie welke, schleimige oder verschimmelte Blätter noch am selben Tag.
+risks: Frischer Kohl ist risikoarm. Große Mengen verdrängen das Futter und machen den Kot weich. Verdorbener Kohl ist verdorbenes Futter: Die Extension-Empfehlungen sagen, dass man nie verfaulte Reste füttern darf, die Botulismus auslösen können. Intensiv schmeckendes Gemüse kann den Geschmack der Eier beeinflussen, was die Extension-Empfehlungen für Zwiebeln anmerken; halten Sie die Portionen also mäßig, wenn Sie die Eier essen.
+q: Dürfen Hühner rohen Kohl essen?
+a: Ja. Frische Blätter oder ein aufgehängter Kopf, in Maßen.
+q: Dürfen Hühner gekochten Kohl essen?
+a: Ja, einfach und abgekühlt, ohne Salz, Butter oder Öl. Roh ist einfacher und beschäftigt die Vögel.
+q: Dürfen Pfauen Kohl essen?
+a: Ja. Gehacktes Grünzeug gehört neben einem Alleinfutter zur normalen Ernährung von Pfauen.
+## carrots
+name: Karotten
+obj: Karotten
+lab: Ja
+summary: Ja. Roh, gekocht oder das Grün: alles ist in kleinen Mengen in Ordnung.
+answer: Ja. Karotten sind ein sicheres Gemüse für Hühner und Pfauen, roh oder gekocht. Raspeln oder hacken Sie sie, auch das grüne Kraut ist in Ordnung. Sie sind ein Leckerli, kein Grundnahrungsmittel, bieten Sie also ein paar Stücke nach dem Alleinfutter an.
+amount: Hühner: ein paar geraspelte oder gehackte Stücke pro Tier, im Rahmen der 20-Minuten-Leckerli-Grenze. Ein großer Futtermittelhersteller nennt Karotten unter den Lieblingen der Gruppe.
+amount: Pfauen: eine Handvoll gehackter Karotten für die Gruppe, als Teil des Gemüses, das die Extension-Empfehlungen raten.
+amount: Rechnen Sie Karotten zur Leckerli-Grenze von etwa 10 %.
+prep: Waschen oder schrubben Sie sie.
+prep: Raspeln, klein hacken oder dünn schneiden. Ganze harte Karotten sind schwer zu bepicken.
+prep: Gekochte und abgekühlte Karotte ohne Salz oder Butter ist in Ordnung.
+risks: Karotten sind risikoarm. Harte, große Stücke sind für Küken und kleine Vögel schwierig, schneiden Sie sie also klein. Süßes Gemüse in großen Mengen verdrängt ebenfalls das Futter. Verdorbene oder verschimmelte Karotte gehört weggeworfen.
+q: Dürfen Hühner rohe Karotten essen?
+a: Ja. Raspeln oder hacken Sie sie, damit die Vögel sie leicht bepicken können.
+q: Dürfen Hühner Karottengrün essen?
+a: Ja, frisches grünes Kraut wird häufig gefüttert. Waschen Sie es vorher.
+q: Dürfen Pfauen Karotten essen?
+a: Ja, gehackt oder geraspelt, als Leckerli zusätzlich zu einem Alleinfutter.
+## cheese
+name: Käse
+obj: Käse
+lab: Nur wenig
+summary: Ab und zu ein kleines Stück naturbelassener Käse. Salz und Fett sind das Problem.
+answer: Nur wenig. Ein kleines Stück naturbelassener Käse ist für Hühner und Pfauen nicht giftig, aber salzig und fettig, und Vögel verdauen Milchprodukte schlecht. Bieten Sie ein oder zwei Krümel an, nie Schmelzkäse oder aromatisierten Käse.
+amount: Hühner: eine kleine Prise Krümel für die Gruppe, ab und zu.
+amount: Pfauen: eine kleine Prise Krümel für die Gruppe. Wir haben keine pfauenspezifische Forschung gefunden, der Rat folgt daher den allgemeinen Geflügel-Empfehlungen.
+amount: Käse zählt zur Leckerli-Grenze von etwa 10 %, und die meisten Wochen lässt man ihn besser weg.
+prep: Wählen Sie naturbelassenen, milden Käse. Meiden Sie Blauschimmelkäse, Räucherkäse, aromatisierten Käse und Schmelzkäsescheiben.
+prep: Krümeln Sie ihn klein.
+prep: Servieren Sie ihn auf einer sauberen Schale und entfernen Sie den Rest.
+risks: Salz ist das Hauptrisiko: Das Merck Veterinary Manual beschreibt Natriumvergiftungen bei Geflügel, und viele Käsesorten sind salzig. Fett und Laktose machen den Kot weich. Verschimmelter Käse ist Schimmel, was auch immer die Rinde sagt. Pizza, Käsesnacks und Käsekuchen liefern zusätzlich Salz, Fett und Zucker. Die Extension-Empfehlungen raten, fettiges und salziges Futter zu meiden.
+q: Dürfen Hühner Käse essen?
+a: Ab und zu ein wenig naturbelassener Käse. Er ist salzig und fettig, geben Sie ihn also selten.
+q: Dürfen Hühner Käserinde oder verschimmelten Käse essen?
+a: Nein. Werfen Sie verschimmeltes Futter weg; Schimmelpilzgifte machen Geflügel krank.
+q: Dürfen Pfauen Käse essen?
+a: Ein Krümel als seltenes Leckerli. Es gibt keine pfauenspezifische Forschung.
+## eggs
+name: Eier
+obj: Eier
+lab: Nur gekocht
+summary: Gekochtes, abgekühltes, gehacktes Ei ist ein Eiweiß-Leckerli. Rohes Ei lehrt das Eierfressen.
+answer: Ja, gekocht. Ein hartgekochtes oder Rührei, abgekühlt und gehackt, ohne Salz oder Butter, ist für Hühner und Pfauen ein sicheres Eiweiß-Leckerli. Füttern Sie keine rohen Eier: Sie bringen den Vögeln bei, ihr eigenes Gelege zu fressen. Leckerlis bleiben unter 10 %.
+amount: Hühner: ein gehacktes Ei, das sich ein paar Tiere teilen, ab und zu.
+amount: Pfauen: ein gehacktes Ei für die Gruppe. Pfauen fressen Insekten und anderes tierisches Eiweiß, aber die Hauptarbeit leistet ihr Alleinfutter.
+amount: Eier zählen zur Leckerli-Grenze von etwa 10 %.
+prep: Kochen Sie es hart oder braten Sie Rührei ohne Salz, Butter, Milch oder Öl.
+prep: Kühlen Sie es ab und hacken Sie es klein, mit Schale nur, wenn sie sauber ist (siehe den Eierschalen-Ratgeber).
+prep: Servieren Sie es in einer Schale, weit weg vom Nest, und entfernen Sie Reste.
+risks: Das Problem ist das rohe Ei. Unser Eierschalen-Ratgeber erklärt, warum ein zerbrochenes rohes Ei im Nest die Gewohnheit des Eierfressens auslösen kann und warum rohes Eiweiß als regelmäßiges Futter ungeeignet ist. Salziges oder buttriges Rührei ist ein Salz- und Fettproblem. Altes gekochtes Ei verdirbt in der Hitze schnell.
+q: Dürfen Hühner Eier essen?
+a: Ja, gekocht, abgekühlt und gehackt. Rohe Eier können das Eierfressen lehren.
+q: Dürfen Hühner Eierschalen essen?
+a: Ja, wenn sie gewaschen, abgekocht, getrocknet und zerkleinert sind. Die Methode steht in unserem Eierschalen-Ratgeber.
+q: Dürfen Pfauen Eier essen?
+a: Gekochtes Ei in kleinen Mengen ist ein gutes Eiweiß-Leckerli zusätzlich zu einem Alleinfutter.
+## mealworms
+name: Mehlwürmer
+obj: Mehlwürmer
+lab: Ja
+summary: Ja, als Eiweiß-Leckerli. Getrocknet oder lebend, in kleinen Mengen.
+answer: Ja. Mehlwürmer, lebend oder getrocknet, sind für Hühner und Pfauen ein sicheres Eiweiß-Leckerli. Ein Futtermittelhersteller vergleicht Leckerlis wie Mehlwürmer mit Süßigkeiten, geben Sie also nach dem Alleinfutter eine kleine Handvoll und nicht jeden Tag eine Schüssel.
+amount: Hühner: eine kleine Handvoll für die Gruppe, höchstens ein paarmal pro Woche. Leckerlis sollten bei etwa 10 % der Ration bleiben.
+amount: Pfauen: eine kleine Handvoll für die Gruppe. Die Extension-Empfehlungen sagen, dass Pfauen Insekten mögen und sie fressen, wenn es reichlich davon gibt.
+amount: Getrocknete Mehlwürmer sind konzentriert, geben Sie also weniger als von lebenden.
+prep: Kaufen Sie reine getrocknete oder lebende Mehlwürmer im Zoo- oder Futtermittelhandel.
+prep: Streuen Sie sie, damit die Vögel danach suchen.
+prep: Bewahren Sie getrocknete Würmer in einem trockenen, verschlossenen Behälter auf, denn feuchte schimmeln.
+risks: Mehlwürmer sind risikoarm, enthalten aber im Verhältnis zu ihrer Größe viel Eiweiß und Fett, eine Gruppe, die überwiegend mit Würmern gefüttert wird, gerät also aus dem Gleichgewicht. Das Merck Veterinary Manual nennt Schimmelpilzgifte als Ursache für Geflügelkrankheiten, prüfen Sie gelagerte getrocknete Würmer daher. Betrachten Sie Würmer als saisonale Hilfe in der Mauser und kehren Sie dann zum Alleinfutter zurück. Siehe unseren Mauser-Ratgeber.
+q: Dürfen Hühner jeden Tag Mehlwürmer essen?
+a: Eine kleine Handvoll ist in Ordnung, aber Leckerlis sollten bei etwa 10 % der Ration bleiben. Tägliche Schüsseln bringen das Futter aus dem Gleichgewicht.
+q: Dürfen Hühner getrocknete Mehlwürmer essen?
+a: Ja. Geben Sie weniger als von lebenden Würmern, weil getrocknete konzentriert sind, und halten Sie sie trocken.
+q: Dürfen Pfauen Mehlwürmer essen?
+a: Ja. Pfauen mögen Insekten, und Mehlwürmer sind ein praktisches Leckerli.
+## pasta
+name: Nudeln
+obj: Nudeln
+lab: Gekocht, ohne alles
+summary: Ein wenig einfache gekochte Nudeln sind in Ordnung. Ohne Soße, Salz und Käse.
+answer: Nur wenig. Einfache gekochte, abgekühlte Nudeln schaden Hühnern und Pfauen nicht, sind aber stärkehaltiger Füllstoff. Füttern Sie nie Nudeln mit Soße, Salz, Käse, Knoblauch oder Zwiebeln. Rohe trockene Nudeln sind hart und nicht fütterungswert.
+amount: Hühner: ein bis zwei Löffel pro Tier, ab und zu.
+amount: Pfauen: ein paar Löffel für die Gruppe.
+amount: Nudeln zählen zur Leckerli-Grenze von etwa 10 %.
+prep: Kochen Sie sie in reinem Wasser, ohne Salz oder Öl.
+prep: Lassen Sie sie abkühlen und schneiden Sie lange Nudeln klein.
+prep: Servieren Sie sie in einer sauberen Schale und räumen Sie Reste noch am selben Tag weg.
+risks: Nudeln vom Teller enthalten meist Salz, Öl, Tomatensoße, Knoblauch oder Zwiebeln. Salz ist in hohen Dosen ein Gift für Geflügel, und Knoblauch und Zwiebeln sind giftig. Alte gekochte Nudeln verderben schnell. Nudeln bestehen überwiegend aus Stärke, viele davon verdünnen also die Nährstoffe des Alleinfutters.
+q: Dürfen Hühner gekochte Nudeln essen?
+a: Ja, einfach und abgekühlt, in kleinen Mengen.
+q: Dürfen Hühner Nudeln mit Soße essen?
+a: Nein. Soße enthält meist Salz, Zucker, Knoblauch oder Zwiebeln.
+q: Dürfen Hühner rohe Spaghetti essen?
+a: Sie sind hart und nicht fütterungswert. Einfache gekochte Nudeln sind leichter.
+## onions
+name: Zwiebeln
+obj: Zwiebeln
+lab: Nicht füttern
+summary: Nicht füttern. Zwiebeln können rote Blutkörperchen schädigen und den Geschmack der Eier verderben.
+answer: Nein. Füttern Sie Hühnern und Pfauen keine Zwiebeln. Zwiebeln und andere Lauchgewächse (Allium) können in großen Mengen rote Blutkörperchen schädigen und Blutarmut verursachen, und die Extension-Empfehlungen sagen, dass intensiv schmeckende Reste wie Zwiebeln den Geschmack der Eier beeinflussen können. Roh oder gekocht, meiden Sie sie.
+amount: Hühner: nichts. Ein kleiner versehentlicher Happen macht wahrscheinlich keine Probleme, aber es gibt keinen Grund, Zwiebeln anzubieten.
+amount: Pfauen: nichts. Wir haben keine Pfauenstudie gefunden, es gilt also die vorsichtige Antwort.
+amount: Auch gekochte Gerichte mit Zwiebeln zählen: Suppen, Soßen und Nudeln.
+prep: Halten Sie Zwiebelschalen, Reste und gekochte Gerichte mit Zwiebeln aus dem Auslauf und vom Komposthaufen fern.
+prep: Werfen Sie sie in den Müll.
+prep: Wenn ein Vogel eine große Menge gefressen hat, achten Sie in den nächsten Tagen auf blasse Kämme, Schwäche oder Atemnot und rufen Sie einen Tierarzt.
+risks: Das Merck Veterinary Manual beschreibt die Allium-Vergiftung: Schwefelverbindungen oxidieren rote Blutkörperchen, und Anzeichen wie Schwäche und Blässe treten einige Tage nach dem Verzehr einer großen Menge auf. Es berichtet über Vergiftungen bei Nutztieren, und eine tierärztliche Studie, in der Zuchtgänsen Frühlingszwiebeln gefüttert wurden, fand Blutarmut und Leberschäden. Der Geschmack ist für Eieresser das praktische Problem: Die Extension-Empfehlungen raten, Legehennen keine Reste mit starkem Geschmack wie Zwiebeln zu füttern.
+q: Dürfen Hühner Zwiebeln essen?
+a: Wir empfehlen es nicht. Zwiebeln können in großen Mengen Blutarmut verursachen und den Geschmack der Eier verderben.
+q: Dürfen Hühner gekochte Zwiebeln essen?
+a: Nein. Gekochte und getrocknete Zwiebel ist für empfindliche Tiere weiterhin giftig.
+q: Dürfen Pfauen Zwiebeln essen?
+a: Nein. Pfauen sind nicht untersucht, meiden Sie sie also.
+## garlic
+name: Knoblauch
+obj: Knoblauch
+lab: Nicht füttern
+summary: Nicht als Leckerli füttern. Knoblauch ist ein Allium und kann rote Blutkörperchen schädigen.
+answer: Nein. Füttern Sie Hühnern und Pfauen keinen Knoblauch als Leckerli. Er ist wie die Zwiebel ein Lauchgewächs, und das Merck Veterinary Manual sagt, dass Knoblauch bei Tieren 3- bis 5-mal giftiger ist als Zwiebel. Knoblauch beeinflusst außerdem den Geschmack der Eier, und seine gesundheitlichen Versprechen sind unbewiesen.
+amount: Hühner: nichts, weder als Leckerli noch als Ergänzung.
+amount: Pfauen: nichts. Es gibt keine Pfauenstudie.
+amount: Knoblauchbrot, Knoblauchsoße und Knoblauchpulver zählen ebenfalls.
+prep: Halten Sie Knoblauch und Gerichte mit Knoblauch von Futterspendern und Kompost fern.
+prep: Werfen Sie Reste in den Müll.
+prep: Wenn ein Vogel viel gefressen hat, rufen Sie einen Tierarzt und achten Sie auf blasse Kämme und Schwäche.
+risks: Das Merck Veterinary Manual sagt, dass Knoblauch und Zwiebel die Allium-Pflanzen sind, die am häufigsten mit Vergiftungen in Verbindung gebracht werden, und dass Knoblauch 3- bis 5-mal giftiger ist als Zwiebel. Es beschreibt eine Schädigung der roten Blutkörperchen, die erst Tage später sichtbar wird. Knoblauch ist ein beliebtes Hausmittel gegen Würmer und Milben, aber wir haben keinen tierärztlichen Beleg gefunden, dass es bei Geflügel wirkt. Ein großer Futtermittelhersteller nennt Knoblauch und Zwiebeln als die beiden häufigsten Ursachen für Eier mit Fehlgeschmack.
+q: Dürfen Hühner Knoblauch essen?
+a: Wir empfehlen es nicht. Knoblauch ist ein Allium, kann rote Blutkörperchen schädigen und beeinflusst den Geschmack der Eier.
+q: Ist Knoblauch ein natürliches Wurmmittel für Hühner?
+a: Wir haben keinen tierärztlichen Beleg gefunden, dass er wirkt. Fragen Sie stattdessen einen Tierarzt nach einer Kotprobe.
+q: Dürfen Pfauen Knoblauch essen?
+a: Nein. Pfauen sind nicht untersucht, meiden Sie ihn also.
+## oranges
+name: Orangen (Zitrusfrüchte)
+obj: Orangen
+lab: Nur wenig
+summary: Ein paar Spalten sind in Ordnung, wenn die Vögel sie mögen. Zitrusfrüchte sind sauer.
+answer: Ja, in kleinen Mengen. Eine Expertenantwort von Ask Extension sagt, dass Hühner Zitrusfrüchte fressen dürfen, aber sehr saures Futter oft verweigern. Bieten Sie ein paar geschälte Spalten von Orange, Mandarine oder Grapefruit an und schauen Sie, ob die Vögel sie wollen. Halten Sie die Portionen klein.
+amount: Hühner: ein paar Spalten für die Gruppe, als seltenes Leckerli.
+amount: Pfauen: ein paar Spalten für die Gruppe. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Obst zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Schälen Sie die Frucht und teilen Sie sie in Spalten.
+prep: Entfernen Sie die Kerne für kleine Vögel, wenn Sie möchten.
+prep: Meiden Sie kandierte Produkte, Früchte in Sirup oder Säfte.
+risks: Zitrusfrüchte werden in den geprüften Extension-Quellen nicht als giftig aufgeführt. Sie sind sauer und zuckerhaltig, die Vögel lassen sie daher oft liegen, und große Mengen können den Kot weich machen. Einige Webseiten behaupten, Zitrusfrüchte führten zu dünnen Eierschalen; wir haben dafür keine tierärztliche Quelle gefunden, betrachten Sie es also als unbewiesen. Faules Obst ist die eigentliche Gefahr.
+q: Dürfen Hühner Orangen essen?
+a: Ja, ein paar geschälte Spalten. Hühner verweigern sehr saures Futter oft.
+q: Dürfen Hühner Orangenschalen essen?
+a: Sie sind zäh und bitter und können Wachs oder Rückstände tragen. Die meisten Halter lassen sie weg.
+q: Dürfen Pfauen Orangen essen?
+a: Ein paar Spalten als Leckerli sind in Ordnung. Es gibt keine pfauenspezifische Forschung.
+## mango
+name: Mango
+obj: Mango
+lab: Ja, wenig
+summary: Reifes Fruchtfleisch in kleinen Stücken. Den großen Kern entfernen.
+answer: Ja, in kleinen Mengen. Reifes Mangofleisch ist ein zuckerhaltiges Leckerli, das Hühner und Pfauen in kleinen Stücken fressen dürfen. Entfernen Sie den großen Kern, schneiden Sie die Frucht klein und geben Sie nur wenig, denn Mango enthält viel Zucker.
+amount: Hühner: ein paar kleine Stücke pro Tier.
+amount: Pfauen: ein paar Stücke pro Tier. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Obst zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Schälen Sie sie, wenn Sie möchten, und lösen Sie das Fruchtfleisch vom Kern.
+prep: Schneiden Sie es in kleine Stücke.
+prep: Werfen Sie den Kern und überreifes oder gärendes Obst weg.
+risks: Mango ist risikoarm, aber sehr süß, zu viel bedeutet also weichen Kot und eine Gruppe, die ihr Futter links liegen lässt. Gärendes oder verschimmeltes Obst ist verdorbenes Futter. Getrocknete Mango und Mangoprodukte sind konzentrierter Zucker und enthalten oft zugesetzten Zucker oder Sulfite, lassen Sie sie also weg.
+q: Dürfen Hühner Mango essen?
+a: Ja, reifes Fruchtfleisch in kleinen Stücken, als Leckerli.
+q: Dürfen Hühner Mangoschale essen?
+a: Die Schale ist zäh. Die meisten Halter füttern nur das Fruchtfleisch.
+q: Dürfen Pfauen Mango essen?
+a: Ein paar kleine Stücke sind als gelegentliches Leckerli in Ordnung.
+## pineapple
+name: Ananas
+obj: Ananas
+lab: Ja, wenig
+summary: Reifes Fruchtfleisch in kleinen Stücken. Die zähe Schale und den Strunk weglassen.
+answer: Ja, in kleinen Mengen. Reifes Ananasfleisch ist ein sicheres, säuerliches, zuckerhaltiges Leckerli für Hühner und Pfauen. Bieten Sie kleine Stücke an und lassen Sie die stachelige Schale und den holzigen Strunk weg. Wie bei allen zitrusähnlichen Früchten können die Vögel sie verweigern.
+amount: Hühner: ein paar kleine Stücke pro Tier, ab und zu.
+amount: Pfauen: ein paar Stücke pro Tier. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Obst zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Schneiden Sie Schale und zähen Strunk ab.
+prep: Hacken Sie das Fruchtfleisch klein.
+prep: Entfernen Sie Reste, die zu gären beginnen.
+risks: Ananas wird in den geprüften Quellen nicht als giftig aufgeführt. Sie ist sauer und zuckerhaltig, zu viel macht den Kot weich. Schale und Strunk sind schwer zu fressen. Ananas aus der Dose in Sirup und Saft enthalten zugesetzten Zucker und sind kein Vogelfutter.
+q: Dürfen Hühner Ananas essen?
+a: Ja, reifes Fruchtfleisch in kleinen Stücken.
+q: Dürfen Hühner Ananasschale oder -strunk essen?
+a: Sie sind zäh und nicht fütterungswert. Bieten Sie das weiche Fruchtfleisch an.
+q: Dürfen Pfauen Ananas essen?
+a: Ein paar kleine Stücke sind als gelegentliches Leckerli in Ordnung.
+## peppers
+name: Paprika
+obj: Paprika
+lab: Nur reife Frucht
+summary: Reife Frucht ist in Ordnung. Paprikablätter, Stängel und unreife Teile nicht.
+answer: Nur die reife Frucht. Reife Paprika sind für Hühner und Pfauen ein sicheres Leckerli. UF/IFAS Extension führt Paprikablätter unter den Nachtschattenteilen auf, die man nicht füttern soll; halten Sie die Vögel also von Paprikapflanzen fern und bieten Sie nur die reife Frucht an.
+amount: Hühner: ein paar Streifen oder eine Paprika, die sich mehrere Tiere teilen.
+amount: Pfauen: ein paar Streifen oder Stücke für die Gruppe.
+amount: Paprika zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Waschen Sie die Paprika.
+prep: Schneiden Sie sie in Streifen oder Stücke. Die Kerne werden häufig mitgefüttert.
+prep: Entfernen Sie Stiele, Blätter und Kelch und füttern Sie keine unreifen grünen Früchte von der Pflanze.
+risks: Paprika gehören zu den Nachtschattengewächsen. UF/IFAS Extension sagt, dass man nie Nachtschattenblätter füttern soll, auch nicht von Paprika. Die Blätter sind der Teil, den man meiden muss, wie bei Tomate und Kartoffel (siehe die Seite der Cornell University zu Alkaloiden vom Solanin-Typ). Scharfe Paprika werden oft als harmlos für Vögel beschrieben, die sich an Capsaicin nicht zu stören scheinen, doch sie bringen keinen Fütterungsnutzen, bieten Sie also milde Paprika an.
+q: Dürfen Hühner Paprika essen?
+a: Ja, reife Frucht als Leckerli. Lassen Sie Stiele und Blätter weg.
+q: Dürfen Hühner scharfe Paprika essen?
+a: Sie werden oft als harmlos für Vögel beschrieben, aber ein Nutzen ist nicht belegt. Milde Paprika sind das sicherere Leckerli.
+q: Dürfen Hühner Paprikablätter oder -pflanzen fressen?
+a: Nein. UF/IFAS Extension führt Paprikablätter unter den Nachtschattenteilen auf, die man nicht füttern soll.
+## celery
+name: Sellerie
+obj: Sellerie
+lab: Ja
+summary: Ja. Kurz hacken; er besteht fast nur aus Wasser.
+answer: Ja. Sellerie (Stangensellerie) ist ein sicheres, wasserreiches Gemüse für Hühner und Pfauen. Hacken Sie Stangen und Blätter in kurze Stücke, denn lange, faserige Stücke sind schwer zu schlucken. Er liefert wenig Nährstoffe, bieten Sie ihn also als kleine Ergänzung an.
+amount: Hühner: ein paar gehackte Stücke pro Tier, im Rahmen der 20-Minuten-Leckerli-Grenze.
+amount: Pfauen: eine Handvoll gehackter Sellerie für die Gruppe, als Teil des gehackten Gemüses.
+amount: Sellerie zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie Stangen und Blätter ab.
+prep: Hacken Sie sie in kurze Stücke von ein bis zwei Zentimetern.
+prep: Entfernen Sie welke Stücke.
+risks: Sellerie ist risikoarm. Er besteht überwiegend aus Wasser, große Mengen liefern also wenig Nährstoffe und machen den Kot weich. Welker oder schleimiger Sellerie ist verdorbenes Futter, und verrottende Reste können laut den Extension-Empfehlungen Botulismus auslösen.
+q: Dürfen Hühner Sellerie essen?
+a: Ja, kurz gehackt, als kleine Ergänzung.
+q: Dürfen Hühner Selleriegrün essen?
+a: Ja. Frische Blätter sind in Ordnung.
+q: Dürfen Pfauen Sellerie essen?
+a: Ja, gehackt, als Teil des Gemüses zusätzlich zu einem Alleinfutter.
+## spinach
+name: Spinat
+obj: Spinat
+lab: Ja
+summary: Ja, in Maßen. Bieten Sie Abwechslung beim Grünzeug, nicht nur Spinat.
+answer: Ja. Spinat ist in Maßen ein sicheres Blattgemüse für Hühner und Pfauen. Mischen Sie ihn mit anderem Grünzeug, statt ihn zum Hauptgrün zu machen, denn die Extension-Empfehlungen warnen, dass zu viel Grünzeug die Legeleistung senken kann.
+amount: Hühner: ein paar Blätter pro Tier, als eines von mehreren Grünfuttern. Dunkles Blattgemüse steht auf der Liste guter Grünfutter eines Futtermittelherstellers.
+amount: Pfauen: eine Handvoll gehackter Blätter für die Gruppe; die Extension-Empfehlungen sagen, dass Pfauen gehacktes Grünzeug und Gemüse brauchen.
+amount: Grünzeug zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie die Blätter ab.
+prep: Hacken Sie sie für Küken und kleine Vögel oder geben Sie Erwachsenen ganze Blätter.
+prep: Entfernen Sie welke Blätter.
+risks: Frischer Spinat ist risikoarm. Die Extension-Empfehlungen sagen, dass zu viel Grünzeug die Legeleistung senken kann, weil es das Futter verdrängt. Welker, schleimiger Spinat ist verdorbenes Futter. Waschen Sie Gartenchemikalien ab.
+q: Dürfen Hühner Spinat essen?
+a: Ja, frische Blätter in Maßen.
+q: Dürfen Hühner gekochten Spinat essen?
+a: Einfach und abgekühlt, ja. Roh ist leichter.
+q: Dürfen Pfauen Spinat essen?
+a: Ja. Blattgemüse gehört zur normalen Ernährung von Pfauen.
+## broccoli
+name: Brokkoli
+obj: Brokkoli
+lab: Ja
+summary: Ja. Röschen und Strunk, roh oder gekocht.
+answer: Ja. Brokkoli ist ein sicheres Gemüse für Hühner und Pfauen, roh oder gekocht. Bieten Sie Röschen, Blätter oder einen gehackten Strunk an. Halten Sie die Portionen klein und innerhalb der Leckerli-Grenze von etwa 10 % der Ration.
+amount: Hühner: ein paar Röschen pro Tier oder ein aufgehängter Kopf für die Gruppe. Ein Futtermittelhersteller nennt Brokkoli unter den Lieblingen der Gruppe.
+amount: Pfauen: eine Handvoll gehackter Brokkoli für die Gruppe.
+amount: Brokkoli zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie ihn ab.
+prep: Hängen Sie einen Kopf auf oder hacken Sie die Strünke klein.
+prep: Gekocht und abgekühlt, ohne Salz oder Butter, ist ebenfalls in Ordnung.
+risks: Brokkoli ist risikoarm. Harte Strünke müssen für kleine Vögel gehackt werden. Große Mengen verdrängen das Futter. Verdorbener Brokkoli ist verdorbenes Futter und gehört weggeworfen.
+q: Dürfen Hühner Brokkoli essen?
+a: Ja, roh oder gekocht, Röschen und gehackte Strünke.
+q: Dürfen Hühner Brokkolistrunk essen?
+a: Ja, klein gehackt.
+q: Dürfen Pfauen Brokkoli essen?
+a: Ja, gehackt, als Teil des Gemüses zusätzlich zu einem Alleinfutter.
+## kale
+name: Grünkohl
+obj: Grünkohl
+lab: Ja
+summary: Ja. Eines der Grünfutter, die Futtermittelhersteller für Hühner nennen.
+answer: Ja. Grünkohl ist ein sicheres Blattgemüse für Hühner und Pfauen. Ein großer Futtermittelhersteller nennt ihn unter den guten Grünfuttern für Hühner. Hängen Sie ein Bund auf oder hacken Sie die Blätter und halten Sie Grünzeug als kleine Ergänzung zum Alleinfutter.
+amount: Hühner: ein paar Blätter pro Tier oder ein aufgehängtes Bund für die Gruppe.
+amount: Pfauen: eine Handvoll gehackter Grünkohl für die Gruppe.
+amount: Grünzeug zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie die Blätter ab.
+prep: Hängen Sie ein Bund auf oder hacken Sie es für kleinere Vögel.
+prep: Entfernen Sie zähe, alte Stiele, wenn die Vögel sie ignorieren.
+risks: Grünkohl ist risikoarm. Die Extension-Empfehlungen sagen, dass zu viel Grünzeug die Legeleistung senken kann, weil es das Futter verdrängt. Welke oder schleimige Blätter sind verdorbenes Futter. Waschen Sie Blätter aus dem Garten.
+q: Dürfen Hühner Grünkohl essen?
+a: Ja. Rohe Blätter sind ein gutes Grünfutter.
+q: Dürfen Hühner Grünkohlstiele essen?
+a: Ja, gehackt, wenn sie sie fressen.
+q: Dürfen Pfauen Grünkohl essen?
+a: Ja. Gehacktes Grünzeug gehört zur Ernährung von Pfauen.
+## peas
+name: Erbsen
+obj: Erbsen
+lab: Ja, frisch
+summary: Frische oder aufgetaute grüne Erbsen sind in Ordnung. Getrocknete Erbsen wie Bohnen kochen.
+answer: Ja. Frische oder aufgetaute grüne Erbsen sind für Hühner und Pfauen ein sicheres Leckerli. Bieten Sie eine kleine Handvoll an. Getrocknete Erbsen und andere getrocknete Hülsenfrüchte müssen gekocht sein: UF/IFAS Extension und ein Futtermittelhersteller warnen vor rohen, getrockneten oder nicht durchgegarten Bohnen.
+amount: Hühner: eine kleine Handvoll grüne Erbsen für mehrere Tiere.
+amount: Pfauen: eine Handvoll für die Gruppe.
+amount: Erbsen zählen zur Leckerli-Grenze von etwa 10 %.
+prep: Verwenden Sie frische Erbsen oder gefrorene, auf Zimmertemperatur aufgetaute Erbsen.
+prep: Palen Sie frische Schoten aus, wenn die Vögel damit Mühe haben.
+prep: Kochen Sie getrocknete Erbsen gründlich und lassen Sie sie vor dem Servieren abkühlen.
+risks: Frische grüne Erbsen sind risikoarm. Das Problem sind rohe, getrocknete oder nicht durchgegarte Hülsenfrüchte: Die Hinweise eines Futtermittelherstellers sagen, dass nicht durchgegarte oder getrocknete Bohnen Hämagglutinin enthalten, das die Verdauung hemmen kann. Gesalzene Dosenerbsen liefern zusätzlich Natrium, und verdorbene Erbsen tragen Schimmel.
+q: Dürfen Hühner Erbsen essen?
+a: Ja, frische oder aufgetaute grüne Erbsen in kleinen Mengen.
+q: Dürfen Hühner gefrorene Erbsen essen?
+a: Ja, aufgetaut. Hartgefrorene Erbsen sind schwer zu bepicken.
+q: Dürfen Pfauen Erbsen essen?
+a: Ja, eine kleine Handvoll grüne Erbsen ist ein gutes Leckerli.
+## beans
+name: Bohnen
+obj: Bohnen
+lab: Nur gekocht
+summary: Gekochte Bohnen ja. Rohe, getrocknete oder nicht durchgegarte Bohnen sind schädlich.
+answer: Nur gekocht. Gründlich gekochte Bohnen sind für Hühner und Pfauen in kleinen Mengen in Ordnung. Rohe, getrocknete oder nicht durchgegarte Bohnen sind schädlich: Ein Futtermittelhersteller erklärt, dass sie Hämagglutinin enthalten, und UF/IFAS Extension führt sie unter den Lebensmitteln auf, die man nie füttern soll.
+amount: Hühner: ein bis zwei Löffel einfache gekochte Bohnen pro Tier, ab und zu.
+amount: Pfauen: ein paar Löffel für die Gruppe. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Frische grüne Bohnen (Schoten) sind ein eigenes, sichereres Leckerli.
+prep: Kochen Sie getrocknete Bohnen, bis sie vollständig weich sind.
+prep: Lassen Sie sie abkühlen und servieren Sie sie ohne Salz, Soße oder Zwiebeln.
+prep: Servieren Sie nie rohe oder nur eingeweichte Bohnen.
+risks: Rohe und nicht durchgegarte Bohnen enthalten Lektine wie Hämagglutinin, das laut der Ernährungsberaterin von Purina die Verdauung von allem hemmen kann, was der Vogel frisst, und UF/IFAS Extension führt rohe, getrocknete oder nicht durchgegarte Bohnen unter den Lebensmitteln auf, die man nie füttern soll. Dosenbohnen enthalten oft Salz und Soße. Baked Beans liefern zusätzlich Zucker und Zwiebeln.
+q: Dürfen Hühner rohe Bohnen essen?
+a: Nein. Rohe und getrocknete Bohnen enthalten Stoffe, die die Verdauung stören, und stehen auf der Liste der Lebensmittel, die man nie füttern soll.
+q: Dürfen Hühner gekochte Bohnen essen?
+a: Ja, einfach und gut durchgegart, in kleinen Mengen.
+q: Dürfen Hühner grüne Bohnen essen?
+a: Frische grüne Bohnenschoten werden häufig in kleinen Mengen gefüttert. Sie sind nicht dasselbe wie getrocknete Bohnen.
+## cherries
+name: Kirschen
+obj: Kirschen
+lab: Ohne Stein
+summary: Fruchtfleisch in kleinen Mengen. Nie die Steine oder Kerne.
+answer: Nur das Fruchtfleisch, ohne Stein. Kirschfleisch ist für Hühner und Pfauen in kleinen Mengen ein süßes Leckerli. Kirschsteine und -kerne enthalten Amygdalin, das Blausäure freisetzt; entfernen Sie also jeden Stein und halten Sie die Vögel vom Fallobst der Kirschbäume fern.
+amount: Hühner: ein paar entsteinte Kirschen pro Tier, als seltenes Leckerli.
+amount: Pfauen: ein paar entsteinte Kirschen pro Tier. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Rechnen Sie sie zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie die Früchte ab.
+prep: Entfernen Sie Stein und Stiel; halbieren Sie die Kirschen für kleine Vögel.
+prep: Sammeln Sie Fallobst vom Boden auf, damit die Vögel keine ganzen Kirschen mit Stein verschlucken.
+risks: Die Steine von Steinobst enthalten Amygdalin, ein cyanogenes Glykosid. Ein tierärztlicher Artikel der UC Davis sagt, es zerfalle bei der Verdauung zu Blausäure, und rät, alle Steine und Kerne zu entfernen; PetMD führt Kirschsteine und -kerne unter den für Vögel giftigen Lebensmitteln auf. Hühner, die eine tödliche Dosis erhalten, sterben innerhalb von Minuten. Auch Kirschblätter und welkes Laub sind ein Risiko.
+q: Dürfen Hühner Kirschen essen?
+a: Ja, entsteint und in kleinen Mengen.
+q: Dürfen Hühner Kirschkerne essen?
+a: Nein. Die Steine enthalten Amygdalin, das Blausäure freisetzt.
+q: Dürfen Pfauen Kirschen essen?
+a: Entsteinte Kirschen als seltenes Leckerli. Entfernen Sie jeden Stein.
+## peaches
+name: Pfirsiche
+obj: Pfirsiche
+lab: Ohne Stein
+summary: Reifes Fruchtfleisch in kleinen Mengen. Der Stein ist giftig.
+answer: Nur das Fruchtfleisch, ohne Stein. Reifes Pfirsichfleisch ist für Hühner und Pfauen in kleinen Mengen ein süßes Leckerli. Der Pfirsichstein enthält Amygdalin, das Blausäure freisetzt; lassen Sie die Vögel ihn also nie anpicken oder verschlucken.
+amount: Hühner: ein paar Scheiben pro Tier, als seltenes Leckerli.
+amount: Pfauen: ein paar Scheiben pro Tier. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Rechnen Sie Pfirsiche zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie die Früchte ab.
+prep: Schneiden Sie das Fruchtfleisch vom Stein und entsorgen Sie den Stein außer Reichweite der Vögel.
+prep: Entfernen Sie überreifes, gärendes Obst.
+risks: Ein tierärztlicher Artikel der UC Davis nennt Pfirsichsteine unter den Steinobstkernen, die Amygdalin enthalten, das zu Blausäure zerfällt, und PetMD sagt, dass Steine und Kerne von Pfirsichen nicht an Vögel verfüttert werden sollten. Ganze Pfirsiche, die unter einem Baum liegen, enthalten noch den Stein. Von Wespen befallenes oder gärendes Fallobst ist verdorbenes Futter.
+q: Dürfen Hühner Pfirsiche essen?
+a: Ja, das Fruchtfleisch ohne Stein.
+q: Dürfen Hühner Pfirsichsteine essen?
+a: Nein. Der Stein enthält Amygdalin, das Blausäure freisetzt.
+q: Dürfen Pfauen Pfirsiche essen?
+a: Nur das Fruchtfleisch, in kleinen Mengen.
+## plums
+name: Pflaumen
+obj: Pflaumen
+lab: Ohne Stein
+summary: Fruchtfleisch in kleinen Mengen. Den Stein entfernen.
+answer: Nur das Fruchtfleisch, ohne Stein. Reifes Pflaumenfleisch ist für Hühner und Pfauen in kleinen Mengen ein süßes Leckerli. Pflaumensteine enthalten Amygdalin, das Blausäure freisetzt; schneiden Sie die Frucht also auf und entsorgen Sie den Stein, bevor Sie sie anbieten.
+amount: Hühner: ein paar Scheiben pro Tier, als seltenes Leckerli.
+amount: Pfauen: ein paar Scheiben pro Tier. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Rechnen Sie Pflaumen zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie die Früchte ab.
+prep: Schneiden Sie das Fruchtfleisch vom Stein und entsorgen Sie den Stein.
+prep: Harken Sie heruntergefallene Pflaumen zusammen, die faulen oder gären.
+risks: Ein tierärztlicher Artikel der UC Davis nennt Pflaumensteine unter den Steinen, die Amygdalin, ein cyanogenes Glykosid, enthalten, und PetMD rät davon ab, Vögeln Steine und Kerne von Pflaumen zu füttern. Pflaumen sind zuckerhaltig, und gärendes Fallobst ist verdorbenes Futter.
+q: Dürfen Hühner Pflaumen essen?
+a: Ja, entsteint und in kleinen Mengen.
+q: Dürfen Hühner Pflaumensteine essen?
+a: Nein. Pflaumensteine enthalten Amygdalin, das Blausäure freisetzt.
+q: Dürfen Pfauen Pflaumen essen?
+a: Nur das Fruchtfleisch, in kleinen Mengen.
+## raspberries
+name: Himbeeren
+obj: Himbeeren
+lab: Ja
+summary: Ja. Ein paar reife Beeren sind ein gesunder Snack.
+answer: Ja. Himbeeren sind für Hühner und Pfauen in kleinen Mengen ein gesunder Snack. Bieten Sie nach dem Alleinfutter ein paar frische oder aufgetaute Beeren an und werfen Sie verschimmelte oder matschige weg. Sie zählen zur Leckerli-Grenze von 10 %.
+amount: Hühner: ein paar Beeren pro Tier. Ein Futtermittelhersteller nennt Beeren wie Erdbeeren und Heidelbeeren als Snacks für den mäßigen Gebrauch, und Himbeeren werden genauso behandelt.
+amount: Pfauen: eine kleine Handvoll für die Gruppe.
+amount: Beeren zählen zur Leckerli-Grenze von etwa 10 %.
+prep: Spülen Sie frische Beeren ab.
+prep: Tauen Sie gefrorene auf.
+prep: Entfernen Sie verschimmelte Beeren.
+risks: Himbeeren sind risikoarm. Sie enthalten Zucker, eine große Schüssel macht den Kot weich und senkt den Appetit auf Futter. Verschimmelte Beeren sind eine echte Gefahr, weil Schimmelpilzgifte Geflügel krank machen. Marmelade und gezuckerte Produkte sind kein Vogelfutter.
+q: Dürfen Hühner Himbeeren essen?
+a: Ja, ein paar frische oder aufgetaute Beeren.
+q: Dürfen Hühner Himbeerblätter essen?
+a: Frische Blätter werden von freilaufenden Vögeln häufig angeknabbert. Halten Sie sie von gespritzten Pflanzen fern.
+q: Dürfen Pfauen Himbeeren essen?
+a: Ja, ein paar als Leckerli zusätzlich zu einem Alleinfutter.
+## raisins
+name: Rosinen
+obj: Rosinen
+lab: Sehr wenige
+summary: Ein paar als seltenes Leckerli. Sie sind konzentrierter Zucker.
+answer: Nur ein paar. Rosinen sind für Hühner und Pfauen nicht giftig, aber getrocknete Trauben mit konzentriertem Zucker; geben Sie also nur ein paar als seltenes Leckerli. Die Warnung vor Rosinen, die es gibt, gilt für Hunde, nicht für Geflügel.
+amount: Hühner: zwei bis drei Rosinen pro Tier, ab und zu.
+amount: Pfauen: eine kleine Prise für die Gruppe. Wir haben keine pfauenspezifische Forschung gefunden.
+amount: Rechnen Sie Rosinen zur Leckerli-Grenze von etwa 10 %; sie ist schnell aufgebraucht.
+prep: Wählen Sie einfache Rosinen ohne Zuckerglasur, Schokolade oder Joghurtüberzug.
+prep: Weichen Sie sie kurz ein oder hacken Sie sie für Küken und kleine Vögel.
+prep: Werfen Sie verschimmelte oder vom Alter klebrige weg.
+risks: Rosinen bestehen überwiegend aus Zucker, große Mengen machen daher den Kot weich und verdrängen das Futter. Mit Schokolade oder Joghurt überzogene Rosinen sind kein Vogelfutter; siehe unsere Schokoladen-Seite. Schimmel auf altem Trockenobst ist ein Gesundheitsrisiko für Geflügel.
+q: Dürfen Hühner Rosinen essen?
+a: Ein paar, als seltenes Leckerli. Sie sind konzentrierter Zucker.
+q: Sind Rosinen für Hühner giftig?
+a: Wir haben keine Geflügelquelle gefunden, die sie als giftig nennt. Die Warnung vor Nierenschäden gilt für Hunde.
+q: Dürfen Pfauen Rosinen essen?
+a: Eine kleine Prise als seltenes Leckerli.
+## popcorn
+name: Popcorn
+obj: Popcorn
+lab: Nur ungewürzt
+summary: Ungewürztes, mit Heißluft gepopptes Popcorn in kleinen Mengen. Ohne Salz und Butter.
+answer: Nur ungewürzt. Mit Heißluft gepopptes Popcorn ohne Salz, Butter oder Aromen schadet Hühnern und Pfauen nicht, enthält aber kaum Nährstoffe. Füttern Sie nie Kino- oder Mikrowellen-Popcorn, das Salz, Butter und Aromen enthält.
+amount: Hühner: eine kleine Handvoll für die Gruppe, ab und zu.
+amount: Pfauen: eine kleine Handvoll für die Gruppe.
+amount: Popcorn zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Poppen Sie es mit Heißluft oder in einer Pfanne ohne Öl, Salz oder Butter.
+prep: Lassen Sie es abkühlen.
+prep: Werfen Sie altes, feuchtes oder verschimmeltes Popcorn weg.
+risks: Die Risiken sind das, was hinzugefügt wird. Salz ist in hohen Dosen ein Gift für Geflügel, und Butter und Aromen liefern zusätzlich Fett und Zucker. Altes, feuchtes Popcorn kann schimmeln, und Maisprodukte sind laut Merck Veterinary Manual ein bekanntes Aflatoxin-Risiko. Ungepoppte Körner sind einfach ganzer Mais, mit dem erwachsene Vögel zurechtkommen.
+q: Dürfen Hühner Popcorn essen?
+a: Ja, ungewürzt und mit Heißluft gepoppt, in kleinen Mengen.
+q: Dürfen Hühner gesalzenes oder gebuttertes Popcorn essen?
+a: Nein. Salz, Butter und Aromen sind kein Vogelfutter.
+q: Dürfen Pfauen Popcorn essen?
+a: Ungewürztes Popcorn in kleinen Mengen ist als seltenes Leckerli in Ordnung.
+## cat-food
+name: Katzenfutter
+obj: Katzenfutter
+lab: Selten
+summary: Eine gelegentliche Handvoll im Notfall. Kein Alltagsfutter.
+answer: Selten. Eine kleine Handvoll Katzenfutter vergiftet Hühner und Pfauen nicht, und Geflügel ist allesfressend, aber es ist nicht für sie zusammengestellt und oft salzig und fettig. Verwenden Sie es nur im Notfall, nie als Alltagsfutter.
+amount: Hühner: ein paar Stücke pro Tier, selten.
+amount: Pfauen: ein paar Stücke für die Gruppe, selten. Die Extension-Empfehlungen sagen, dass Pfauen tierisches Eiweiß wie Insekten fressen, wenn sie können.
+amount: Bleiben Sie innerhalb der Leckerli-Grenze von etwa 10 % und die meisten Wochen weit darunter.
+prep: Bieten Sie einfaches Trockenfutter aus einer frischen Packung an, kein Nassfutter, das draußen steht.
+prep: Servieren Sie es in einer Schale und entfernen Sie Reste, die auch Ratten und Fliegen anlocken.
+prep: Verwenden Sie keine Sorten mit Fischgeschmack oder Soße.
+risks: Eine Extension-Seite der University of California weist darauf hin, dass Geflügel Allesfresser sind, die pflanzliche und tierische Stoffe fressen, ein Alleinfutter aber den Großteil ihrer Kalorien liefern sollte. Katzenfutter ist für Geflügel nicht ausgewogen, und die Extension-Empfehlungen sagen, dass man fettiges und salziges Futter meiden soll. Nassfutter verdirbt schnell und zieht Ungeziefer an. Verschimmeltes Trockenfutter ist ein Risiko durch Schimmelpilzgifte.
+q: Dürfen Hühner Katzenfutter essen?
+a: Ein paar Stücke im Notfall. Es ist nicht für Hühner zusammengestellt und oft salzig und fettig.
+q: Dürfen Hühner Katzen-Nassfutter essen?
+a: Besser nicht. Es verdirbt schnell und lockt Ratten und Fliegen an.
+q: Dürfen Pfauen Katzenfutter essen?
+a: Ein paar Stücke selten. Verwenden Sie ein Alleinfutter für Wildgeflügel oder Puten als Grundlage.
+## dog-food
+name: Hundefutter
+obj: Hundefutter
+lab: Selten
+summary: Eine gelegentliche Handvoll im Notfall. Kein Alltagsfutter.
+answer: Selten. Eine kleine Handvoll Hunde-Trockenfutter vergiftet Hühner und Pfauen nicht, ist aber nicht für sie zusammengestellt. Verwenden Sie es nur im Notfall, nie als Alltagsfutter, und meiden Sie Nassfutter sowie salzige oder fettige Sorten.
+amount: Hühner: ein paar Kroketten pro Tier, selten.
+amount: Pfauen: ein paar Kroketten für die Gruppe, selten.
+amount: Bleiben Sie innerhalb der Leckerli-Grenze von etwa 10 % und die meisten Wochen weit darunter.
+prep: Bieten Sie einfaches Trockenfutter aus einer frischen Packung an.
+prep: Weichen Sie große, harte Kroketten kurz in Wasser ein.
+prep: Entfernen Sie Reste, die Ratten und Fliegen anlocken.
+risks: Hundefutter ist für Hunde zusammengestellt, nicht für Geflügel, und die Extension-Empfehlungen sagen, dass man fettiges und salziges Futter meiden soll. Eine Extension-Seite der University of California weist darauf hin, dass Geflügel am besten gedeiht, wenn ein ausgewogenes Alleinfutter den Großteil der Kalorien liefert. Nassfutter verdirbt schnell, und verschimmeltes Trockenfutter trägt Schimmelpilzgifte. Futter mit Zwiebel- oder Knoblauchpulver ist bedenklich; prüfen Sie das Etikett.
+q: Dürfen Hühner Hundefutter essen?
+a: Ein paar Trockenkroketten im Notfall. Es ist nicht für Hühner zusammengestellt.
+q: Dürfen Hühner Hunde-Nassfutter essen?
+a: Besser nicht. Es verdirbt schnell und lockt Ungeziefer an.
+q: Dürfen Pfauen Hundefutter essen?
+a: Ein paar Trockenkroketten selten. Die Grundlage sollte ein Alleinfutter für Wildgeflügel oder Puten sein.
+## coffee-grounds
+name: Kaffeesatz
+obj: Kaffeesatz
+lab: Nicht füttern
+summary: Nicht füttern. Koffein ist für Vögel giftig; halten Sie Kaffeesatz außer Reichweite.
+answer: Nein. Füttern Sie Hühnern und Pfauen keinen Kaffeesatz und halten Sie ihn aus Einstreu und Futterspendern fern. Kaffee enthält Koffein, ein Methylxanthin, das eine begutachtete Übersichtsarbeit als giftig für Vögel aufführt. Das Aufbrühen entfernt nicht alles davon.
+amount: Hühner: nichts, auch nicht benutzten Kaffeesatz.
+amount: Pfauen: nichts.
+amount: Kaffee, Tee, Energydrinks und Koffeintabletten sind dasselbe Problem.
+prep: Kompostieren Sie Kaffeesatz in einem abgedeckten Behälter abseits des Auslaufs.
+prep: Verwenden Sie Kaffeesatz nicht als Einstreu oder Material für das Staubbad.
+prep: Wenn ein Vogel eine nennenswerte Menge frisst, rufen Sie umgehend einen Tierarzt.
+risks: Eine begutachtete Übersichtsarbeit in Frontiers in Veterinary Science nennt Kaffee als Quelle von Methylxanthinen bei Vögeln, die Überaktivität, Zittern, Krampfanfälle und plötzlichen Tod verursachen können. Die tiermedizinische Fakultät der University of Illinois sagt, Koffein und Schokolade seien bei Vögeln Stimulanzien, die Übererregbarkeit, Zittern oder Krampfanfälle auslösen können. Es gibt keinen Fütterungsnutzen, und benutzter Kaffeesatz behält etwas Koffein.
+q: Dürfen Hühner Kaffeesatz essen?
+a: Nein. Koffein ist für Vögel giftig.
+q: Ist benutzter Kaffeesatz im Stall unbedenklich?
+a: Halten Sie ihn fern. Benutzter Kaffeesatz enthält noch Koffein, und eine sichere Verwendung bei Hühnern ist nicht belegt.
+q: Dürfen Pfauen Kaffeesatz essen?
+a: Nein. Meiden Sie jedes Koffein.

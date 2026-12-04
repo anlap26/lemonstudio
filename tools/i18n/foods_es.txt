@@ -1,0 +1,892 @@
+## watermelon
+name: Sandía
+obj: sandía
+lab: Sí
+summary: Sí para ambas: pulpa, semillas y cáscara. Un capricho fresco en días de calor, no una comida.
+answer: Sí. Las gallinas y los pavos reales pueden comer la pulpa, las semillas y la cáscara de la sandía. Es sobre todo agua y azúcar, así que es un tentempié para el calor, no una comida. Ofrezca unos trozos después del pienso completo y retire las sobras antes de que fermenten.
+amount: Gallinas: unos trozos por ave, o lo que el grupo termine en unos 20 minutos. Las guías de extensión agraria fijan ese límite para todas las sobras y golosinas.
+amount: Pavos reales: un par de trozos cada uno, del mismo modo. Las aves grandes no necesitan golosinas más grandes; el pienso completo sigue haciendo el trabajo.
+amount: Mantenga todas las golosinas juntas en no más de un 10 % de la comida del día. Una cuña a la sombra unas veces por semana es suficiente.
+prep: Lave la cáscara, porque es la parte que toca la tierra y las manos.
+prep: Corte una cuña o trozos. Las semillas pueden quedarse.
+prep: Las aves picotearán la pulpa roja hasta la cáscara. Retire la cáscara ese mismo día.
+risks: Demasiada sandía produce heces sueltas y acuosas y llena a las aves de azúcar y agua en lugar de pienso. Las sobras fermentan y se enmohecen rápido con calor, y las guías de extensión advierten de que las sobras podridas pueden causar botulismo. El moho también es un problema de seguridad del alimento por sí mismo. Las sobras dulces atraen avispas, moscas y ratas. La sandía no sustituye al agua: primero va el agua limpia para beber.
+q: ¿Pueden las gallinas comer la cáscara de la sandía?
+a: Sí. Lávela antes. La mayoría de las aves comen la pulpa roja y dejan la cáscara verde, así que retire las sobras ese mismo día.
+q: ¿Pueden las gallinas comer semillas de sandía?
+a: Sí. No encontramos ninguna fuente avícola que las considere dañinas. Pueden quedarse en la fruta.
+q: ¿Pueden los pavos reales comer sandía?
+a: Sí, en trozos pequeños como golosina. Las guías para pavos reales ponen primero un pienso completo para aves de caza o pavos, con fruta y verdura como extras.
+## grapes
+name: Uvas
+obj: uvas
+lab: Sí, pocas
+summary: Unas pocas uvas como golosina. Pártalas por la mitad para las aves pequeñas.
+answer: Sí, en pequeñas cantidades. Las uvas no son venenosas para las gallinas ni para los pavos reales; la advertencia sobre las uvas es para los perros. Son sobre todo azúcar y agua, así que dé unas pocas después del pienso completo, partidas por la mitad para pollitos y gallinas enanas.
+amount: Gallinas: unas pocas uvas por ave, sin pasar de lo que terminen en 20 minutos.
+amount: Pavos reales: un puñado pequeño para todo el grupo es más que suficiente.
+amount: Las uvas cuentan dentro del tope de golosinas de aproximadamente el 10 %, junto con el grano para esparcir y las sobras de cocina.
+prep: Enjuáguelas para quitar los residuos de la superficie.
+prep: Pártalas por la mitad para pollitos, gallinas enanas y pavipollos jóvenes, para que ninguna sea un tapón al tragar.
+prep: Tire las uvas arrugadas, reventadas o con moho. No dé nada que usted no comería.
+risks: Las uvas tienen azúcar, así que un cuenco grande significa heces acuosas y menos apetito por el pienso. El verdadero peligro es la fruta en mal estado: los productos con moho pueden llevar micotoxinas, que el Manual Merck de Veterinaria enumera como causa de enfermedad en las aves de corral. Las pasas son la misma fruta sin el agua, así que el azúcar está mucho más concentrado. Ofrezca menos.
+q: ¿Pueden las gallinas comer uvas con semillas?
+a: Sí. Las semillas no figuran como un riesgo en las fuentes avícolas que consultamos. Aun así, partir la uva por la mitad es lo sensato para las aves pequeñas.
+q: ¿Son tóxicas las uvas para las gallinas?
+a: No, según las fuentes avícolas que consultamos. La toxicidad de las uvas es un problema de los perros. Solo mantenga las raciones pequeñas y frescas.
+q: ¿Pueden los pavos reales comer uvas?
+a: Sí, como golosina. Las uvas son uno de los alimentos por los que más se pregunta para los pavos reales. Trátelas como un extra dulce sobre un pienso completo para aves de caza o pavos.
+## bread
+name: Pan
+obj: pan
+lab: Solo un poco
+summary: Pan sencillo, seco y sin moho, en cantidades mínimas. Es relleno, no alimento.
+answer: Solo un poco. El pan sencillo, seco y sin moho no envenena a las gallinas ni a los pavos reales, pero aporta poca proteína, vitaminas y minerales. Nunca dé pan con moho ni salado, y manténgalo muy por debajo del 10 % de lo que come un ave.
+amount: Gallinas: un puñado pequeño de pan duro desmenuzado para el grupo, de vez en cuando. Las guías de extensión incluyen el pan duro entre las sobras aceptables y limitan todas las sobras a lo que las aves terminen en 10 a 20 minutos.
+amount: Pavos reales: lo mismo, en porciones aún más pequeñas. Necesitan un pienso completo para aves de caza o pavos, con granos y verduras como extras.
+amount: Si el pan es la golosina principal todos los días, el grupo se está llenando de calorías vacías.
+prep: Use solo pan sencillo: sin pan de ajo, sin mantequilla, sin condimentos, sin bollos dulces.
+prep: Déjelo secar y endurecerse, y luego rómpalo en trozos pequeños.
+prep: Descarte cualquier rebanada con pelusa verde o blanca, aunque sea en una esquina.
+risks: El pan llena al ave sin aportar lo que necesita una gallina ponedora o un pavipollo en crecimiento, y un grupo que come muchas sobras puede perder calidad en los huevos. La sal es el segundo riesgo: el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral, y el pan, las galletas saladas y las tostadas suelen llevar sal. El moho es el tercero. Las guías de extensión dicen que nunca se debe dar alimento en mal estado, y las toxinas del moho en el alimento enferman a las aves.
+q: ¿Es malo el pan para las gallinas?
+a: Un poco de pan sencillo y seco no es tóxico. Una dieta con mucho pan sí es mala, porque diluye los nutrientes del pienso.
+q: ¿Pueden las gallinas comer pan con moho?
+a: No. El moho puede llevar toxinas que enferman a las aves de corral. Tire el pan con moho a la basura, no al gallinero.
+q: ¿Pueden los pavos reales comer pan?
+a: Un poco, sencillo y seco, como un pequeño extra. Los pavos reales están mejor con un pienso completo para aves de caza o pavos, con verduras, granos e insectos.
+## rice
+name: Arroz
+obj: arroz
+lab: Sí, cocido
+summary: El arroz cocido sencillo está bien como pequeño extra. Sin sal, aceite ni condimentos.
+answer: Sí. El arroz cocido sencillo está bien para las gallinas y los pavos reales como un pequeño extra ocasional. No ponga sal, aceite, salsa ni cebolla. El arroz es sobre todo almidón, así que da energía y poco más, y debe estar fresco y sin moho.
+amount: Gallinas: una o dos cucharadas por ave, dentro de la cantidad de golosinas de 20 minutos.
+amount: Pavos reales: unas cucharadas para el grupo, frío. Combina bien con verduras y un pienso completo.
+amount: El arroz entra en el presupuesto de golosinas de aproximadamente el 10 %; no sustituye al pienso.
+prep: Cuézalo solo con agua. Sin sal, mantequilla, aceite ni caldo.
+prep: Déjelo enfriar por completo antes de servirlo.
+prep: Sírvalo en un recipiente limpio y retire las sobras ese mismo día.
+risks: Lo habitual son la sal y los condimentos: el arroz sobrante de comida para llevar, el arroz frito o el arroz cocinado con cebolla no es comida para aves. El Manual Merck de Veterinaria enumera el arroz entre los cultivos donde puede crecer moho productor de aflatoxinas y advierte de que el grano enmohecido envenena a las aves de corral. El arroz viejo de la nevera o el del comedero que se mojó con la lluvia hay que tirarlo.
+q: ¿Pueden las gallinas comer arroz cocido?
+a: Sí. El arroz sencillo, sin sal y frío es un buen pequeño extra.
+q: ¿Pueden las gallinas comer arroz crudo?
+a: No encontramos pruebas veterinarias de que el arroz crudo dañe a las aves. El cocido es más fácil de comer, y todo el arroz húmedo o con moho hay que tirarlo.
+q: ¿Pueden los pavos reales comer arroz?
+a: Sí, arroz cocido sencillo como pequeño extra para pavos reales adultos. Su comida principal debe seguir siendo un pienso completo para aves de caza o pavos.
+## oats
+name: Avena
+obj: avena
+lab: Sí
+summary: Los copos de avena sencillos, crudos o cocidos, son un buen extra de grano.
+answer: Sí. La avena sencilla, cruda o cocida, es un grano normal para las gallinas y los pavos reales. Las guías de extensión la incluyen entre los granos para esparcir. Use copos o avena entera sin azúcar ni sabores, y mantenga los granos como una parte pequeña de la comida del día.
+amount: Gallinas: un cazo pequeño para el grupo por la tarde, después del pienso completo. Las guías de extensión sugieren solo la cantidad de grano que las aves terminen en 15 a 20 minutos.
+amount: Pavos reales: un puñado pequeño para el grupo. Las guías para pavos reales dicen que los granos solos no bastan y que hacen falta un pienso completo y verduras picadas.
+amount: La avena cuenta como golosina o grano para esparcir, así que no pase del tope de aproximadamente el 10 %.
+prep: Elija copos de avena sencillos o avena entera. Evite los sobres instantáneos con azúcar, sabor o fruta seca.
+prep: Sírvala seca, o remojada o cocida en agua y fría. No la sirva caliente.
+prep: Mantenga grit disponible, porque las aves lo necesitan para moler el grano entero.
+risks: La avena no es tóxica, pero diluye una ración equilibrada si se da en exceso; el artículo de extensión lo compara con las patatas fritas para las gallinas. La avena húmeda se enmohece rápido, y el grano con moho es un riesgo para la salud de las aves. La avena con sabores, azúcar, sal o pasas no es comida para aves. El grit debe estar disponible siempre que haya granos enteros en el menú.
+q: ¿Pueden las gallinas comer avena cruda?
+a: Sí. Los copos o la avena entera cruda y sencilla están bien como extra de grano para esparcir.
+q: ¿Pueden las gallinas comer avena cocida?
+a: Sí, sencilla y fría, sin azúcar, sal, leche ni sabores.
+q: ¿Pueden los pavos reales comer avena?
+a: Sí. La avena es un grano normal para los pavos reales en pequeñas cantidades, además de un pienso completo y verduras.
+## sunflower-seeds
+name: Pipas de girasol
+obj: pipas de girasol
+lab: Sí, pocas
+summary: Semillas crudas y sin sal en pequeñas cantidades. Tienen mucha grasa: solo como golosina.
+answer: Sí, en pequeñas cantidades. Las pipas de girasol crudas y sin sal están bien para las gallinas y los pavos reales como golosina. Tienen mucha grasa, así que dé unas pocas, no un cuenco. Nunca dé pipas tostadas, saladas o con sabores.
+amount: Gallinas: un pequeño puñado esparcido para el grupo, dentro de la cantidad de golosinas de 20 minutos.
+amount: Pavos reales: un puñado pequeño para el grupo, esparcido para que las aves lo busquen.
+amount: Las semillas entran en el presupuesto de golosinas de aproximadamente el 10 %. No las use como comida principal.
+prep: Compre semillas crudas y sencillas, sin sal, aceite ni sabor. Las pipas de girasol negro (de aceite) son el tipo habitual para aves.
+prep: Espárzalas por el suelo o póngalas en un recipiente.
+prep: Manténgalas secas y en un recipiente cerrado, porque las semillas húmedas se enmohecen.
+risks: Las pipas son ricas en grasa, así que un grupo alimentado sobre todo con semillas se desequilibra y engorda. Las pipas saladas de aperitivo son un problema de sal: el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral. Las semillas viejas o húmedas pueden tener moho, un problema de seguridad del alimento. Los pollitos necesitan un pienso de iniciación completo, no semillas.
+q: ¿Pueden las gallinas comer pipas de girasol con cáscara?
+a: Sí, en pequeñas cantidades como golosina. Las gallinas pueden romper la cáscara. Manténgalas secas y sin sal.
+q: ¿Pueden las gallinas comer pipas de girasol tostadas y saladas?
+a: No. La sal es perjudicial para las aves de corral. Use solo semillas crudas y sin sal.
+q: ¿Pueden los pavos reales comer pipas de girasol?
+a: Sí, unas pocas como golosina. Los pavos reales necesitan un pienso completo, con verduras e insectos, para el resto.
+## pumpkin
+name: Calabaza
+obj: calabaza
+lab: Sí
+summary: La pulpa y las semillas, crudas o cocidas, están bien. Evite las calabazas decoradas o con moho.
+answer: Sí. La pulpa y las semillas de calabaza, crudas o cocidas, están bien para las gallinas y los pavos reales. Corte o abra la calabaza para que las aves puedan picotearla. No dé calabazas talladas que hayan estado fuera, ni ninguna pintada, encerada o con moho.
+amount: Gallinas: unos trozos para picotear o media calabaza pequeña para que el grupo la comparta. La calabaza es una golosina de verdura, así que cuenta dentro del tope de aproximadamente el 10 %.
+amount: Pavos reales: unos trozos para el grupo. Las guías para pavos reales recomiendan verduras picadas como parte de la dieta, además de un pienso completo.
+amount: Semillas: un pequeño puñado esparcido está bien.
+prep: Lave la parte exterior.
+prep: Ábrala para que se pueda llegar a la pulpa y las semillas. Una calabaza entera es una caja cerrada.
+prep: Cruda está bien. Cocida y fría, sin azúcar, especias ni mantequilla, también.
+risks: La calabaza fresca es de bajo riesgo. Los problemas son la podredumbre y los añadidos: una calabaza que se ha tallado, mojado por la lluvia, pintado o quemado con una vela ya no es comida. El azúcar, la sal, las mezclas de especias y el relleno de tarta no son comida para aves. Las sobras en mal estado llevan moho y bacterias, y las guías de extensión advierten de que pueden causar botulismo.
+q: ¿Pueden las gallinas comer calabaza cruda?
+a: Sí. La pulpa y las semillas crudas están bien. Ábrala para que las aves lleguen a ella.
+q: ¿Pueden las gallinas comer semillas de calabaza?
+a: Sí, sin sal. Son una golosina. No está demostrado que sirvan como desparasitante.
+q: ¿Pueden los pavos reales comer calabaza?
+a: Sí. Los pavos reales pueden comer pulpa y semillas de calabaza como extra, además de su pienso completo.
+## lettuce
+name: Lechuga
+obj: lechuga
+lab: Sí
+summary: Sí, como verdura. La lechuga de hoja o romana es mejor que la iceberg, que es casi todo agua.
+answer: Sí. La lechuga es una buena verdura para las gallinas y los pavos reales. Las hojas más oscuras, como la romana, aportan más que la iceberg, pálida y casi toda agua. Ofrezca hojas frescas y limpias después del pienso completo, no en su lugar.
+amount: Gallinas: una o dos hojas por ave, o una lechuga entera colgada para el grupo. Las guías de extensión advierten de que el exceso de sobras y verduras puede reducir la puesta.
+amount: Pavos reales: un puñado de hojas picadas para el grupo. Las guías de extensión para pavos reales recomiendan específicamente verdura y hortalizas picadas además del grano y un pienso completo.
+amount: Las verduras cuentan dentro del presupuesto de golosinas de aproximadamente el 10 %.
+prep: Enjuague las hojas.
+prep: Pique para pollitos, pavipollos y aves pequeñas. Los adultos pueden picotear una hoja entera o una lechuga colgada.
+prep: Retire las hojas lacias, viscosas o marrones ese mismo día.
+risks: La lechuga en sí es de bajo riesgo. La iceberg da poca nutrición y mucha agua, y demasiada verdura acuosa suelta las heces. La lechuga mustia y viscosa es comida en mal estado, y las guías de extensión dicen que nunca se debe dar alimento estropeado. Lave cualquier producto químico si la lechuga viene de una bolsa de supermercado o de un huerto fumigado.
+q: ¿Pueden las gallinas comer lechuga?
+a: Sí. La romana y la de hoja son las mejores. La iceberg se permite, pero aporta poca nutrición.
+q: ¿Es mala la lechuga iceberg para las gallinas?
+a: No es tóxica, pero es casi todo agua y aporta poca nutrición. Ofrezca antes las hojas más oscuras.
+q: ¿Pueden los pavos reales comer lechuga?
+a: Sí. Las guías para pavos reales recomiendan verduras y hortalizas picadas como parte de la dieta.
+## blueberries
+name: Arándanos
+obj: arándanos
+lab: Sí
+summary: Sí. Unos pocos arándanos frescos o descongelados son un tentempié saludable.
+answer: Sí. Los arándanos son un tentempié saludable para las gallinas y los pavos reales si se dan con moderación. Unos pocos arándanos frescos o descongelados por ave es más que suficiente. Lávelos y tire los que tengan moho o estén blandos.
+amount: Gallinas: unos pocos arándanos por ave. Una empresa de piensos que publica una guía de golosinas para gallinas nombra los arándanos como un tentempié de uso moderado.
+amount: Pavos reales: un puñado pequeño para el grupo.
+amount: Los arándanos entran en la cantidad de golosinas de aproximadamente el 10 %.
+prep: Enjuague los arándanos frescos.
+prep: Los congelados deben descongelarse, para que las aves no coman hielo.
+prep: Aplaste o parta por la mitad para pollitos y pavipollos, cuando tengan edad suficiente para golosinas.
+risks: Los arándanos son de bajo riesgo. Tienen azúcar, así que una cantidad grande suelta las heces y quita el apetito por el pienso. Los arándanos con moho son un peligro real, porque las toxinas del moho enferman a las aves de corral. La mermelada, el relleno de tarta y los arándanos secos azucarados son otros alimentos, con azúcar añadido.
+q: ¿Pueden las gallinas comer arándanos?
+a: Sí. Frescos o descongelados, con moderación.
+q: ¿Pueden las gallinas comer arándanos congelados?
+a: Sí, descongelados. Los arándanos congelados duros son difíciles de comer.
+q: ¿Pueden los pavos reales comer arándanos?
+a: Sí. Los pavos reales pueden comer unos pocos arándanos como golosina, además de un pienso completo.
+## strawberries
+name: Fresas
+obj: fresas
+lab: Sí
+summary: Sí. Fresas maduras en pequeñas cantidades; lávelas antes.
+answer: Sí. Las fresas maduras son un tentempié saludable para las gallinas y los pavos reales si se dan con moderación. Lávelas, corte las grandes y dé unas pocas, no un cuenco. Tire la fruta con moho o blanda.
+amount: Gallinas: una o dos fresas por ave. Una gran empresa de piensos incluye las fresas entre los tentempiés saludables para gallinas con moderación.
+amount: Pavos reales: unas pocas fresas para cada ave, cortadas si son grandes.
+amount: La fruta forma parte del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuáguelas bien, sobre todo si son de tienda.
+prep: Corte las fresas grandes en trozos.
+prep: Las hojas verdes frescas suelen comerse junto con la fruta.
+risks: Las fresas frescas son de bajo riesgo. El azúcar es el límite principal: mucha fruta significa heces acuosas y menos interés por el pienso. La fruta en mal estado es más peligrosa que la fresca, porque las toxinas del moho enferman a las aves de corral. La mermelada de fresa, el yogur con fruta y los postres no son comida para aves.
+q: ¿Pueden las gallinas comer fresas?
+a: Sí. Fresas maduras con moderación.
+q: ¿Pueden las gallinas comer las hojas de las fresas?
+a: Las hojas verdes frescas suelen comerse junto con la fresa. Lávelas antes.
+q: ¿Pueden los pavos reales comer fresas?
+a: Sí, como pequeña golosina además de un pienso completo.
+## apples
+name: Manzanas
+obj: manzanas
+lab: Sí, sin pepitas
+summary: La pulpa y la piel están bien. Quite el corazón y las pepitas.
+answer: Sí. La pulpa y la piel de la manzana están bien para las gallinas y los pavos reales como golosina. Quite el corazón y las pepitas, porque contienen un compuesto que libera cianuro. Corte la fruta en trozos y dé solo un poco.
+amount: Gallinas: unas rodajas o media manzana para varias aves.
+amount: Pavos reales: rodajas o trozos pequeños para cada ave.
+amount: La fruta cuenta dentro del tope de golosinas de aproximadamente el 10 %. Las manzanas son dulces, así que dé cantidades pequeñas.
+prep: Lave la manzana.
+prep: Córtela y quite el corazón y las pepitas.
+prep: Deje la piel.
+risks: Las pepitas de manzana contienen amigdalina, que libera cianuro al triturarse. Unas pocas pepitas no son una emergencia para un ave grande, pero quitar el corazón es un seguro fácil. Las manzanas caídas, podridas y fermentadas son un problema práctico mayor: las toxinas del moho enferman a las aves de corral y la fruta fermentada puede causar problemas. El puré de manzana azucarado y la tarta de manzana no son comida para aves.
+q: ¿Pueden las gallinas comer manzanas?
+a: Sí. Corte la pulpa y la piel, sin pepitas ni corazón.
+q: ¿Pueden las gallinas comer pepitas de manzana?
+a: Mejor no. Las pepitas contienen un compuesto que libera cianuro. Quite el corazón.
+q: ¿Pueden los pavos reales comer manzanas?
+a: Sí, cortadas y sin pepitas, como golosina además de un pienso completo.
+## bananas
+name: Plátanos
+obj: plátanos
+lab: Sí, un poco
+summary: Un trozo de pulpa madura está bien. La cáscara es dura y suele tener residuos.
+answer: Sí, en pequeñas cantidades. La pulpa madura del plátano está bien para las gallinas y los pavos reales como golosina ocasional. La cáscara no es venenosa, pero es dura y suele llevar residuos, así que la mayoría de los criadores la evita. Ofrezca unos trozos, no un racimo entero.
+amount: Gallinas: unos trozos pequeños por ave, o un plátano para que lo comparta un grupo pequeño.
+amount: Pavos reales: unos trozos cada uno.
+amount: Los plátanos son dulces y blandos, así que cuéntelos dentro de la cantidad de golosinas de aproximadamente el 10 %.
+prep: Pélelo. La pulpa es lo que vale la pena dar.
+prep: Aplástelo o píquelo para pollitos y aves pequeñas.
+prep: Si da la cáscara, lávela bien y píquela muy pequeña; es difícil de digerir.
+risks: Los plátanos son de bajo riesgo, pero también aportan poco de lo que necesitan las aves de corral. Por su azúcar deben seguir siendo una golosina. Las cáscaras de la fruta de supermercado pueden llevar residuos de pesticidas y a las aves les cuesta descomponerlas. El plátano con moho es comida en mal estado. El pan de plátano, las chips y el plátano seco azucarado no son comida para aves.
+q: ¿Pueden las gallinas comer plátanos?
+a: Sí. Pulpa madura en trozos pequeños como golosina.
+q: ¿Pueden las gallinas comer cáscaras de plátano?
+a: No son venenosas, pero son duras y pueden llevar residuos. La mayoría de los criadores las evita o las da lavadas y muy picadas.
+q: ¿Pueden los pavos reales comer plátanos?
+a: Sí, unos trozos como golosina además de un pienso completo.
+## tomatoes
+name: Tomates
+obj: tomates
+lab: Solo maduros
+summary: Fruta roja madura en pequeñas cantidades. La fruta verde, las hojas y los tallos no son comida.
+answer: Solo los maduros, en pequeñas cantidades. Un poco de tomate rojo maduro está bien para las gallinas y los pavos reales. Los tomates verdes, las hojas, los tallos y las ramas contienen tomatina, un glicoalcaloide de tipo solanina, y deben quedar fuera de su comida.
+amount: Gallinas: unas rodajas maduras para varias aves, como golosina.
+amount: Pavos reales: unos trozos maduros para el grupo.
+amount: Los tomates cuentan dentro del tope de golosinas de aproximadamente el 10 %. Elija fruta roja y totalmente madura.
+prep: Lave la fruta.
+prep: Corte el tomate maduro en trozos o parta por la mitad un tomate cherry.
+prep: Quite el cáliz verde (la capucha de hojas) y el tallo.
+risks: Los tomates pertenecen a la familia de las solanáceas, y las páginas de plantas tóxicas de la Universidad de Cornell enumeran el tomate entre las plantas con glicoalcaloides de tipo solanina. Las partes verdes tienen más. La fruta madura es la golosina habitual, pero la fruta verde, las hojas y los tallos no lo son. Las aves con acceso al huerto pueden picotear las plantas, así que cérquelas. La salsa de tomate y el kétchup añaden sal y azúcar.
+q: ¿Pueden las gallinas comer tomates?
+a: Sí, los rojos y maduros en pequeñas cantidades.
+q: ¿Pueden las gallinas comer tomates verdes?
+a: No. Los tomates verdes y las hojas y los tallos de la planta contienen compuestos de tipo solanina.
+q: ¿Pueden los pavos reales comer tomates?
+a: Tomate rojo maduro en pequeñas cantidades, sí. Manténgalos alejados de la planta.
+## cucumbers
+name: Pepinos
+obj: pepinos
+lab: Sí
+summary: Sí. Una verdura fresca y acuosa como golosina. Nunca pepinillos.
+answer: Sí. El pepino fresco es una golosina acuosa y segura para las gallinas y los pavos reales. Córtelo en rodajas o cuelgue un trozo para que lo picoteen. No dé pepinillos, que llevan sal y vinagre.
+amount: Gallinas: unas rodajas cada una, o un pepino para que lo comparta un grupo pequeño. Una gran empresa de piensos incluye el pepino entre los favoritos de las gallinas.
+amount: Pavos reales: unas rodajas o trozos para el grupo.
+amount: El pepino aporta poca nutrición, así que manténgalo dentro de la cantidad de golosinas de aproximadamente el 10 %.
+prep: Lávelo.
+prep: Córtelo en rodajas, por la mitad o cuélguelo. La piel y las semillas pueden quedarse.
+prep: Retire las sobras cuando se ablanden.
+risks: El pepino fresco es de bajo riesgo. Es sobre todo agua, así que en cantidades grandes suelta las heces y aporta poca nutrición. Los pepinillos son un problema de sal: el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral. El pepino blando, viscoso y en mal estado debe tirarse.
+q: ¿Pueden las gallinas comer pepinos?
+a: Sí. Rodajas frescas, con piel y semillas.
+q: ¿Pueden las gallinas comer pepinillos?
+a: No. La sal y el vinagre no son comida para aves.
+q: ¿Pueden los pavos reales comer pepino?
+a: Sí, en rodajas o trozos como golosina.
+## potatoes
+name: Patatas
+obj: patatas
+lab: Solo cocidas
+summary: Patata cocida sencilla en pequeñas cantidades. Nunca verde, brotada ni mondaduras crudas.
+answer: Solo cocidas, y un poco. La patata hervida sencilla está bien para las gallinas y los pavos reales en pequeñas cantidades. Nunca dé patatas verdes, brotes, hojas ni mondaduras crudas, porque contienen solanina y chaconina. Evite la sal, la mantequilla y el aceite.
+amount: Gallinas: una o dos cucharadas de patata hervida sencilla y fría por ave, de vez en cuando.
+amount: Pavos reales: unas cucharadas para el grupo.
+amount: La patata es almidón, así que cuéntela dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Use una patata sin piel verde y sin brotes.
+prep: Hiérvala sola, sin sal, mantequilla, aceite ni condimentos.
+prep: Déjela enfriar antes de servirla.
+risks: Las páginas de plantas tóxicas de la Universidad de Cornell identifican la solanina y la chaconina de las patatas como los glicoalcaloides venenosos. Se concentran en la piel verde, los brotes y las hojas. Las mondaduras crudas son la forma habitual en que las aves los consumen. Las patatas fritas, los chips y el puré con mantequilla son problemas de sal y grasa. La patata cocida en mal estado es moho y bacterias.
+q: ¿Pueden las gallinas comer patatas?
+a: Cocidas y sencillas, en pequeñas cantidades. Nunca verdes, brotadas ni mondaduras crudas.
+q: ¿Pueden las gallinas comer patatas crudas?
+a: Mejor no. La piel cruda es donde se concentra la solanina, y la patata cruda es difícil de digerir.
+q: ¿Pueden los pavos reales comer patatas?
+a: Cocidas y sencillas, en pequeñas cantidades. Nunca verdes ni brotadas.
+## corn
+name: Maíz
+obj: maíz
+lab: Sí
+summary: Sí. El maíz partido o entero es un grano normal para esparcir. El riesgo es el moho.
+answer: Sí. El maíz es un grano normal para las gallinas y los pavos reales. Las guías de extensión lo incluyen entre los granos para esparcir. Dé maíz seco y sin moho en pequeñas cantidades por la tarde, después del pienso completo. El maíz con moho es peligroso.
+amount: Gallinas: solo la cantidad de maíz que el grupo termine en 15 a 20 minutos, después del pienso completo.
+amount: Pavos reales: un puñado pequeño para el grupo. Las guías de extensión dicen que los pavos reales adultos pueden comer granos enteros, pero que los granos solos son insuficientes.
+amount: El maíz forma parte del tope de golosinas y grano para esparcir de aproximadamente el 10 %.
+prep: Use maíz seco y limpio, sin olor a humedad ni granos descoloridos.
+prep: El maíz partido es adecuado para pollitos y aves pequeñas; el grano entero, para adultos. Los pollitos de un día no deben recibir grano entero.
+prep: La mazorca, fresca o cocida sin nada, está bien como golosina para picotear.
+risks: El moho es el riesgo principal. El Manual Merck de Veterinaria dice que el moho productor de aflatoxinas crece con frecuencia en el maíz, los cacahuetes, los frutos secos y el arroz, y que los niveles tolerables en la dieta son muy bajos. El maíz húmedo en un comedero o en un saco viejo abierto es el peligro. Dar demasiado maíz, rico en energía y pobre en proteína, desequilibra la ración. Las palomitas saladas o con mantequilla no son comida para aves.
+q: ¿Pueden las gallinas comer maíz?
+a: Sí. Partido o entero, seco y sin moho, en pequeñas cantidades después de su pienso completo.
+q: ¿Pueden las gallinas comer mazorcas de maíz?
+a: Sí. Frescas o cocidas sin nada, como golosina para picotear.
+q: ¿Pueden los pavos reales comer maíz?
+a: Sí. Es un grano normal para los pavos reales en pequeñas cantidades, además de un pienso completo.
+## nuts
+name: Frutos secos (cacahuetes, nueces, almendras)
+obj: frutos secos
+lab: Sencillos, pocos
+summary: Frutos secos sencillos y sin sal en cantidades mínimas. Los salados o con moho, no.
+answer: Solo los sencillos, en pequeñas cantidades. Los cacahuetes, las nueces y las almendras dulces sin sal son golosinas aceptables para las gallinas y los pavos reales, picados para las aves pequeñas. Nunca dé frutos secos salados, con sabores o con moho: el moho de los frutos secos puede producir aflatoxina, un veneno para las aves de corral.
+amount: Gallinas: unos frutos secos picados por ave, unas pocas veces por semana como máximo.
+amount: Pavos reales: unos frutos secos cada uno, picados o partidos.
+amount: Los frutos secos tienen mucha grasa, así que cuéntelos dentro del tope de golosinas de aproximadamente el 10 % y mantenga las porciones pequeñas.
+prep: Use frutos secos sencillos, crudos o tostados en seco, sin sal, aceite, azúcar ni sabores.
+prep: Pélelos y píquelos o pártalos, sobre todo para pollitos, gallinas enanas y aves jóvenes.
+prep: Guárdelos secos y cerrados. Tire los que huelan a humedad o tengan moho.
+risks: Los frutos secos con moho son el riesgo principal. El Manual Merck de Veterinaria dice que el Aspergillus productor de aflatoxinas invade los cacahuetes y otros frutos secos y puede producir rápidamente altas concentraciones de aflatoxina. Los frutos secos salados añaden sodio; el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral. Los frutos secos enteros son un riesgo de atragantamiento para los pollitos. Son ricos en grasa, así que un cuenco entero desequilibra la ración.
+q: ¿Pueden las gallinas comer cacahuetes?
+a: Sí, sencillos y sin sal, pelados o picados, y solo si están frescos y sin moho.
+q: ¿Pueden las gallinas comer nueces y almendras?
+a: Sí, sencillas y frescas en pequeñas cantidades. Pique para las aves pequeñas y evite las almendras amargas.
+q: ¿Pueden los pavos reales comer frutos secos?
+a: Unos pocos frutos secos sencillos y sin sal como golosina. Son grasos, así que manténgalos raros.
+## cottage-cheese
+name: Requesón
+obj: requesón
+lab: Sí, una cucharada
+summary: Una cucharada de requesón sencillo y sin sal es una golosina de proteína. Nada de cuencos de lácteos.
+answer: Sí, en pequeñas cantidades. Una cucharada de requesón fresco y sencillo es una golosina de proteína aceptable para las gallinas y los pavos reales. Las aves digieren mal los lácteos, así que no ofrezca mucho. Evite el queso salado, con sabores o caducado.
+amount: Gallinas: una cucharada para varias aves, de vez en cuando.
+amount: Pavos reales: una o dos cucharadas para el grupo. No encontramos investigaciones específicas sobre pavos reales, así que el consejo sigue las guías generales para aves de corral.
+amount: Los lácteos entran dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Elija requesón sencillo, sin sal añadida, sin fruta y sin sabores si es posible.
+prep: Sirva una cantidad pequeña en un recipiente limpio y retire lo que sobre.
+prep: No dé nada caducado ni agrio en mal sentido.
+risks: Los lácteos no son un alimento natural de las aves. Las guías de extensión mencionan la leche agria como aceptable para las gallinas, pero no tratan el requesón comercial, así que el consejo es prudente. La sal es la preocupación práctica: el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral, y muchos requesones llevan sal. Demasiado lácteo suelta las heces. Los lácteos en mal estado llevan bacterias, y las guías de extensión dicen que nunca se debe dar alimento estropeado.
+q: ¿Pueden las gallinas comer requesón?
+a: Sí, una cucharadita de requesón sencillo y sin sal de vez en cuando.
+q: ¿Pueden las gallinas comer yogur y queso?
+a: En pequeñas cantidades, sencillos y sin sal. Las aves digieren mal los lácteos, así que sea poco frecuente.
+q: ¿Pueden los pavos reales comer requesón?
+a: Una cucharada como golosina ocasional. No hay investigaciones específicas sobre pavos reales, así que mantenga la cantidad pequeña.
+## avocado
+name: Aguacate
+obj: aguacate
+lab: No dar
+summary: No dar. El aguacate contiene persina, que puede dañar el corazón de las aves.
+answer: No. No dé aguacate a las gallinas ni a los pavos reales. El Manual Merck de Veterinaria dice que el aguacate contiene persina y puede causar daño cardíaco en las aves. Las gallinas parecen más resistentes que las aves enjauladas, pero nadie ha demostrado una dosis segura, y los pavos reales no se han estudiado.
+amount: Gallinas: nada. Algunas guías de alimentación dicen que la pulpa es aceptable, pero el Manual Merck de Veterinaria nombra a las gallinas como susceptibles, así que no lo recomendamos.
+amount: Pavos reales: nada. No encontramos ningún estudio sobre pavos reales, y aves emparentadas como los avestruces han muerto en ensayos con aguacate.
+amount: No hay una cantidad segura de golosina que citar.
+prep: Mantenga el aguacate, el guacamole, las cáscaras, los huesos y las hojas fuera del gallinero y lejos del montón de compost.
+prep: Tírelos a la basura.
+prep: Si tiene un aguacate, cérquelo para que las aves no lleguen; las hojas son la parte más tóxica.
+risks: La persina es la toxina. El Manual Merck de Veterinaria enumera a las gallinas, los pavos y los avestruces como susceptibles y dice que las aves enjauladas parecen las más sensibles, mientras que las gallinas y los pavos parecen más resistentes. Los signos en las aves incluyen letargo, dificultad para respirar, pérdida de apetito e hinchazón bajo la piel del cuello y el pecho. No existe prueba ni antídoto específico. Si un ave ha comido aguacate y parece enferma, llame a un veterinario de aves.
+q: ¿Pueden las gallinas comer aguacate?
+a: Recomendamos que no. Las gallinas parecen más resistentes que las aves enjauladas, pero el manual veterinario las enumera como susceptibles.
+q: ¿Pueden las gallinas comer la cáscara o el hueso del aguacate?
+a: No. Todas las partes de la planta del aguacate se asocian con toxicosis, y la cáscara y el hueso son lo que más advierten las guías de alimentación.
+q: ¿Pueden los pavos reales comer aguacate?
+a: No. Los pavos reales no se han estudiado, y aves emparentadas, como los avestruces, han muerto en ensayos.
+## chocolate
+name: Chocolate
+obj: chocolate
+lab: No dar
+summary: No dar. La teobromina y la cafeína son venenosas para las aves.
+answer: No. No dé chocolate a las gallinas ni a los pavos reales. Contiene teobromina y cafeína, que son tóxicas para las aves y pueden causar temblores, convulsiones y problemas cardíacos. El chocolate más oscuro y el cacao en polvo son los más peligrosos.
+amount: Gallinas: nada.
+amount: Pavos reales: nada. Los pavos reales son grandes, pero no se conoce ninguna dosis segura, y un ave que coma chocolate debe tratarse como un caso para el veterinario.
+amount: Los pasteles, las galletas y las cremas con chocolate son el mismo problema.
+prep: Mantenga el chocolate, el cacao y la repostería con chocolate fuera del gallinero y del montón de compost.
+prep: Si un ave come algo, retire el resto y llame de inmediato a un veterinario o a un centro de toxicología. No espere a que aparezcan signos.
+risks: El chocolate contiene teobromina y cafeína, que sobreestimulan el sistema nervioso y el corazón. PetMD, con revisión de un toxicólogo veterinario, enumera entre los signos temblores, convulsiones, frecuencia cardíaca rápida, arritmia y muerte, y dice que el chocolate más oscuro y el cacao en polvo contienen más. Una revisión aviar con revisión por pares señala que los pocos casos notificados de intoxicación por chocolate en aves fueron mortales en su mayoría. Las aves pueden mostrar signos en pocas horas. El tratamiento veterinario temprano es importante.
+q: ¿Pueden las gallinas comer chocolate?
+a: No. La teobromina y la cafeína son tóxicas para las aves.
+q: ¿Pueden las gallinas comer pastel o galletas de chocolate?
+a: No. Contienen chocolate, azúcar y grasa. Ofrezca fruta o verdura en su lugar.
+q: ¿Pueden los pavos reales comer chocolate?
+a: No. Los pavos reales son grandes, pero no se conoce ninguna dosis segura.
+## cabbage
+name: Repollo
+obj: repollo
+lab: Sí
+summary: Sí. El repollo crudo es una buena verdura; cuelgue una cabeza para picotear.
+answer: Sí. El repollo crudo es una verdura segura para las gallinas y los pavos reales. Ofrezca hojas frescas o cuelgue una cabeza entera para que las aves la picoteen. Mantenga las raciones moderadas, porque las guías de extensión advierten de que demasiada verdura y sobras pueden reducir la puesta.
+amount: Gallinas: unas hojas cada una, o una cabeza colgada para el grupo. Quédese en lo que las aves terminen en unos 20 minutos.
+amount: Pavos reales: un puñado de hojas picadas para el grupo. Las guías para pavos reales recomiendan verdura y hortalizas picadas además de un pienso completo.
+amount: La verdura cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague las hojas.
+prep: Cuelgue una cabeza entera, o pique para pollitos y aves pequeñas.
+prep: Retire las hojas mustias, viscosas o con moho ese mismo día.
+risks: El repollo fresco es de bajo riesgo. Las cantidades grandes desplazan al pienso y sueltan las heces. El repollo en mal estado es comida estropeada: las guías de extensión dicen que nunca se deben dar sobras podridas, que pueden causar botulismo. Las hortalizas de sabor fuerte pueden dar sabor a los huevos, algo que las guías de extensión señalan para la cebolla, así que mantenga las raciones moderadas si come los huevos.
+q: ¿Pueden las gallinas comer repollo crudo?
+a: Sí. Hojas frescas o una cabeza colgada, con moderación.
+q: ¿Pueden las gallinas comer repollo cocido?
+a: Sí, sencillo y frío, sin sal, mantequilla ni aceite. Crudo es más simple y entretiene a las aves.
+q: ¿Pueden los pavos reales comer repollo?
+a: Sí. La verdura picada forma parte de la dieta normal de los pavos reales junto con un pienso completo.
+## carrots
+name: Zanahorias
+obj: zanahorias
+lab: Sí
+summary: Sí. Crudas, cocidas o las hojas, todo está bien en pequeñas cantidades.
+answer: Sí. Las zanahorias son una verdura segura para las gallinas y los pavos reales, crudas o cocidas. Ralle o pique, y las hojas verdes también están bien. Son una golosina, no un alimento básico, así que ofrezca unos trozos después del pienso completo.
+amount: Gallinas: unos trozos rallados o picados por ave, dentro del límite de golosinas de 20 minutos. Una gran empresa de piensos incluye las zanahorias entre los favoritos del grupo.
+amount: Pavos reales: un puñado de zanahoria picada para el grupo, como parte de las verduras que recomiendan las guías de extensión.
+amount: Cuente las zanahorias dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Lávelas o frótelas.
+prep: Ralle, pique pequeño o corte fino. Las zanahorias enteras y duras son difíciles de picotear.
+prep: La zanahoria cocida y fría, sin sal ni mantequilla, está bien.
+risks: Las zanahorias son de bajo riesgo. Los trozos grandes y duros son difíciles para pollitos y aves pequeñas, así que córtelos pequeños. Las verduras dulces en grandes cantidades también desplazan al pienso. La zanahoria en mal estado o con moho debe tirarse.
+q: ¿Pueden las gallinas comer zanahorias crudas?
+a: Sí. Ralle o pique para que las aves las picoteen con facilidad.
+q: ¿Pueden las gallinas comer las hojas de la zanahoria?
+a: Sí, las hojas verdes frescas se dan con frecuencia. Lávelas antes.
+q: ¿Pueden los pavos reales comer zanahorias?
+a: Sí, picadas o ralladas, como golosina además de un pienso completo.
+## cheese
+name: Queso
+obj: queso
+lab: Un poco
+summary: Un trocito de queso sencillo de vez en cuando. El problema son la sal y la grasa.
+answer: Solo un poco. Un trozo pequeño de queso sencillo no es venenoso para las gallinas ni para los pavos reales, pero es salado y graso y las aves digieren mal los lácteos. Ofrezca una miga o dos, nunca queso procesado ni con sabores.
+amount: Gallinas: una pizca desmenuzada para el grupo, de vez en cuando.
+amount: Pavos reales: una pizca desmenuzada para el grupo. No encontramos investigaciones específicas sobre pavos reales, así que el consejo sigue las guías generales para aves de corral.
+amount: El queso cuenta dentro del tope de golosinas de aproximadamente el 10 %, y casi todas las semanas es mejor dejarlo fuera.
+prep: Elija queso sencillo y suave. Evite el queso azul, ahumado, con sabores o las lonchas procesadas.
+prep: Desmenúcelo pequeño.
+prep: Sirva en un recipiente limpio y retire lo que sobre.
+risks: La sal es el riesgo principal: el Manual Merck de Veterinaria describe la intoxicación por sodio en las aves de corral, y muchos quesos son salados. La grasa y la lactosa sueltan las heces. El queso con moho es moho, diga lo que diga la corteza. La pizza, los snacks de queso y la tarta de queso añaden sal, grasa y azúcar. Las guías de extensión dicen que se deben evitar los alimentos grasos y salados.
+q: ¿Pueden las gallinas comer queso?
+a: Un poco de queso sencillo de vez en cuando. Es salado y graso, así que sea poco frecuente.
+q: ¿Pueden las gallinas comer cortezas de queso o queso con moho?
+a: No. Tire la comida con moho; las toxinas del moho enferman a las aves de corral.
+q: ¿Pueden los pavos reales comer queso?
+a: Una miga como golosina poco frecuente. No hay investigaciones específicas sobre pavos reales.
+## eggs
+name: Huevos
+obj: huevos
+lab: Solo cocidos
+summary: El huevo cocido, frío y picado es una golosina de proteína. El huevo crudo enseña a comerse los huevos.
+answer: Sí, cocido. Un huevo duro o revuelto, frío y picado, sin sal ni mantequilla, es una golosina de proteína segura para las gallinas y los pavos reales. No dé huevos crudos: enseñan a las aves a comerse su propia puesta. Las golosinas se quedan por debajo del 10 %.
+amount: Gallinas: un huevo picado para compartir entre unas pocas aves, de vez en cuando.
+amount: Pavos reales: un huevo picado para el grupo. Los pavos reales comen insectos y otras proteínas animales, pero el trabajo principal lo hace su pienso completo.
+amount: Los huevos cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Cuézalo duro o hágalo revuelto sin nada: sin sal, mantequilla, leche ni aceite.
+prep: Enfríe y pique pequeño; con cáscara solo si está limpia (vea la guía de cáscaras de huevo).
+prep: Sirva en un recipiente, lejos del nido, y retire las sobras.
+risks: El problema es el huevo crudo. Nuestra guía sobre cáscaras de huevo explica por qué un huevo crudo roto en el nido puede iniciar el hábito de comerse los huevos, y por qué la clara cruda es un mal alimento habitual. El huevo revuelto salado o con mantequilla es un problema de sal y grasa. El huevo cocido viejo se echa a perder rápido con el calor.
+q: ¿Pueden las gallinas comer huevos?
+a: Sí, cocidos, fríos y picados. Los huevos crudos pueden enseñarles a comerse los huevos.
+q: ¿Pueden las gallinas comer cáscaras de huevo?
+a: Sí, si están lavadas, hervidas, secas y trituradas. Vea nuestra guía de cáscaras de huevo para el método.
+q: ¿Pueden los pavos reales comer huevos?
+a: El huevo cocido en pequeñas cantidades es una buena golosina de proteína además de un pienso completo.
+## mealworms
+name: Gusanos de la harina
+obj: gusanos de la harina
+lab: Sí
+summary: Sí, como golosina de proteína. Secos o vivos, en pequeñas cantidades.
+answer: Sí. Los gusanos de la harina, vivos o secos, son una golosina de proteína segura para las gallinas y los pavos reales. Una empresa de piensos compara las golosinas como los gusanos con las chucherías, así que dé un puñado pequeño después del pienso completo, no un cuenco cada día.
+amount: Gallinas: un puñado pequeño para el grupo, unas pocas veces por semana como máximo. Las golosinas deben quedarse cerca del 10 % de la dieta.
+amount: Pavos reales: un puñado pequeño para el grupo. Las guías de extensión dicen que a los pavos reales les gustan los insectos y los comen cuando abundan.
+amount: Los gusanos secos son concentrados, así que dé menos que de vivos.
+prep: Compre gusanos secos o vivos sin nada más en una tienda de mascotas o de piensos.
+prep: Espárzalos para que las aves los busquen.
+prep: Guarde los gusanos secos en un recipiente seco y cerrado, porque los húmedos se enmohecen.
+risks: Los gusanos de la harina son de bajo riesgo, pero para su tamaño tienen mucha proteína y grasa, así que un grupo alimentado sobre todo con gusanos se desequilibra. El Manual Merck de Veterinaria enumera las toxinas del moho como causa de enfermedad en las aves de corral, así que revise los gusanos secos almacenados. Trate los gusanos como ayuda estacional durante la muda y luego vuelva al pienso completo. Vea nuestra guía sobre la muda.
+q: ¿Pueden las gallinas comer gusanos de la harina todos los días?
+a: Un puñado pequeño está bien, pero las golosinas deben quedarse cerca del 10 % de la dieta. Los cuencos diarios desequilibran la ración.
+q: ¿Pueden las gallinas comer gusanos de la harina secos?
+a: Sí. Dé menos que de gusanos vivos, porque los secos son concentrados, y manténgalos secos.
+q: ¿Pueden los pavos reales comer gusanos de la harina?
+a: Sí. A los pavos reales les gustan los insectos, y los gusanos de la harina son una golosina cómoda.
+## pasta
+name: Pasta
+obj: pasta
+lab: Cocida, sencilla
+summary: Un poco de pasta cocida sencilla está bien. Sin salsa, sal ni queso.
+answer: Solo un poco. La pasta cocida sencilla y fría no es dañina para las gallinas ni para los pavos reales, pero es relleno con almidón. Nunca dé pasta con salsa, sal, queso, ajo o cebolla. La pasta seca cruda es dura y no vale la pena darla.
+amount: Gallinas: una o dos cucharadas por ave, de vez en cuando.
+amount: Pavos reales: unas cucharadas para el grupo.
+amount: La pasta cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Cuézala en agua sin nada, sin sal ni aceite.
+prep: Déjela enfriar y corte las hebras largas.
+prep: Sirva en un recipiente limpio y retire las sobras ese mismo día.
+risks: La pasta del plato suele llevar sal, aceite, salsa de tomate, ajo o cebolla. La sal es un veneno para las aves de corral en dosis altas, y el ajo y la cebolla son tóxicos. La pasta cocida vieja se echa a perder rápido. La pasta es sobre todo almidón, así que mucha pasta diluye la nutrición del pienso completo.
+q: ¿Pueden las gallinas comer pasta cocida?
+a: Sí, sencilla y fría, en pequeñas cantidades.
+q: ¿Pueden las gallinas comer pasta con salsa?
+a: No. La salsa suele llevar sal, azúcar, ajo o cebolla.
+q: ¿Pueden las gallinas comer espaguetis crudos?
+a: Son duros y no vale la pena darlos. La pasta cocida sencilla es más fácil.
+## onions
+name: Cebollas
+obj: cebollas
+lab: No dar
+summary: No dar. Las cebollas pueden dañar los glóbulos rojos y dar mal sabor a los huevos.
+answer: No. No dé cebolla a las gallinas ni a los pavos reales. La cebolla y otras plantas del género Allium pueden dañar los glóbulos rojos y causar anemia en grandes cantidades, y las guías de extensión dicen que las sobras de sabor fuerte, como la cebolla, pueden dar sabor a los huevos. Cruda o cocida, evítela.
+amount: Gallinas: nada. Un pequeño bocado accidental es poco probable que cause problemas, pero no hay motivo para ofrecer cebolla.
+amount: Pavos reales: nada. No encontramos ningún estudio sobre pavos reales, así que vale la respuesta prudente.
+amount: Los platos cocinados con cebolla también cuentan: sopas, salsas y pasta.
+prep: Mantenga las pieles, las sobras y los platos cocinados con cebolla fuera del gallinero y del montón de compost.
+prep: Tírelos a la basura.
+prep: Si un ave comió una cantidad grande, vigile en los días siguientes si tiene la cresta pálida, debilidad o dificultad para respirar, y llame a un veterinario.
+risks: El Manual Merck de Veterinaria describe la intoxicación por Allium: los compuestos de azufre oxidan los glóbulos rojos, y signos como debilidad y palidez aparecen unos días después de comer una cantidad grande. Informa de intoxicación en animales de producción, y un estudio veterinario en el que se dio cebolleta a gansos reproductores encontró anemia y daño hepático. El sabor es el problema práctico para quien come los huevos: las guías de extensión recomiendan no dar a las gallinas ponedoras sobras de sabores fuertes, como la cebolla.
+q: ¿Pueden las gallinas comer cebollas?
+a: Recomendamos que no. La cebolla puede causar anemia en grandes cantidades y dar mal sabor a los huevos.
+q: ¿Pueden las gallinas comer cebolla cocida?
+a: No. La cebolla cocida y seca sigue siendo tóxica para los animales susceptibles.
+q: ¿Pueden los pavos reales comer cebollas?
+a: No. Los pavos reales no se han estudiado, así que evítela.
+## garlic
+name: Ajo
+obj: ajo
+lab: No dar
+summary: No dar como golosina. El ajo es un Allium y puede dañar los glóbulos rojos.
+answer: No. No dé ajo como golosina a las gallinas ni a los pavos reales. Es un Allium como la cebolla, y el Manual Merck de Veterinaria dice que el ajo es de 3 a 5 veces más tóxico que la cebolla en los animales. El ajo también da sabor a los huevos, y sus supuestos beneficios para la salud no están demostrados.
+amount: Gallinas: nada, ni como golosina ni como suplemento.
+amount: Pavos reales: nada. No hay ningún estudio sobre pavos reales.
+amount: El pan de ajo, la salsa de ajo y el ajo en polvo también cuentan.
+prep: Mantenga el ajo y los platos con ajo fuera de los comederos y del compost.
+prep: Tire las sobras a la basura.
+prep: Si un ave comió mucho, llame a un veterinario y vigile si tiene la cresta pálida y debilidad.
+risks: El Manual Merck de Veterinaria dice que el ajo y la cebolla son las plantas Allium más asociadas a intoxicaciones, y que el ajo es de 3 a 5 veces más tóxico que la cebolla. Describe un daño en los glóbulos rojos que se nota días después. El ajo es un remedio popular contra gusanos y ácaros, pero no encontramos pruebas veterinarias de que funcione en las aves de corral. Una gran empresa de piensos enumera el ajo y la cebolla como las dos causas más comunes de huevos con mal sabor.
+q: ¿Pueden las gallinas comer ajo?
+a: Recomendamos que no. El ajo es un Allium, puede dañar los glóbulos rojos y da sabor a los huevos.
+q: ¿Es el ajo un desparasitante natural para las gallinas?
+a: No encontramos pruebas veterinarias de que funcione. Pregunte a un veterinario por un análisis de heces.
+q: ¿Pueden los pavos reales comer ajo?
+a: No. Los pavos reales no se han estudiado, así que evítelo.
+## oranges
+name: Naranjas (cítricos)
+obj: naranjas
+lab: Un poco
+summary: Unos gajos están bien si las aves los quieren. Los cítricos son ácidos.
+answer: Sí, en pequeñas cantidades. Una respuesta de un experto de Ask Extension dice que las gallinas pueden comer cítricos, pero a menudo rechazan la comida muy ácida. Ofrezca unos gajos pelados de naranja, mandarina o pomelo y vea si las aves los quieren. Mantenga las raciones pequeñas.
+amount: Gallinas: unos gajos para el grupo, como golosina poco frecuente.
+amount: Pavos reales: unos gajos para el grupo. No encontramos investigaciones específicas sobre pavos reales.
+amount: La fruta cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Pele la fruta y sepárela en gajos.
+prep: Quite las semillas para las aves pequeñas si lo desea.
+prep: Evite los productos confitados, en almíbar o en zumo.
+risks: Los cítricos no figuran como tóxicos en las fuentes de extensión que consultamos. Son ácidos y azucarados, así que las aves a menudo los dejan, y en grandes cantidades pueden soltar las heces. Algunas páginas web afirman que los cítricos causan cáscaras de huevo finas; no encontramos ninguna fuente veterinaria que lo respalde, así que considérelo no demostrado. La fruta podrida es el verdadero peligro.
+q: ¿Pueden las gallinas comer naranjas?
+a: Sí, unos gajos pelados. Las gallinas a menudo rechazan la comida muy ácida.
+q: ¿Pueden las gallinas comer cáscaras de naranja?
+a: Son duras y amargas y pueden llevar cera o residuos. La mayoría de los criadores las evita.
+q: ¿Pueden los pavos reales comer naranjas?
+a: Unos gajos como golosina están bien. No hay investigaciones específicas sobre pavos reales.
+## mango
+name: Mango
+obj: mango
+lab: Sí, un poco
+summary: Pulpa madura en trozos pequeños. Quite el hueso grande.
+answer: Sí, en pequeñas cantidades. La pulpa madura del mango es una golosina azucarada que las gallinas y los pavos reales pueden comer en trozos pequeños. Quite el hueso grande, corte la fruta y dé solo un poco, porque el mango tiene mucho azúcar.
+amount: Gallinas: unos trozos pequeños por ave.
+amount: Pavos reales: unos trozos cada uno. No encontramos investigaciones específicas sobre pavos reales.
+amount: La fruta cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Pele si quiere y separe la pulpa del hueso.
+prep: Corte en trozos pequeños.
+prep: Tire el hueso y cualquier fruta demasiado madura o fermentada.
+risks: El mango es de bajo riesgo pero muy dulce, así que demasiado significa heces sueltas y un grupo que ignora su pienso. La fruta fermentada o con moho es comida estropeada. El mango seco y sus derivados son azúcar concentrado y a menudo llevan azúcar añadido o sulfitos, así que evítelos.
+q: ¿Pueden las gallinas comer mango?
+a: Sí, pulpa madura en trozos pequeños, como golosina.
+q: ¿Pueden las gallinas comer la piel del mango?
+a: La piel es dura. La mayoría de los criadores da solo la pulpa.
+q: ¿Pueden los pavos reales comer mango?
+a: Unos trozos pequeños están bien como golosina ocasional.
+## pineapple
+name: Piña
+obj: piña
+lab: Sí, un poco
+summary: Pulpa madura en trozos pequeños. Evite la piel dura y el corazón.
+answer: Sí, en pequeñas cantidades. La pulpa madura de la piña es una golosina segura, ácida y azucarada para las gallinas y los pavos reales. Ofrezca trozos pequeños y evite la piel espinosa y el corazón leñoso. Como con todas las frutas de tipo cítrico, las aves pueden rechazarla.
+amount: Gallinas: unos trozos pequeños por ave, de vez en cuando.
+amount: Pavos reales: unos trozos cada uno. No encontramos investigaciones específicas sobre pavos reales.
+amount: La fruta cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Corte la piel y el corazón duro.
+prep: Pique la pulpa pequeña.
+prep: Retire las sobras que empiecen a fermentar.
+risks: La piña no figura como tóxica en las fuentes que consultamos. Es ácida y azucarada, así que demasiada suelta las heces. La piel y el corazón son difíciles de comer. La piña en almíbar y el zumo añaden azúcar y no son comida para aves.
+q: ¿Pueden las gallinas comer piña?
+a: Sí, pulpa madura en trozos pequeños.
+q: ¿Pueden las gallinas comer la piel o el corazón de la piña?
+a: Son duros y no vale la pena darlos. Ofrezca la pulpa blanda.
+q: ¿Pueden los pavos reales comer piña?
+a: Unos trozos pequeños están bien como golosina ocasional.
+## peppers
+name: Pimientos
+obj: pimientos
+lab: Solo fruta madura
+summary: La fruta madura está bien. Las hojas, los tallos y las partes inmaduras, no.
+answer: Solo la fruta madura. Los pimientos morrones maduros son una golosina segura para las gallinas y los pavos reales. UF/IFAS Extension enumera las hojas de pimiento entre las partes de solanáceas que no se deben dar, así que mantenga a las aves lejos de las plantas de pimiento y ofrezca solo la fruta madura.
+amount: Gallinas: unas tiras o un pimiento para compartir entre varias aves.
+amount: Pavos reales: unas tiras o trozos para el grupo.
+amount: Los pimientos cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Lave el pimiento.
+prep: Corte en tiras o trozos. Las semillas se dan con frecuencia.
+prep: Quite los tallos, las hojas y el capuchón, y no dé fruta verde inmadura de la planta.
+risks: Los pimientos son solanáceas. UF/IFAS Extension dice que nunca se den hojas de solanáceas, incluido el pimiento. Las hojas son la parte que hay que evitar, como en el tomate y la patata (vea la página de Cornell sobre alcaloides de tipo solanina). Los pimientos picantes se describen a menudo como inofensivos para las aves, a las que la capsaicina no parece molestar, pero no aportan ningún beneficio alimentario, así que ofrezca pimientos suaves.
+q: ¿Pueden las gallinas comer pimientos morrones?
+a: Sí, la fruta madura como golosina. Deje fuera los tallos y las hojas.
+q: ¿Pueden las gallinas comer pimientos picantes?
+a: A menudo se describen como inofensivos para las aves, pero no hay un beneficio demostrado. Los pimientos suaves son la golosina más segura.
+q: ¿Pueden las gallinas comer hojas o plantas de pimiento?
+a: No. UF/IFAS Extension enumera las hojas de pimiento entre las partes de solanáceas que no se deben dar.
+## celery
+name: Apio
+obj: apio
+lab: Sí
+summary: Sí. Píquelo corto; es casi todo agua.
+answer: Sí. El apio es una verdura segura y acuosa para las gallinas y los pavos reales. Pique los tallos y las hojas en trozos cortos, porque los hilos largos son difíciles de tragar. Aporta poca nutrición, así que ofrézcalo como un pequeño extra.
+amount: Gallinas: unos trozos picados por ave, dentro del límite de golosinas de 20 minutos.
+amount: Pavos reales: un puñado de apio picado para el grupo, como parte de las verduras picadas.
+amount: El apio cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague los tallos y las hojas.
+prep: Pique en trozos cortos, de uno o dos centímetros.
+prep: Retire los trozos mustios.
+risks: El apio es de bajo riesgo. Es sobre todo agua, así que en cantidades grandes aporta poca nutrición y suelta las heces. El apio mustio o viscoso es comida estropeada, y las sobras podridas pueden causar botulismo, según las guías de extensión.
+q: ¿Pueden las gallinas comer apio?
+a: Sí, picado corto, como un pequeño extra.
+q: ¿Pueden las gallinas comer hojas de apio?
+a: Sí. Las hojas frescas están bien.
+q: ¿Pueden los pavos reales comer apio?
+a: Sí, picado, como parte de las verduras además de un pienso completo.
+## spinach
+name: Espinacas
+obj: espinacas
+lab: Sí
+summary: Sí, con moderación. Ofrezca variedad de verduras, no solo espinacas.
+answer: Sí. Las espinacas son una verdura de hoja segura para las gallinas y los pavos reales con moderación. Mézclelas con otras verduras en lugar de hacerlas la principal, porque las guías de extensión advierten de que demasiada verdura puede reducir la puesta.
+amount: Gallinas: unas hojas cada una, como una más de varias verduras. Las verduras de hoja oscura figuran en la lista de buenas verduras de una empresa de piensos.
+amount: Pavos reales: un puñado de hojas picadas para el grupo; las guías de extensión dicen que los pavos reales necesitan verdura y hortalizas picadas.
+amount: Las verduras cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague las hojas.
+prep: Pique para pollitos y aves pequeñas, o dé hojas enteras a los adultos.
+prep: Retire las hojas mustias.
+risks: Las espinacas frescas son de bajo riesgo. Las guías de extensión dicen que el exceso de verdura puede reducir la puesta porque desplaza al pienso. Las espinacas mustias y viscosas son comida estropeada. Lave cualquier producto químico del huerto.
+q: ¿Pueden las gallinas comer espinacas?
+a: Sí, hojas frescas con moderación.
+q: ¿Pueden las gallinas comer espinacas cocidas?
+a: Sencillas y frías, sí. Crudas es más fácil.
+q: ¿Pueden los pavos reales comer espinacas?
+a: Sí. Las verduras de hoja son una parte normal de la dieta de los pavos reales.
+## broccoli
+name: Brócoli
+obj: brócoli
+lab: Sí
+summary: Sí. Cogollos y tallos, crudos o cocidos.
+answer: Sí. El brócoli es una verdura segura para las gallinas y los pavos reales, crudo o cocido. Ofrezca cogollos, hojas o un tallo picado. Mantenga las raciones pequeñas y dentro del tope de golosinas de aproximadamente el 10 % de la dieta.
+amount: Gallinas: unos cogollos por ave, o una cabeza colgada para el grupo. Una empresa de piensos incluye el brócoli entre los favoritos del grupo.
+amount: Pavos reales: un puñado de brócoli picado para el grupo.
+amount: El brócoli cuenta dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuáguelo.
+prep: Cuelgue una cabeza, o pique los tallos pequeños.
+prep: Cocido y frío, sin sal ni mantequilla, también está bien.
+risks: El brócoli es de bajo riesgo. Los tallos duros hay que picarlos para las aves pequeñas. Las cantidades grandes desplazan al pienso. El brócoli en mal estado es comida estropeada y debe tirarse.
+q: ¿Pueden las gallinas comer brócoli?
+a: Sí, crudo o cocido, cogollos y tallos picados.
+q: ¿Pueden las gallinas comer tallos de brócoli?
+a: Sí, picados pequeños.
+q: ¿Pueden los pavos reales comer brócoli?
+a: Sí, picado, como parte de las verduras además de un pienso completo.
+## kale
+name: Col rizada
+obj: col rizada
+lab: Sí
+summary: Sí. Una de las verduras que las empresas de piensos nombran para las gallinas.
+answer: Sí. La col rizada es una verdura de hoja segura para las gallinas y los pavos reales. Una gran empresa de piensos la incluye entre las buenas verduras para gallinas. Cuelgue un manojo o pique las hojas, y mantenga la verdura como un pequeño extra del pienso completo.
+amount: Gallinas: unas hojas cada una, o un manojo colgado para el grupo.
+amount: Pavos reales: un puñado de col rizada picada para el grupo.
+amount: Las verduras cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague las hojas.
+prep: Cuelgue un manojo o pique para las aves más pequeñas.
+prep: Quite los tallos viejos y duros si las aves los ignoran.
+risks: La col rizada es de bajo riesgo. Las guías de extensión dicen que el exceso de verdura puede reducir la puesta porque desplaza al pienso. Las hojas mustias o viscosas son comida estropeada. Lave las hojas del huerto.
+q: ¿Pueden las gallinas comer col rizada?
+a: Sí. Las hojas crudas son una buena verdura.
+q: ¿Pueden las gallinas comer tallos de col rizada?
+a: Sí, picados, si los quieren comer.
+q: ¿Pueden los pavos reales comer col rizada?
+a: Sí. La verdura picada forma parte de la dieta de los pavos reales.
+## peas
+name: Guisantes
+obj: guisantes
+lab: Sí, frescos
+summary: Los guisantes verdes frescos o descongelados están bien. Cueza los secos como las alubias.
+answer: Sí. Los guisantes verdes frescos o descongelados son una golosina segura para las gallinas y los pavos reales. Ofrezca un puñado pequeño. Los guisantes secos y las legumbres secas deben darse cocidos: UF/IFAS Extension y una empresa de piensos advierten contra las alubias crudas, secas o poco cocidas.
+amount: Gallinas: un puñado pequeño de guisantes verdes para varias aves.
+amount: Pavos reales: un puñado para el grupo.
+amount: Los guisantes cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Use guisantes frescos o congelados descongelados a temperatura ambiente.
+prep: Desgrane las vainas frescas si a las aves les cuesta.
+prep: Cueza bien los guisantes secos y déjelos enfriar antes de servirlos.
+risks: Los guisantes verdes frescos son de bajo riesgo. La preocupación son las legumbres crudas, secas o poco cocidas: la guía de una empresa de piensos dice que las alubias poco cocidas o secas contienen hemaglutinina, que puede inhibir la digestión. Los guisantes enlatados con sal añaden sodio, y los guisantes en mal estado llevan moho.
+q: ¿Pueden las gallinas comer guisantes?
+a: Sí, guisantes verdes frescos o descongelados en pequeñas cantidades.
+q: ¿Pueden las gallinas comer guisantes congelados?
+a: Sí, descongelados. Los guisantes congelados duros son difíciles de picotear.
+q: ¿Pueden los pavos reales comer guisantes?
+a: Sí, un puñado pequeño de guisantes verdes es una buena golosina.
+## beans
+name: Alubias
+obj: alubias
+lab: Solo cocidas
+summary: Las alubias cocidas, sí. Las crudas, secas o poco cocidas son dañinas.
+answer: Solo cocidas. Las alubias bien cocidas están bien para las gallinas y los pavos reales en pequeñas cantidades. Las alubias crudas, secas o poco cocidas son dañinas: una empresa de piensos explica que contienen hemaglutinina, y UF/IFAS Extension las enumera entre los alimentos que nunca se deben dar.
+amount: Gallinas: una o dos cucharadas de alubias cocidas sencillas por ave, de vez en cuando.
+amount: Pavos reales: unas cucharadas para el grupo. No encontramos investigaciones específicas sobre pavos reales.
+amount: Las judías verdes frescas (vainas) son otra golosina distinta y más segura.
+prep: Hierva las alubias secas hasta que estén completamente blandas.
+prep: Déjelas enfriar y sírvalas sencillas, sin sal, salsa ni cebolla.
+prep: Nunca sirva alubias crudas o solo remojadas.
+risks: Las alubias crudas y poco cocidas contienen lectinas como la hemaglutinina, que según la nutricionista de Purina puede inhibir la digestión de todo lo que come el ave, y UF/IFAS Extension enumera las alubias crudas, secas o poco cocidas entre los alimentos que nunca se deben dar. Las alubias enlatadas suelen llevar sal y salsa. Las alubias cocidas en salsa añaden azúcar y cebolla.
+q: ¿Pueden las gallinas comer alubias crudas?
+a: No. Las alubias crudas y secas contienen compuestos que interfieren con la digestión y figuran entre los alimentos que nunca se deben dar.
+q: ¿Pueden las gallinas comer alubias cocidas?
+a: Sí, sencillas y bien cocidas, en pequeñas cantidades.
+q: ¿Pueden las gallinas comer judías verdes?
+a: Las vainas frescas de judías verdes se dan con frecuencia en pequeñas cantidades. No son lo mismo que las alubias secas.
+## cherries
+name: Cerezas
+obj: cerezas
+lab: Sin hueso
+summary: La pulpa en pequeñas cantidades. Nunca los huesos ni las semillas.
+answer: Solo la pulpa, sin hueso. La pulpa de la cereza es una golosina dulce para las gallinas y los pavos reales en pequeñas cantidades. Los huesos y las semillas de la cereza contienen amigdalina, que libera cianuro, así que quite todos los huesos y mantenga a las aves lejos de la fruta caída de los cerezos.
+amount: Gallinas: unas cerezas sin hueso por ave, como golosina poco frecuente.
+amount: Pavos reales: unas cerezas sin hueso cada uno. No encontramos investigaciones específicas sobre pavos reales.
+amount: Cuéntelas dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague la fruta.
+prep: Quite el hueso y el rabito; parta las cerezas por la mitad para las aves pequeñas.
+prep: Recoja del suelo la fruta caída para que las aves no se traguen cerezas enteras con hueso.
+risks: Los huesos de los frutos de hueso contienen amigdalina, un glucósido cianogénico. Un artículo veterinario de UC Davis dice que se descompone en cianuro de hidrógeno al digerirse y aconseja quitar todos los huesos y semillas, y PetMD enumera los huesos y semillas de cereza entre los alimentos tóxicos para las aves. Las gallinas que reciben una dosis letal mueren en minutos. Las hojas de cerezo y el follaje marchito también son un riesgo.
+q: ¿Pueden las gallinas comer cerezas?
+a: Sí, sin hueso y en pequeñas cantidades.
+q: ¿Pueden las gallinas comer huesos de cereza?
+a: No. Los huesos contienen amigdalina, que libera cianuro.
+q: ¿Pueden los pavos reales comer cerezas?
+a: Cerezas sin hueso como golosina poco frecuente. Quite todos los huesos.
+## peaches
+name: Melocotones
+obj: melocotones
+lab: Sin hueso
+summary: Pulpa madura en pequeñas cantidades. El hueso es venenoso.
+answer: Solo la pulpa, sin hueso. La pulpa madura del melocotón es una golosina dulce para las gallinas y los pavos reales en pequeñas cantidades. El hueso del melocotón contiene amigdalina, que libera cianuro, así que nunca deje que las aves lo picoteen ni lo traguen.
+amount: Gallinas: unas rodajas por ave, como golosina poco frecuente.
+amount: Pavos reales: unas rodajas cada uno. No encontramos investigaciones específicas sobre pavos reales.
+amount: Cuente los melocotones dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague la fruta.
+prep: Corte la pulpa del hueso y deseche el hueso donde las aves no lleguen.
+prep: Retire la fruta demasiado madura y fermentada.
+risks: Un artículo veterinario de UC Davis enumera los huesos de melocotón entre los huesos de frutos de hueso que contienen amigdalina, que se descompone en cianuro de hidrógeno, y PetMD dice que no se deben dar a las aves los huesos ni las semillas de los melocotones. Los melocotones enteros caídos bajo un árbol pueden tener aún el hueso. La fruta caída llena de avispas o fermentada es comida estropeada.
+q: ¿Pueden las gallinas comer melocotones?
+a: Sí, la pulpa sin el hueso.
+q: ¿Pueden las gallinas comer huesos de melocotón?
+a: No. El hueso contiene amigdalina, que libera cianuro.
+q: ¿Pueden los pavos reales comer melocotones?
+a: Solo la pulpa, en pequeñas cantidades.
+## plums
+name: Ciruelas
+obj: ciruelas
+lab: Sin hueso
+summary: La pulpa en pequeñas cantidades. Quite el hueso.
+answer: Solo la pulpa, sin hueso. La pulpa madura de la ciruela es una golosina dulce para las gallinas y los pavos reales en pequeñas cantidades. Los huesos de ciruela contienen amigdalina, que libera cianuro, así que corte la fruta y deseche el hueso antes de ofrecerla.
+amount: Gallinas: unas rodajas por ave, como golosina poco frecuente.
+amount: Pavos reales: unas rodajas cada uno. No encontramos investigaciones específicas sobre pavos reales.
+amount: Cuente las ciruelas dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague la fruta.
+prep: Corte la pulpa del hueso y deseche el hueso.
+prep: Recoja las ciruelas caídas que estén podridas o fermentadas.
+risks: Un artículo veterinario de UC Davis enumera los huesos de ciruela entre los huesos que contienen amigdalina, un glucósido cianogénico, y PetMD desaconseja dar a las aves los huesos y las semillas de las ciruelas. Las ciruelas son azucaradas, y la fruta caída y fermentada es comida estropeada.
+q: ¿Pueden las gallinas comer ciruelas?
+a: Sí, sin hueso y en pequeñas cantidades.
+q: ¿Pueden las gallinas comer huesos de ciruela?
+a: No. Los huesos de ciruela contienen amigdalina, que libera cianuro.
+q: ¿Pueden los pavos reales comer ciruelas?
+a: Solo la pulpa, en pequeñas cantidades.
+## raspberries
+name: Frambuesas
+obj: frambuesas
+lab: Sí
+summary: Sí. Unas pocas frambuesas maduras son un tentempié saludable.
+answer: Sí. Las frambuesas son un tentempié saludable para las gallinas y los pavos reales en pequeñas cantidades. Ofrezca unas pocas frescas o descongeladas después del pienso completo y tire las que tengan moho o estén blandas. Cuentan dentro del tope de golosinas del 10 %.
+amount: Gallinas: unas pocas frambuesas por ave. Una empresa de piensos nombra bayas como las fresas y los arándanos como tentempiés de uso moderado, y las frambuesas se tratan igual.
+amount: Pavos reales: un puñado pequeño para el grupo.
+amount: Las bayas cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Enjuague las frambuesas frescas.
+prep: Descongele las congeladas.
+prep: Retire las que tengan moho.
+risks: Las frambuesas son de bajo riesgo. Tienen azúcar, así que un cuenco grande suelta las heces y quita el apetito por el pienso. Las frambuesas con moho son un peligro real, porque las toxinas del moho enferman a las aves de corral. La mermelada y los productos azucarados no son comida para aves.
+q: ¿Pueden las gallinas comer frambuesas?
+a: Sí, unas pocas frescas o descongeladas.
+q: ¿Pueden las gallinas comer hojas de frambuesa?
+a: Las aves de campo suelen mordisquear las hojas frescas. Manténgalas lejos de plantas fumigadas.
+q: ¿Pueden los pavos reales comer frambuesas?
+a: Sí, unas pocas como golosina además de un pienso completo.
+## raisins
+name: Pasas
+obj: pasas
+lab: Muy pocas
+summary: Unas pocas como golosina poco frecuente. Son azúcar concentrado.
+answer: Solo unas pocas. Las pasas no son venenosas para las gallinas ni para los pavos reales, pero son uvas secas con azúcar concentrado, así que dé solo unas pocas como golosina poco frecuente. La advertencia sobre las pasas es para los perros, no para las aves de corral.
+amount: Gallinas: dos o tres pasas por ave, de vez en cuando.
+amount: Pavos reales: una pizca pequeña para el grupo. No encontramos investigaciones específicas sobre pavos reales.
+amount: Cuente las pasas dentro del tope de golosinas de aproximadamente el 10 %; lo agotarán enseguida.
+prep: Elija pasas sencillas, sin cobertura de azúcar, chocolate ni yogur.
+prep: Remójelas un poco o píquelas para pollitos y aves pequeñas.
+prep: Tire las que tengan moho o estén pegajosas por la edad.
+risks: Las pasas son sobre todo azúcar, así que las cantidades grandes sueltan las heces y desplazan al pienso. Las pasas cubiertas de chocolate o de yogur no son comida para aves; vea nuestra página sobre el chocolate. El moho de la fruta seca vieja es un riesgo para la salud de las aves de corral.
+q: ¿Pueden las gallinas comer pasas?
+a: Unas pocas, como golosina poco frecuente. Son azúcar concentrado.
+q: ¿Son tóxicas las pasas para las gallinas?
+a: No encontramos ninguna fuente avícola que las considere tóxicas. La advertencia sobre el riñón es para los perros.
+q: ¿Pueden los pavos reales comer pasas?
+a: Una pizca pequeña como golosina poco frecuente.
+## popcorn
+name: Palomitas
+obj: palomitas de maíz
+lab: Solo sencillas
+summary: Palomitas sencillas, hechas con aire, en pequeñas cantidades. Sin sal ni mantequilla.
+answer: Solo sencillas. Las palomitas hechas con aire caliente, sin sal, mantequilla ni sabores, no son dañinas para las gallinas ni para los pavos reales, pero aportan poca nutrición. Nunca dé palomitas de cine ni de microondas, que llevan sal, mantequilla y saborizantes.
+amount: Gallinas: un puñado pequeño para el grupo, de vez en cuando.
+amount: Pavos reales: un puñado pequeño para el grupo.
+amount: Las palomitas cuentan dentro del tope de golosinas de aproximadamente el 10 %.
+prep: Hágalas con aire, o en una sartén sin aceite, sal ni mantequilla.
+prep: Déjelas enfriar.
+prep: Tire las palomitas rancias, húmedas o con moho.
+risks: Los riesgos son lo que se añade. La sal es un veneno para las aves de corral en dosis altas, y la mantequilla y los saborizantes añaden grasa y azúcar. Las palomitas viejas y húmedas pueden enmohecerse, y los productos de maíz son un riesgo conocido de aflatoxinas según el Manual Merck de Veterinaria. Los granos sin reventar son simplemente maíz entero, que las aves adultas manejan.
+q: ¿Pueden las gallinas comer palomitas?
+a: Sí, sencillas y hechas con aire, en pequeñas cantidades.
+q: ¿Pueden las gallinas comer palomitas saladas o con mantequilla?
+a: No. La sal, la mantequilla y los saborizantes no son comida para aves.
+q: ¿Pueden los pavos reales comer palomitas?
+a: Las palomitas sencillas en pequeñas cantidades están bien como golosina poco frecuente.
+## cat-food
+name: Comida para gatos
+obj: comida para gatos
+lab: Rara vez
+summary: Un puñado ocasional en un apuro. No es un alimento habitual.
+answer: Rara vez. Un puñado pequeño de comida para gatos no envenenará a las gallinas ni a los pavos reales, y las aves de corral son omnívoras, pero no está formulada para ellas y suele ser salada y grasa. Úsela solo en un apuro, nunca como alimento habitual.
+amount: Gallinas: unas piezas por ave, rara vez.
+amount: Pavos reales: unas piezas para el grupo, rara vez. Las guías de extensión dicen que los pavos reales comen proteína animal, como insectos, cuando pueden.
+amount: Manténgala dentro del tope de golosinas de aproximadamente el 10 %, y muy por debajo la mayoría de las semanas.
+prep: Ofrezca pienso seco sencillo de una bolsa fresca, no comida húmeda que se queda fuera.
+prep: Sirva en un recipiente y retire las sobras, que también atraen ratas y moscas.
+prep: No use comida con sabor a pescado ni con salsa.
+risks: Una página de extensión de la Universidad de California señala que las aves de corral son omnívoras y comen materia vegetal y animal, pero un pienso completo debe aportar la mayor parte de sus calorías. La comida para gatos no está equilibrada para las aves de corral, y las guías de extensión dicen que se deben evitar los alimentos grasos y salados. La comida húmeda se echa a perder rápido y atrae alimañas. El pienso con moho es un riesgo de toxinas del moho.
+q: ¿Pueden las gallinas comer comida para gatos?
+a: Unas piezas en un apuro. No está formulada para gallinas y suele ser salada y grasa.
+q: ¿Pueden las gallinas comer comida húmeda para gatos?
+a: Mejor no. Se echa a perder rápido y atrae ratas y moscas.
+q: ¿Pueden los pavos reales comer comida para gatos?
+a: Unas piezas rara vez. Use un pienso completo para aves de caza o pavos como base.
+## dog-food
+name: Comida para perros
+obj: comida para perros
+lab: Rara vez
+summary: Un puñado ocasional en un apuro. No es un alimento habitual.
+answer: Rara vez. Un puñado pequeño de comida seca para perros no envenenará a las gallinas ni a los pavos reales, pero no está formulada para ellas. Úsela solo en un apuro, nunca como alimento habitual, y evite la húmeda, la salada o la grasa.
+amount: Gallinas: unas croquetas por ave, rara vez.
+amount: Pavos reales: unas croquetas para el grupo, rara vez.
+amount: Manténgala dentro del tope de golosinas de aproximadamente el 10 %, y muy por debajo la mayoría de las semanas.
+prep: Ofrezca croquetas secas sencillas de una bolsa fresca.
+prep: Remójelas un poco en agua si son grandes y duras.
+prep: Retire las sobras, que atraen ratas y moscas.
+risks: La comida para perros está formulada para perros, no para aves de corral, y las guías de extensión dicen que se deben evitar los alimentos grasos y salados. Una página de extensión de la Universidad de California señala que las aves de corral están mejor cuando una ración comercial equilibrada aporta la mayor parte de sus calorías. La comida húmeda se echa a perder rápido, y las croquetas con moho llevan toxinas del moho. Los piensos con ajo o cebolla en polvo son una preocupación; revise la etiqueta.
+q: ¿Pueden las gallinas comer comida para perros?
+a: Unas croquetas secas en un apuro. No está formulada para gallinas.
+q: ¿Pueden las gallinas comer comida húmeda para perros?
+a: Mejor no. Se echa a perder rápido y atrae alimañas.
+q: ¿Pueden los pavos reales comer comida para perros?
+a: Unas croquetas secas rara vez. La base debe ser un pienso completo para aves de caza o pavos.
+## coffee-grounds
+name: Posos de café
+obj: posos de café
+lab: No dar
+summary: No dar. La cafeína es tóxica para las aves; mantenga los posos fuera de su alcance.
+answer: No. No dé posos de café a las gallinas ni a los pavos reales, y manténgalos fuera de la cama y de los comederos. El café contiene cafeína, una metilxantina que una revisión con revisión por pares enumera como tóxica para las aves. El proceso de preparar el café no la elimina toda.
+amount: Gallinas: nada, tampoco los posos usados.
+amount: Pavos reales: nada.
+amount: El café, el té, las bebidas energéticas y las pastillas de cafeína son el mismo problema.
+prep: Composte los posos en un contenedor cubierto, lejos del gallinero.
+prep: No use los posos como cama ni como material para el baño de polvo.
+prep: Si un ave come una cantidad apreciable, llame sin demora a un veterinario.
+risks: Una revisión con revisión por pares en Frontiers in Veterinary Science enumera el café como fuente de metilxantinas en las aves, que pueden causar hiperactividad, temblores, convulsiones y muerte súbita. La facultad de veterinaria de la Universidad de Illinois dice que la cafeína y el chocolate son estimulantes en las aves que pueden causar hiperexcitabilidad, temblores o convulsiones. No hay ningún beneficio alimentario, y los posos usados conservan algo de cafeína.
+q: ¿Pueden las gallinas comer posos de café?
+a: No. La cafeína es tóxica para las aves.
+q: ¿Son seguros los posos de café usados en el gallinero?
+a: Manténgalos fuera. Los posos usados aún llevan cafeína, y no está establecido un uso seguro alrededor de las gallinas.
+q: ¿Pueden los pavos reales comer posos de café?
+a: No. Evite toda cafeína.
