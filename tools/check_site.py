@@ -108,6 +108,7 @@ SHARE_PAGES = {
     "guides/do-hens-need-a-rooster-to-lay-eggs/index.html", "guides/foods-toxic-to-birds/index.html",
     "guides/found-a-baby-bird/index.html", "guides/how-to-sex-chicks/index.html",
     "guides/incubation-period-by-bird-species/index.html", "guides/why-is-my-bird-screaming/index.html",
+    "egg-candling-chart/index.html", "ru/ovoskopirovanie-yaic-po-dnyam/index.html",
 }
 indexable = []
 for rel, p in pages.items():
@@ -217,7 +218,10 @@ for f in ROOT.rglob("*"):
     rel = f.relative_to(ROOT).as_posix()
     if banned.search(text):
         fail(f"{rel}: contains a banned word")
-    if cyrillic.search(text):
+    # Russian is allowed where it is the page language or planning text: /ru/ pages, docs, build scripts, and the cookie banner strings
+    ru_ok = rel.startswith(("ru/", "docs/", "tools/")) or rel == "js/ga.js"
+    text_no_switch = re.sub(r'<nav class="lang-switch".*?</nav>', "", text, flags=re.S)  # language names are written in their own script
+    if cyrillic.search(text_no_switch) and not ru_ok:
         fail(f"{rel}: contains non-English letters")
 
 if errors:
