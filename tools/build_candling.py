@@ -367,6 +367,7 @@ def head(lang, title_html, desc, kw, graph):
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">{ld}</script>
   <script src="/js/ga.js" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1547877294743851" crossorigin="anonymous"></script>
 </head>
 '''
 
