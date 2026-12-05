@@ -108,6 +108,66 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://lemonstudiocy.com/cookies/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/es/cookies/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/pt/cookies/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/de/cookies/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/fr/cookies/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
+  </url>
   <!-- food-pages:start -->
   <url>
     <loc>https://lemonstudiocy.com/what-can-peacocks-and-chickens-eat/</loc>
@@ -3590,64 +3650,4 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/can-chickens-and-peacocks-eat-zucchini/"/>
   </url>
   <!-- food-pages:end -->
-  <url>
-    <loc>https://lemonstudiocy.com/cookies/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
-  </url>
-  <url>
-    <loc>https://lemonstudiocy.com/es/cookies/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
-  </url>
-  <url>
-    <loc>https://lemonstudiocy.com/pt/cookies/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
-  </url>
-  <url>
-    <loc>https://lemonstudiocy.com/de/cookies/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
-  </url>
-  <url>
-    <loc>https://lemonstudiocy.com/fr/cookies/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lemonstudiocy.com/es/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lemonstudiocy.com/pt/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://lemonstudiocy.com/fr/cookies/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/cookies/"/>
-  </url>
 </urlset>

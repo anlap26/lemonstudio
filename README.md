@@ -114,3 +114,8 @@ python3 tools/check_site.py
 ```
 
 Standard library only. It checks the meta tags and preview image sizes, JSON-LD parsing, internal links, the sitemap, the share bar on the pages that need it, the reserved ad-slot height, and that no page uses a banned word or non-English letters. The same script runs on every pull request in `tools/ci/check.yml.example` (copy it to `.github/workflows/check.yml` to turn it on).
+
+
+## Related pages
+
+Food guides get a «Related guides» (or the matching language heading) block from `tools/build_pages.py`. Static topic guides under `/guides/` are updated by `python3 tools/inject_related.py` (also run at the end of `build_pages.py`). Re-run those after a daily bird-guide batch: `python3 tools/build_pages.py --no-images`.

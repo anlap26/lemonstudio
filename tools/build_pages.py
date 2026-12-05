@@ -27,6 +27,31 @@ SITE = "https://lemonstudiocy.com"
 DATE = "2026-12-04"
 BRAND = "Pava, Hen & Rooster"
 LANGS = ["en", "es", "pt", "de", "fr"]
+
+RELATED_H = {
+    "en": "Related guides",
+    "ru": "Читайте также",
+    "el": "Διαβάστε επίσης",
+    "de": "Lesen Sie auch",
+    "es": "También le puede interesar",
+    "fr": "À lire aussi",
+    "pt": "Leia também",
+}
+
+def pick_food_related(f, n=6):
+    preferred = [s for s in (f.get("rel") or []) if s != f["slug"]]
+    seen = set(preferred) | {f["slug"]}
+    others = [x for x in FOODS if x["slug"] not in seen]
+    def score(other):
+        s = 0
+        if other["c"][0] == f["c"][0]:
+            s += 20
+        if other["p"][0] == f["p"][0]:
+            s += 10
+        return s
+    others.sort(key=score, reverse=True)
+    return (preferred + [x["slug"] for x in others])[:n]
+
 FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3
 TEMPLATE = ROOT / "guides" / "can-birds-eat-eggshells" / "index.html"
 PHOTOS = ["peachick-bowl", "peachick-bowl-2", "hens-blanket", "pava-peahen", "pava-closeup",
@@ -359,8 +384,9 @@ def build_food(lang, f, idx):
     crumbs = [(ui["home"], SITE + "/"), (ui["hub"]["name"], hub_u), (title_name(lang, slug), None)]
     cite = f["src"] + [k for k in ALWAYS_SOURCES if k not in f["src"]]
     graph = graph_for(lang, path, img_slug, title_plain, desc, h1, v["faq"], crumbs, kws, cite)
+    rel_slugs = pick_food_related(f)
     related = "\n".join(
-        f'<li><a href="{food_path(lang, r)}">{esc(q_text(lang, r))}</a> ({esc(view(lang, r)["lab"])})</li>' for r in f["rel"])
+        f'<li><a href="{food_path(lang, r)}">{esc(q_text(lang, r))}</a> ({esc(view(lang, r)["lab"])})</li>' for r in rel_slugs)
     amount = "\n".join(f"<li>{esc(x)}</li>" for x in v["amount"])
     prep = "\n".join(f"<li>{esc(x)}</li>" for x in v["prep"])
     first = v["obj"]
@@ -397,13 +423,13 @@ def build_food(lang, f, idx):
 <p>{esc(v["risks"])}</p>
 {more}<h2>{esc(ui["h_ducks"])}</h2>
 <p>{esc(ducks)}</p>
-{faq_html(ui, v["faq"])}<h2>{esc(ui["h_more"])}</h2>
+{faq_html(ui, v["faq"])}<!-- related:start --><section class="related-pages" aria-labelledby="related-h">
+<h2 id="related-h">{esc(RELATED_H.get(lang, RELATED_H["en"]))}</h2>
 <ul>
-<li><a href="{hub_path(lang)}">{esc(ui["lnk_full"])}</a></li>
 {related}
-<li><a href="/feeding/?q={quote(first)}">{esc(ui["lnk_checker"])}</a></li>
-<li><a href="/guides/foods-toxic-to-birds/">{esc(ui["lnk_toxic"])}</a></li>
 </ul>
+<p><a href="{hub_path(lang)}">{esc(ui["lnk_full"])}</a> · <a href="/feeding/?q={quote(first)}">{esc(ui["lnk_checker"])}</a> · <a href="/guides/foods-toxic-to-birds/">{esc(ui["lnk_toxic"])}</a></p>
+</section><!-- related:end -->
 {sources_html(ui, cite)}</article>
 '''
     title_html = esc(title_plain)
@@ -575,4 +601,6 @@ if __name__ == "__main__":
         make_images(specs)
     if not only:
         update_sitemap()
-    print("built", count, "pages")
+    from inject_related import inject as inject_related
+    n = inject_related(ROOT)
+    print("built", count, "pages; related blocks on", n, "static guides")
