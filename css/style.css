@@ -1139,14 +1139,13 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
 .lang-switch [aria-current="page"] { font-weight: 700; color: var(--ink); }
 
 /* Cookie banner (Consent Mode v2), same pattern as CyNews 24 */
-.cookiebanner{position:fixed;z-index:80;left:0;right:0;bottom:0;background:var(--teal-deep);color:var(--cream);padding:14px 0 16px;box-shadow:0 -6px 20px rgba(20,36,31,.28)}
+.cookiebanner{position:fixed;z-index:80;left:0;right:0;bottom:0;background:var(--teal-deep);color:var(--cream);padding:6px 0;font-size:12.5px;line-height:1.35;box-shadow:0 -2px 8px rgba(20,36,31,.25)}
 .cookiebanner[hidden]{display:none}
-.cookiebanner .cookie-inner{width:min(1100px,calc(100% - 32px));margin:0 auto}
-.cookiebanner p{margin:0 0 8px;max-width:760px;color:var(--cream)}
-.cookiebanner strong{color:#fff}
-.cookiebanner a{color:var(--gold)}
-.cookie-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.cookie-actions button{font:inherit;font-weight:800;padding:8px 16px;cursor:pointer;border:1px solid var(--cream);border-radius:8px;background:transparent;color:var(--cream)}
+.cookiebanner .cookie-inner{width:min(1100px,calc(100% - 24px));margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+.cookiebanner p{margin:0;flex:1 1 280px;max-width:none;color:var(--cream)}
+.cookiebanner a{color:var(--gold);text-decoration:underline;white-space:nowrap}
+.cookie-actions{display:flex;gap:6px;margin:0;flex:none}
+.cookie-actions button{font:inherit;font-weight:700;padding:3px 12px;cursor:pointer;border:1px solid var(--cream);border-radius:8px;background:transparent;color:var(--cream)}
 .cookie-actions button[data-consent="accepted"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
 .cookie-actions button[data-consent="rejected"]{background:transparent;color:var(--cream)}
 .cookie-actions button:hover{background:var(--cream);color:var(--teal-deep)}
