@@ -336,6 +336,7 @@ def head(lang, title_html, desc, kw, graph):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{title_html}</title>
   <meta name="description" content="{esc(desc)}">
   <meta name="keywords" content="{esc(", ".join(kw))}">

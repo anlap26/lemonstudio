@@ -119,3 +119,10 @@ Standard library only. It checks the meta tags and preview image sizes, JSON-LD 
 ## Related pages
 
 Food guides get a «Related guides» (or the matching language heading) block from `tools/build_pages.py`. Static topic guides under `/guides/` are updated by `python3 tools/inject_related.py` (also run at the end of `build_pages.py`). Re-run those after a daily bird-guide batch: `python3 tools/build_pages.py --no-images`.
+
+## Trust pages, robots meta and sitemap dates (Dec 2026)
+
+- `/contact/`, `/terms/`, `/editorial-policy/` are written by `python3 tools/build_trust_pages.py` (texts inside the script, signed "Editorial team").
+- `python3 tools/site_trust.py` is idempotent: it adds the Contact / Terms / Editorial policy links to every footer and `<meta name="robots" content="index, follow, max-image-preview:large">` to every indexable page. Run it after any generator.
+- `python3 tools/sitemap_lastmod.py` sets each sitemap `<lastmod>` to the day the page's main text really changed (from git history; related-page blocks, head and footer are ignored), adds hreflang en + x-default to single-language entries and lists the trust pages. Run it after any generator that touches `sitemap.xml`.
+- Changed German food texts: add the food to `UPDATED` in `tools/build_pages.py` so `dateModified` moves, then `python3 tools/build_pages.py de --no-images`.

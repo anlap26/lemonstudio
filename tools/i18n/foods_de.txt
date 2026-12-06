@@ -548,6 +548,12 @@ q: Dürfen Hühner Orangenschalen essen?
 a: Sie sind zäh und bitter und können Wachs oder Rückstände tragen. Die meisten Halter lassen sie weg.
 q: Dürfen Pfauen Orangen essen?
 a: Ein paar Spalten als Leckerli sind in Ordnung. Es gibt keine pfauenspezifische Forschung.
+q: Dürfen Hühner Mandarinen essen?
+a: Ja, ein paar geschälte Spalten als seltenes Leckerli. Für Mandarinen gilt dasselbe wie für Orangen; mehr dazu im Mandarinen-Ratgeber.
+q: Sind Zitrusfrüchte schlecht für Hühner?
+a: In den geprüften Extension-Quellen werden sie nicht als giftig aufgeführt. Sie sind sauer, viele Hühner fressen sie kaum, und große Mengen machen den Kot weich.
+q: Wie oft dürfen Hühner Orangen bekommen?
+a: Selten, etwa einmal pro Woche ein paar Spalten für die Gruppe. Faule oder schimmelige Früchte immer entfernen.
 ## mango
 name: Mango
 obj: Mango
@@ -567,6 +573,12 @@ q: Dürfen Hühner Mangoschale essen?
 a: Die Schale ist zäh. Die meisten Halter füttern nur das Fruchtfleisch.
 q: Dürfen Pfauen Mango essen?
 a: Ein paar kleine Stücke sind als gelegentliches Leckerli in Ordnung.
+q: Wie viel Mango dürfen Hühner essen?
+a: Ein paar kleine Stücke pro Tier, nicht täglich. Obst und andere Leckerlis zusammen sollten bei etwa 10 % der Tagesration bleiben.
+q: Dürfen Hühner den Mangokern essen?
+a: Nein. Der große Kern ist hart und kann nicht zerkleinert werden. Entfernen Sie ihn und geben Sie nur das reife Fruchtfleisch.
+q: Dürfen Hühner getrocknete Mango essen?
+a: Lieber nicht. Getrocknete Mango ist konzentrierter Zucker und enthält oft zugesetzten Zucker oder Sulfite.
 ## pineapple
 name: Ananas
 obj: Ananas
@@ -586,6 +598,12 @@ q: Dürfen Hühner Ananasschale oder -strunk essen?
 a: Sie sind zäh und nicht fütterungswert. Bieten Sie das weiche Fruchtfleisch an.
 q: Dürfen Pfauen Ananas essen?
 a: Ein paar kleine Stücke sind als gelegentliches Leckerli in Ordnung.
+q: Wie füttere ich Hühner mit Ananas?
+a: Schälen, den Strunk entfernen und das reife Fruchtfleisch in kleine Stücke schneiden. Ein paar Stücke pro Tier, ab und zu, reichen.
+q: Ist Ananas für Hühner giftig?
+a: Nein. Ananas wird in den geprüften Quellen nicht als giftig aufgeführt. Sie ist aber sauer und süß, daher nur in kleinen Mengen.
+q: Dürfen Hühner Ananas aus der Dose essen?
+a: Nein. Dosenananas in Sirup oder Saft enthält zugesetzten Zucker. Frische Ananas ist die bessere Wahl.
 ## peppers
 name: Paprika
 obj: Paprika
@@ -624,6 +642,12 @@ q: Dürfen Hühner Selleriegrün essen?
 a: Ja. Frische Blätter sind in Ordnung.
 q: Dürfen Pfauen Sellerie essen?
 a: Ja, gehackt, als Teil des Gemüses zusätzlich zu einem Alleinfutter.
+q: Fressen Hühner Sellerie gern?
+a: Viele Hühner picken gehackten Sellerie und vor allem die Blätter. Lange Stangen lassen sie oft liegen, darum klein schneiden.
+q: Sind Sellerieblätter für Hühner geeignet?
+a: Ja. Frische Sellerieblätter sind ein gutes Grünfutter, gehackt und in kleinen Mengen.
+q: Dürfen Hühner Knollensellerie essen?
+a: Roh fein gerieben oder gekocht ohne Salz, in kleinen Mengen, ja. Wie Stangensellerie ist er ein Leckerli, kein Hauptfutter.
 ## spinach
 name: Spinat
 obj: Spinat
@@ -643,6 +667,12 @@ q: Dürfen Hühner gekochten Spinat essen?
 a: Einfach und abgekühlt, ja. Roh ist leichter.
 q: Dürfen Pfauen Spinat essen?
 a: Ja. Blattgemüse gehört zur normalen Ernährung von Pfauen.
+q: Ist Spinat für Hühner geeignet?
+a: Ja, frischer Spinat ist ein gutes Grünfutter, wenn er mit anderem Grünzeug abwechselt und das Alleinfutter nicht verdrängt.
+q: Dürfen Hühner Spinat fressen, roh oder gekocht?
+a: Beides ist möglich. Roh ist am einfachsten; gekochter Spinat nur ohne Salz, Butter oder Gewürze und abgekühlt.
+q: Wie viel Spinat ist zu viel?
+a: Wenn Grünzeug mehr als etwa 10 % der Tagesration ausmacht oder die Hühner ihr Futter liegen lassen, ist es zu viel. Dann sinkt laut Extension-Empfehlungen die Legeleistung.
 ## broccoli
 name: Brokkoli
 obj: Brokkoli
@@ -990,6 +1020,12 @@ q: Dürfen Hühner Granatapfelschale essen?
 a: Sie lassen sie meist liegen. Wir haben keine Geflügelquelle gefunden, die die Schale empfiehlt, also entfernen.
 q: Dürfen Pfauen Granatapfel essen?
 a: Ja, ein paar Kerne als Leckerli.
+q: Ist Granatapfel für Hühner geeignet?
+a: Ja, als Leckerli. Brechen Sie die Frucht auf und lassen Sie die Hühner die Kerne herauspicken; das beschäftigt sie. Mehr als etwa 10 % der Tagesration sollten Leckerlis nicht ausmachen.
+q: Fressen auch andere Vögel Granatapfelkerne?
+a: Ja. Viele Garten- und Ziervögel picken die süßen Arillen. Für Hühner, Pfauen, Enten und Wachteln gilt dieselbe Regel: frische Kerne, kleine Menge, keine schimmeligen Früchte.
+q: Wie oft dürfen Hühner Granatapfel bekommen?
+a: Ein- bis zweimal pro Woche eine kleine Portion reicht. Die Kerne sind zuckerhaltig; täglich große Mengen machen den Kot wässrig.
 ## figs
 name: Feigen
 obj: Feigen

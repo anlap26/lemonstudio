@@ -371,6 +371,7 @@ def build(code):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{e(title)}</title>
   <meta name="description" content="{e(desc)}">
   <meta name="keywords" content="{e(c['keywords'])}">
@@ -556,6 +557,9 @@ def build(code):
       <a href="/guides/">{'Bird care guides' if code == 'en' else 'Гайды'}</a>
       <a href="/about/">{'About' if code == 'en' else 'О проекте'}</a>
       <a href="/privacy/">{'Privacy' if code == 'en' else 'Конфиденциальность'}</a>
+      <a href="/contact/">{'Contact' if code == 'en' else 'Контакты'}</a>
+      <a href="/terms/">{'Terms' if code == 'en' else 'Условия'}</a>
+      <a href="/editorial-policy/">{'Editorial policy' if code == 'en' else 'Редакционная политика'}</a>
     </nav>
     <nav class="lang-switch" aria-label="Language"><a href="{c['other']}" hreflang="{c['other_lang']}" lang="{c['other_lang']}">{e(c['other_label'])}</a></nav>
   </div>

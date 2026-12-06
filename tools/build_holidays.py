@@ -358,6 +358,7 @@ def build(code):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{e(c['title'])}</title>
   <meta name="description" content="{e(c['desc'])}">
   <meta name="keywords" content="{e(c['keywords'])}">
@@ -454,6 +455,9 @@ def build(code):
       <a href="/pava-christmas-greetings/">Pava video greetings</a>
       <a href="/about/">About</a>
       <a href="/privacy/">Privacy</a>
+      <a href="/contact/">Contact</a>
+      <a href="/terms/">Terms</a>
+      <a href="/editorial-policy/">Editorial policy</a>
     </nav>
     <nav class="lang-switch" aria-label="{e(c['langs_label'])}">{langs}</nav>
   </div>

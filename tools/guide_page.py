@@ -163,6 +163,7 @@ def write_page(page: dict, lang: str) -> Path:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
 {kw_tag}  <link rel="canonical" href="{url}">

@@ -188,6 +188,7 @@ def build(lang, key):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{e(pg['title'])}</title>
   <meta name="description" content="{e(pg['desc'])}">
   <meta name="keywords" content="{e(pg['keywords'])}">
@@ -265,6 +266,9 @@ def build(lang, key):
       <a href="{m.ORDER}">{e(m.ORDER_T)}</a>
       <a href="/about/">About</a>
       <a href="/privacy/">Privacy</a>
+      <a href="/contact/">Contact</a>
+      <a href="/terms/">Terms</a>
+      <a href="/editorial-policy/">Editorial policy</a>
     </nav>
   </div>
   <div class="footer-inner"><p class="fine">{e(u['fine'])}</p></div>

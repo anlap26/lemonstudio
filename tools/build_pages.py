@@ -35,6 +35,13 @@ LANGS = ["en", "es", "pt", "de", "fr"]
 # breadcrumb points to /ru/guides/). Every other food page keeps the five LANGS.
 LANGS_ALL = LANGS + ["ru"]
 DATE_DEFAULT = "2026-12-04"
+# Pages whose text changed after first publication: (lang, food slug) -> modified date.
+# dateModified and the visible "updated" date use it; datePublished keeps the food date.
+UPDATED = {
+    ("de", s): "2026-12-06"
+    for s in ("pomegranate", "mango", "pineapple", "spinach", "celery", "oranges")
+}
+MODIFIED = None
 
 RELATED_H = {
     "en": "Related guides",
@@ -280,6 +287,7 @@ def head(lang, path, paths, slug_img, title_html, desc, h1, keywords, img_alt, g
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <title>{title_html}</title>
   <meta name="description" content="{esc(desc)}">
   <meta name="keywords" content="{esc(", ".join(keywords))}">
@@ -330,7 +338,7 @@ def graph_for(lang, path, slug_img, title_plain, desc, h1, faq, crumbs, keywords
               "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"},
               "primaryImageOfPage": {"@type": "ImageObject", "url": img}})
     g.append({"@type": "Article", "headline": h1, "description": desc, "inLanguage": lang,
-              "datePublished": DATE, "dateModified": DATE, "keywords": ", ".join(keywords),
+              "datePublished": DATE, "dateModified": MODIFIED or DATE, "keywords": ", ".join(keywords),
               "author": {"@id": SITE + "/#anna"}, "publisher": {"@id": SITE + "/#organization"},
               "image": img, "mainEntityOfPage": u,
               "citation": [{"@type": "CreativeWork", "name": SOURCES[k][0], "url": SOURCES[k][1], "inLanguage": "en"} for k in cite_keys]})
@@ -428,10 +436,11 @@ def with_suffix(t, ui):
 
 
 def build_food(lang, f, idx):
-    global DATE
+    global DATE, MODIFIED
     DATE = f.get("date", DATE_DEFAULT)
     ui = UIS[lang]
     slug = f["slug"]
+    MODIFIED = UPDATED.get((lang, slug))
     v = view(lang, slug)
     paths = all_paths("food", slug)
     path = paths[lang]
@@ -475,7 +484,7 @@ def build_food(lang, f, idx):
   <header>
     <h1>{esc(h1)}</h1>
     <p class="lede">{esc(v["summary"])}</p>
-    <p class="fine">{ui["by"].format(date=DATE)}</p>
+    <p class="fine">{ui["by"].format(date=MODIFIED or DATE)}</p>
   </header>
   {species_boxes(ui, f, v)}
 <p class="answer"><strong>{esc(ui["short"])}</strong> {esc(v["answer"])}</p>
@@ -511,8 +520,9 @@ def build_food(lang, f, idx):
 
 
 def build_hub(lang):
-    global DATE
+    global DATE, MODIFIED
     DATE = "2026-12-06"
+    MODIFIED = None
     ui = UIS[lang]
     H = ui["hub"]
     paths = all_paths("hub")

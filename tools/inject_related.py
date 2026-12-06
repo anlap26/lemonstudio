@@ -37,6 +37,7 @@ STOP = {
 SKIP_DIRS = {
     "demos", "assets", "css", "js", "data", "docs", "tools", "admin", "friends",
     "thanks", "privacy", "cookies", "about", "affiliates", "partneram",
+    "contact", "terms", "editorial-policy",
     "konfidencialnost", "o-proekte", "sanctuary", "feed-calculator",
 }
 
