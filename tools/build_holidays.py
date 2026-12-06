@@ -470,3 +470,7 @@ def build(code):
 if __name__ == "__main__":
     for code in PATHS:
         build(code)
+    # re-apply the Christmas content cluster links that the rebuild above overwrites
+    import build_xmas_cluster
+    build_xmas_cluster.link_from_existing()
+    build_xmas_cluster.link_from_order_pages()

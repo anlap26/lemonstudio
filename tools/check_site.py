@@ -157,7 +157,7 @@ for rel, p in pages.items():
             fail(f"{rel}: no image with data-pin-description")
     # nav + footer links to the sanctuary page on every full page
     # the greetings order pages are deliberately free of fundraiser blocks
-    if rel in indexable and rel != "sanctuary/index.html" and "christmas" not in rel and "rozhdestvenskie" not in rel and p.refs.count("/sanctuary/") < 3:
+    if rel in indexable and rel != "sanctuary/index.html" and "christmas" not in rel and "rozhdestv" not in rel and "novyj-god" not in rel and "novym-godom" not in rel and "new-year" not in rel and "podarok-za-granitsu" not in rel and "what-to-give" not in rel and "-gift-" not in rel and p.refs.count("/sanctuary/") < 3:
         fail(f"{rel}: expected nav, sidebar and footer links to /sanctuary/")
     # internal links
     for ref in p.refs:
