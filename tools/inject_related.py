@@ -31,6 +31,7 @@ STOP = {
     "by", "at", "is", "are", "was", "were", "be", "this", "that", "it", "how",
     "what", "why", "when", "where", "who", "can", "bird", "birds", "chicken",
     "chickens", "peacock", "peacocks", "peafowl", "guide", "guides",
+    "почему", "как", "сколько", "что", "можно", "для", "или", "это", "pava", "hen", "rooster",
 }
 
 SKIP_DIRS = {
@@ -38,6 +39,16 @@ SKIP_DIRS = {
     "thanks", "privacy", "cookies", "about", "affiliates", "partneram",
     "konfidencialnost", "o-proekte", "sanctuary", "feed-calculator",
 }
+
+
+SILO_GLOBS = [
+    "chickens/**/index.html", "eggs/**/index.html", "incubation/*/index.html", "peafowl/**/index.html",
+    "pet-birds/**/index.html", "ducks-geese/**/index.html", "cyprus-birds/**/index.html", "wild-birds/**/index.html",
+    "feed-amount-calculator-by-species/index.html",
+    "ru/kury/**/index.html", "ru/yaytsa/**/index.html", "ru/inkubaciya/**/index.html", "ru/pavliny/**/index.html",
+    "ru/popugai/**/index.html", "ru/pticy-kipra/index.html", "ru/kombikorm-dlya-kur-sostav-i-norma/index.html",
+    "ru/kalkulyator-korma-dlya-pticy/index.html", "ru/ovoskopirovanie-yaic-po-dnyam/index.html",
+]
 
 
 def esc(s: str) -> str:
@@ -108,6 +119,16 @@ def catalog(root: Path) -> list[dict]:
                 item = parse_page(p, root)
                 if item:
                     pages.append(item)
+    # Guide silos outside /guides/ (Day 1+ queue pages), so older guides link to new ones too
+    seen = {p["path"] for p in pages}
+    for pattern in SILO_GLOBS:
+        for p in sorted(root.glob(pattern)):
+            if p in seen or p.parent == root:
+                continue
+            item = parse_page(p, root)
+            if item:
+                pages.append(item)
+                seen.add(p)
     return pages
 
 
@@ -168,6 +189,8 @@ def inject(root: Path | None = None) -> int:
     pages = catalog(root)
     updated = 0
     for cur in pages:
+        if 'data-related="manual"' in cur["html"]:
+            continue  # hand-picked block, keep it
         items = pick(cur, pages)
         if len(items) < 2:
             continue
