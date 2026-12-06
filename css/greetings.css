@@ -1,0 +1,80 @@
+/* Pava Christmas greetings page. Scoped to .gr-page. */
+.gr-page { --xmas-red: #a3262a; --xmas-green: #14352f; }
+.gr-wrap { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
+.gr-main { display: block; }
+.gr-hero {
+  background: radial-gradient(1200px 500px at 85% 0%, rgba(240,212,138,.18), transparent 60%), linear-gradient(160deg, #14352f 0%, #0f2a25 100%);
+  color: #f7f3ea; padding: 2rem 0 3rem;
+}
+.gr-hero-grid { display: grid; gap: 2rem; align-items: center; }
+.gr-hero .breadcrumb, .gr-hero .breadcrumb a { color: rgba(247,243,234,.75); }
+.gr-hero .eyebrow { color: var(--gold); }
+.gr-hero h1 { color: #fff; font-size: clamp(2.4rem, 7vw, 4.4rem); margin-bottom: .8rem; }
+.gr-hero .lede { color: rgba(247,243,234,.92); }
+.gr-from { display: inline-block; margin: .4rem 0 0; padding: .35rem .9rem; border-radius: 999px; background: var(--xmas-red); color: #fff; font-weight: 700; }
+.gr-note { margin-top: 1rem; color: rgba(247,243,234,.8); font-size: .95rem; }
+.gr-hero-photo { justify-self: center; width: min(320px, 70%); }
+.gr-hero-photo img { display: block; width: 100%; height: auto; border-radius: 1.4rem; border: 4px solid var(--gold); box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+.gr-section { padding: 3rem 0; }
+.gr-alt { background: var(--paper); border-block: 1px solid var(--line); }
+.gr-section h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); }
+.gr-sub { color: var(--ink-soft); max-width: 42rem; }
+.gr-h3 { margin-top: 2.2rem; font-size: 1.7rem; }
+.gr-steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.gr-steps li { background: var(--white); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.2rem 1.2rem 1rem; }
+.gr-steps h3 { font-size: 1.5rem; }
+.gr-steps p { margin: 0; color: var(--ink-soft); }
+.gr-num { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--xmas-red); color: #fff; font-weight: 800; margin-bottom: .5rem; }
+.gr-cards { display: grid; gap: 1rem; margin-top: 1.4rem; }
+.gr-card { position: relative; background: var(--white); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.3rem; box-shadow: var(--shadow); }
+.gr-card-hot { border-color: var(--gold-deep); }
+.gr-card h3 { font-size: 1.6rem; margin-bottom: .2rem; }
+.gr-price { font-family: var(--serif); font-size: 2.8rem; line-height: 1; margin: .2rem 0 .3rem; color: var(--xmas-red); font-weight: 700; }
+.gr-qty { font-weight: 700; margin-bottom: .4rem; }
+.gr-save { display: inline-block; margin: 0; padding: .15rem .7rem; border-radius: 999px; background: var(--ok-bg); color: var(--ok); font-weight: 700; font-size: .9rem; }
+.gr-addons { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .6rem; }
+.gr-addons li { display: flex; justify-content: space-between; gap: 1rem; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: .9rem; padding: .75rem 1rem; }
+.gr-addons span { display: block; color: var(--ink-soft); font-size: .95rem; }
+.gr-addons b { white-space: nowrap; color: var(--xmas-red); font-size: 1.1rem; }
+.gr-samples { display: grid; gap: 1.4rem; margin-top: 1.4rem; }
+.gr-sample { margin: 0; }
+.gr-sample-media { position: relative; border-radius: 1.1rem; overflow: hidden; background: #000; aspect-ratio: 9 / 16; max-width: 300px; }
+.gr-sample-media img, .gr-sample-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gr-badge { position: absolute; left: .6rem; right: .6rem; bottom: .6rem; padding: .35rem .6rem; border-radius: .6rem; background: rgba(20,36,31,.85); color: #fff; font-size: .82rem; font-weight: 700; text-align: center; }
+.gr-sample figcaption { margin-top: .6rem; color: var(--ink-soft); font-size: .95rem; max-width: 300px; }
+.gr-corp { display: block; }
+.gr-list { padding-left: 1.2rem; margin: 0 0 1.2rem; }
+.gr-list li { margin: .3rem 0; }
+.gr-order > * { max-width: 760px; }
+.gr-form { display: grid; gap: 1rem; margin-top: 1rem; background: var(--paper); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.2rem; }
+.gr-form label { display: grid; gap: .3rem; font-weight: 700; }
+.gr-form label small { font-weight: 400; color: var(--ink-soft); }
+.gr-form input[type=text], .gr-form input[type=email], .gr-form input[type=date], .gr-form select, .gr-form textarea, .gr-pay textarea {
+  font: inherit; font-weight: 400; padding: .7rem .8rem; border: 1px solid rgba(20,36,31,.3); border-radius: .7rem; background: #fff; color: var(--ink); width: 100%; min-height: 44px;
+}
+.gr-row { display: grid; gap: 1rem; }
+.gr-form fieldset { border: 1px solid var(--line); border-radius: .9rem; padding: .6rem .9rem .9rem; margin: 0; display: grid; gap: .3rem; }
+.gr-form legend { font-weight: 700; padding: 0 .4rem; }
+.gr-form .gr-check { display: flex; align-items: center; gap: .6rem; font-weight: 500; min-height: 44px; }
+.gr-check input { width: 1.2rem; height: 1.2rem; accent-color: var(--xmas-red); }
+.gr-total { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: baseline; }
+.gr-total strong { font-family: var(--serif); font-size: 2rem; color: var(--xmas-red); }
+.gr-total small { color: var(--ink-soft); }
+.gr-error { margin: 0; color: var(--danger); background: var(--danger-bg); padding: .6rem .8rem; border-radius: .6rem; font-weight: 700; }
+.gr-pay { margin-top: 1.2rem; background: var(--ok-bg); border: 1px solid #b7dfc8; border-radius: 1.2rem; padding: 1.2rem; }
+.gr-pay[hidden], .gr-error[hidden] { display: none; }
+.gr-ok { font-weight: 700; color: var(--ok); }
+.gr-pay textarea { margin: .5rem 0 .8rem; font-size: .9rem; }
+.gr-paynote-static { margin-top: 1rem; color: var(--ink-soft); }
+.gr-faq details { background: var(--white); border: 1px solid var(--line); border-radius: .9rem; padding: .1rem 1rem; margin: .6rem 0; }
+.gr-faq summary { cursor: pointer; font-weight: 700; padding: .75rem 0; min-height: 44px; }
+.gr-faq details p { color: var(--ink-soft); }
+@media (min-width: 760px) {
+  .gr-hero-grid { grid-template-columns: 1.3fr 1fr; }
+  .gr-hero { padding: 3rem 0 4rem; }
+  .gr-steps, .gr-cards { grid-template-columns: repeat(3, 1fr); }
+  .gr-addons { grid-template-columns: repeat(2, 1fr); }
+  .gr-samples { grid-template-columns: repeat(3, 1fr); }
+  .gr-row { grid-template-columns: 1fr 1fr; }
+}
+.gr-hero .lang-switch { margin: -.4rem 0 1rem; font-size: .95rem; } .gr-hero .lang-switch a { color: var(--gold); }

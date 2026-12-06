@@ -156,7 +156,8 @@ for rel, p in pages.items():
         if not any(i.get("data-pin-description") for i in p.imgs):
             fail(f"{rel}: no image with data-pin-description")
     # nav + footer links to the sanctuary page on every full page
-    if rel in indexable and rel != "sanctuary/index.html" and p.refs.count("/sanctuary/") < 3:
+    # the greetings order pages are deliberately free of fundraiser blocks
+    if rel in indexable and rel != "sanctuary/index.html" and "christmas" not in rel and "rozhdestvenskie" not in rel and p.refs.count("/sanctuary/") < 3:
         fail(f"{rel}: expected nav, sidebar and footer links to /sanctuary/")
     # internal links
     for ref in p.refs:
