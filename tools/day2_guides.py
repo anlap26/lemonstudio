@@ -52,10 +52,25 @@ RU_EXISTING = [
 ]
 
 
+RU_FOODS = [
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-arakhis/", "Можно ли курам и павлинам есть арахис?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-gretskie-orekhi/", "Можно ли курам и павлинам есть грецкие орехи?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-kinoa/", "Можно ли курам и павлинам есть киноа?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-chechevitsa/", "Можно ли курам и павлинам есть чечевицу?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-med/", "Можно ли курам и павлинам есть мёд?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-griby/", "Можно ли курам и павлинам есть грибы?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-ovsyanye-khlopya/", "Можно ли курам и павлинам есть овсяные хлопья?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-mandariny/", "Можно ли курам и павлинам есть мандарины?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-sparzha/", "Можно ли курам и павлинам есть спаржу?"),
+    ("/ru/mozhno-li-kuram-i-pavlinam-est-khalapeno-i-ostryy-perets/", "Можно ли курам и павлинам есть халапеньо и острый перец?"),
+]
+
+
 def ru_hub(pages):
     new = [(p["ru"]["path"], p["ru"]["h1"]) for p in pages if "ru" in p["langs"]]
     groups = [
         ("Куры и корм", [x for x in new + RU_EXISTING if "/kury/" in x[0] or "kombikorm" in x[0] or "kalkulyator" in x[0] or "/yaytsa/" in x[0]]),
+        ("Чем кормить кур и павлинов", RU_FOODS),
         ("Инкубация", [x for x in RU_EXISTING if "inkubaciya" in x[0] or "ovoskop" in x[0]]),
         ("Павлины", [x for x in RU_EXISTING if "pavlin" in x[0]]),
         ("Попугаи и дикие птицы", [x for x in new if "popugai" in x[0] or "pticy-kipra" in x[0]]),

@@ -23,11 +23,18 @@ from food_data import FOODS as FOODS_A, SOURCES, COMMON_PEAFOWL_NOTE  # noqa: E4
 from food_data_new import NEW_FOODS  # noqa: E402
 from food_data_batch3 import NEW_FOODS3  # noqa: E402
 from food_data_batch4 import NEW_FOODS4  # noqa: E402
+from food_data_batch5 import NEW_FOODS5, NEW_SOURCES5, EXTRA_REL5  # noqa: E402
+
+SOURCES.update(NEW_SOURCES5)
 
 SITE = "https://lemonstudiocy.com"
 DATE = "2026-12-04"
 BRAND = "Pava, Hen & Rooster"
 LANGS = ["en", "es", "pt", "de", "fr"]
+# Russian has single food pages only for the foods that appear in tools/i18n/foods_ru*.txt (no Russian food hub; the
+# breadcrumb points to /ru/guides/). Every other food page keeps the five LANGS.
+LANGS_ALL = LANGS + ["ru"]
+DATE_DEFAULT = "2026-12-04"
 
 RELATED_H = {
     "en": "Related guides",
@@ -41,6 +48,7 @@ RELATED_H = {
 
 def pick_food_related(f, n=6):
     preferred = [s for s in (f.get("rel") or []) if s != f["slug"]]
+    preferred += [s for s in EXTRA_REL5.get(f["slug"], []) if s not in preferred and s != f["slug"]]
     seen = set(preferred) | {f["slug"]}
     others = [x for x in FOODS if x["slug"] not in seen]
     def score(other):
@@ -53,22 +61,27 @@ def pick_food_related(f, n=6):
     others.sort(key=score, reverse=True)
     return (preferred + [x["slug"] for x in others])[:n]
 
-FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3 + NEW_FOODS4
+FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3 + NEW_FOODS4 + NEW_FOODS5
 TEMPLATE = ROOT / "guides" / "can-birds-eat-eggshells" / "index.html"
 PHOTOS = ["peachick-bowl", "peachick-bowl-2", "hens-blanket", "pava-peahen", "pava-closeup",
           "rooster-swing", "young-bird-floor", "peafowl-train", "first-flight", "peafowl-train-2"]
 ALWAYS_SOURCES = ["ucd_cvet", "ncsu_duck"]
 HUB_SRC = ["purina_treats", "ext_feed", "kstate", "neb", "ucd", "uga", "merck_myco", "merck_pois", "ucd_cvet", "ncsu_duck", "ext_geese"]
 
-UIS = {l: importlib.import_module(f"ui_{l}").UI for l in LANGS}
+UIS = {l: importlib.import_module(f"ui_{l}").UI for l in LANGS_ALL}
 
 
 def esc(s):
     return html.escape(s, quote=True)
 
 
+CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+               ["a","b","v","g","d","e","e","zh","z","i","y","k","l","m","n","o","p","r","s","t","u","f","kh","ts","ch","sh","shch","","y","","e","yu","ya"]))
+
+
 def slugify(s):
-    s = s.lower().replace("ß", "ss").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue")
+    s = "".join(CYR.get(c, c) for c in s.lower())
+    s = s.replace("ß", "ss").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue")
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"\(.*?\)", " ", s)
@@ -97,6 +110,21 @@ def parse_foods(path):
     return data
 
 
+def parse_lang_files(lang):
+    """Merge tools/i18n/foods_<lang>.txt with the per-batch files foods_<lang>_b*.txt."""
+    data = {}
+    base = ROOT / "tools" / "i18n"
+    files = sorted(base.glob(f"foods_{lang}.txt")) + sorted(base.glob(f"foods_{lang}_b*.txt"))
+    for fp in files:
+        data.update(parse_foods(fp))
+    return data
+
+
+def langs_for(slug):
+    """Languages that have a page for this food."""
+    return LANGS + (["ru"] if slug in RU_SLUGS else [])
+
+
 def food_views(lang):
     """slug -> view dict for the language."""
     if lang == "en":
@@ -106,12 +134,14 @@ def food_views(lang):
                                   answer=f["answer"], amount=f["amount"], prep=f["prep"], risks=f["risks"],
                                   more=f.get("more"), faq=f["faq"])
         return out
-    data = parse_foods(ROOT / "tools" / "i18n" / f"foods_{lang}.txt")
+    data = parse_lang_files(lang)
     missing = [f["slug"] for f in FOODS if f["slug"] not in data]
-    if missing:
+    if missing and lang != "ru":
         raise SystemExit(f"{lang}: missing foods {missing}")
     out = {}
     for f in FOODS:
+        if f["slug"] not in data:
+            continue
         d = data[f["slug"]]
         for k in ("name", "obj", "lab", "summary", "answer", "risks"):
             assert d.get(k), (lang, f["slug"], k)
@@ -124,6 +154,7 @@ def food_views(lang):
 
 VIEWS = {}
 FOOD = {f["slug"]: f for f in FOODS}
+RU_SLUGS = set(parse_lang_files("ru"))
 
 
 def view(lang, slug):
@@ -233,7 +264,7 @@ def tail(lang):
 def alternates(paths):
     """paths: lang -> path"""
     out = ""
-    for l in LANGS:
+    for l in paths:
         out += f'  <link rel="alternate" hreflang="{l}" href="{SITE}{paths[l]}">\n'
     out += f'  <link rel="alternate" hreflang="x-default" href="{SITE}{paths["en"]}">\n'
     return out
@@ -279,7 +310,7 @@ def head(lang, path, paths, slug_img, title_html, desc, h1, keywords, img_alt, g
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">{ld}</script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=window.gtag||gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);(function(){try{if(localStorage.getItem('lemonstudiocy-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}}catch(e){}})();</script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}window.gtag=window.gtag||gtag;gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500}});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);(function(){{try{{if(localStorage.getItem('lemonstudiocy-consent')==='accepted'){{gtag('consent','update',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}});}}}}catch(e){{}}}})();</script>
   <script src="/js/ga.js" defer></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1547877294743851" crossorigin="anonymous"></script>
 </head>
@@ -293,7 +324,7 @@ def graph_for(lang, path, slug_img, title_plain, desc, h1, faq, crumbs, keywords
     for n in ld_nodes:
         n = dict(n)
         if n["@type"] == "WebSite":
-            n["inLanguage"] = LANGS
+            n["inLanguage"] = LANGS + (["ru"] if lang == "ru" else [])
         g.append(n)
     g.append({"@type": "WebPage", "@id": u + "#webpage", "url": u, "name": title_plain, "description": desc,
               "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"},
@@ -331,7 +362,7 @@ def sources_html(ui, keys):
 
 def lang_switch(lang, paths):
     items = []
-    for l in LANGS:
+    for l in paths:
         u = UIS[l]
         if l == lang:
             items.append(f'<span aria-current="page" lang="{l}">{esc(u["name"])}</span>')
@@ -352,6 +383,8 @@ def food_keywords(lang, slug):
     v = view(lang, slug)
     kws = [k.format(obj=v["obj"]) for k in ui["kw"]]
     sug = SUGGEST.get(lang, {}).get(slug, [])
+    if lang == "en":
+        sug = sug + BATCH5_EN.get(slug, [])
     return list(dict.fromkeys(kws + sug))
 
 
@@ -359,12 +392,34 @@ try:
     SUGGEST = json.loads((ROOT / "tools" / "autocomplete_all.json").read_text())
 except OSError:
     SUGGEST = {}
+try:
+    BATCH5_EN = json.loads((ROOT / "tools" / "autocomplete_batch5_en.json").read_text())
+except OSError:
+    BATCH5_EN = {}
 
 
 def all_paths(kind, slug=None):
     if kind == "hub":
         return {l: hub_path(l) for l in LANGS}
-    return {l: food_path(l, slug) for l in LANGS}
+    return {l: food_path(l, slug) for l in langs_for(slug)}
+
+
+def fit_desc(h1, summary, limit=168):
+    full = f"{h1} {summary}"
+    if len(full) <= limit:
+        return full
+    sents = re.split(r"(?<=[.!?])\s+", summary)
+    out = h1
+    for sn in sents:
+        if len(out) + 1 + len(sn) <= limit:
+            out += " " + sn
+        else:
+            break
+    if out != h1 and len(out) >= 60:
+        return out
+    room = limit - len(h1) - 2
+    cut = summary[:room].rsplit(" ", 1)[0].rstrip(",;:- ")
+    return f"{h1} {cut}\u2026"
 
 
 def with_suffix(t, ui):
@@ -373,6 +428,8 @@ def with_suffix(t, ui):
 
 
 def build_food(lang, f, idx):
+    global DATE
+    DATE = f.get("date", DATE_DEFAULT)
     ui = UIS[lang]
     slug = f["slug"]
     v = view(lang, slug)
@@ -381,15 +438,24 @@ def build_food(lang, f, idx):
     img_slug = food_slug("en", slug)
     h1 = q_text(lang, slug)
     title_plain = with_suffix(h1, ui)
-    desc = f"{h1} {v['summary']}"
+    desc = fit_desc(h1, v["summary"])
     kws = food_keywords(lang, slug)
     hub_u = SITE + hub_path(lang)
     crumbs = [(ui["home"], SITE + "/"), (ui["hub"]["name"], hub_u), (title_name(lang, slug), None)]
     cite = f["src"] + [k for k in ALWAYS_SOURCES if k not in f["src"]]
     graph = graph_for(lang, path, img_slug, title_plain, desc, h1, v["faq"], crumbs, kws, cite)
-    rel_slugs = pick_food_related(f)
+    rel_slugs = pick_food_related(f, n=len(FOODS))
+    if lang == "ru":
+        rel_slugs = [r for r in rel_slugs if r in RU_SLUGS][:6]
+    else:
+        rel_slugs = rel_slugs[:6]
     related = "\n".join(
         f'<li><a href="{food_path(lang, r)}">{esc(q_text(lang, r))}</a> ({esc(view(lang, r)["lab"])})</li>' for r in rel_slugs)
+    if lang == "ru":
+        related += ("\n<li><a href=\"/ru/kombikorm-dlya-kur-sostav-i-norma/\">Комбикорм для кур: состав, норма, как выбрать</a></li>"
+                    "\n<li><a href=\"/ru/kalkulyator-korma-dlya-pticy/\">Калькулятор корма для птицы</a></li>"
+                    "\n<li><a href=\"/ru/guides/\">Все гайды на русском</a></li>")
+    full_u = "/" + UIS["en"]["hub"]["slug"] + "/" if lang == "ru" else hub_path(lang)
     amount = "\n".join(f"<li>{esc(x)}</li>" for x in v["amount"])
     prep = "\n".join(f"<li>{esc(x)}</li>" for x in v["prep"])
     first = v["obj"]
@@ -431,7 +497,7 @@ def build_food(lang, f, idx):
 <ul>
 {related}
 </ul>
-<p><a href="{hub_path(lang)}">{esc(ui["lnk_full"])}</a> · <a href="/feeding/?q={quote(first)}">{esc(ui["lnk_checker"])}</a> · <a href="/guides/foods-toxic-to-birds/">{esc(ui["lnk_toxic"])}</a></p>
+<p><a href="{full_u}">{esc(ui["lnk_full"])}</a> · <a href="/feeding/?q={quote(first)}">{esc(ui["lnk_checker"])}</a> · <a href="/guides/foods-toxic-to-birds/">{esc(ui["lnk_toxic"])}</a></p>
 </section><!-- related:end -->
 {sources_html(ui, cite)}</article>
 '''
@@ -445,6 +511,8 @@ def build_food(lang, f, idx):
 
 
 def build_hub(lang):
+    global DATE
+    DATE = "2026-12-06"
     ui = UIS[lang]
     H = ui["hub"]
     paths = all_paths("hub")
@@ -563,23 +631,24 @@ def update_sitemap():
     s = p.read_text(encoding="utf-8")
     s = re.sub(r"<urlset[^>]*>", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">', s, count=1)
     s = re.sub(r"\s*<!-- food-pages:start -->.*?<!-- food-pages:end -->", "", s, flags=re.S)
-    generated = [hub_path(l) for l in LANGS] + [food_path(l, f["slug"]) for l in LANGS for f in FOODS]
+    generated = [hub_path(l) for l in LANGS] + [food_path(l, f["slug"]) for f in FOODS for l in langs_for(f["slug"])]
     for path in generated:  # remove entries from the earlier English-only build
         s = re.sub(r"\s*<url>\s*<loc>" + re.escape(SITE + path) + r"</loc>.*?</url>", "", s, flags=re.S)
     blocks = []
 
-    def block(paths, priority):
+    def block(paths, priority, lastmod):
         out = ""
-        for l in LANGS:
-            alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{a}" href="{SITE}{paths[a]}"/>' for a in LANGS)
+        for l in paths:
+            alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{a}" href="{SITE}{paths[a]}"/>' for a in paths)
             alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{paths["en"]}"/>'
-            out += (f"  <url>\n    <loc>{SITE}{paths[l]}</loc>\n    <lastmod>{DATE}</lastmod>\n"
+            out += (f"  <url>\n    <loc>{SITE}{paths[l]}</loc>\n    <lastmod>{lastmod}</lastmod>\n"
                     f"    <changefreq>weekly</changefreq>\n    <priority>{priority}</priority>{alts}\n  </url>\n")
         return out
 
-    blocks.append(block(all_paths("hub"), "0.9"))
+    blocks.append(block(all_paths("hub"), "0.9", "2026-12-06"))
     for f in FOODS:
-        blocks.append(block(all_paths("food", f["slug"]), "0.7"))
+        lm = f.get("date") or ("2026-12-06" if f["slug"] in EXTRA_REL5 else DATE_DEFAULT)
+        blocks.append(block(all_paths("food", f["slug"]), "0.7", lm))
     add = "  <!-- food-pages:start -->\n" + "".join(blocks) + "  <!-- food-pages:end -->\n"
     s = s.replace("</urlset>", add + "</urlset>")
     p.write_text(s, encoding="utf-8")
@@ -587,14 +656,16 @@ def update_sitemap():
 
 if __name__ == "__main__":
     only = [a for a in sys.argv[1:] if not a.startswith("--")]
-    langs = only or LANGS
+    langs = only or LANGS_ALL
     count = 0
     for lang in langs:
-        build_hub(lang)
-        count += 1
-        for i, f in enumerate(FOODS):
-            build_food(lang, f, i)
+        if lang in LANGS:
+            build_hub(lang)
             count += 1
+        for i, f in enumerate(FOODS):
+            if lang in langs_for(f["slug"]):
+                build_food(lang, f, i)
+                count += 1
     specs = [(UIS["en"]["hub"]["slug"], "FOOD GUIDE", UIS["en"]["hub"]["name"], "Safe and unsafe foods, with sources", "peachick-bowl")]
     for i, f in enumerate(FOODS):
         v = view("en", f["slug"])

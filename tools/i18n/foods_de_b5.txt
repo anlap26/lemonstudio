@@ -1,0 +1,220 @@
+## peanuts
+name: Erdnüsse
+obj: Erdnüsse
+lab: Ja, ein paar
+summary: Ja, ein paar naturbelassene, ungesalzene, frische Erdnüsse. Gesalzene, schimmelige oder muffige Erdnüsse sind das Problem, nicht die Erdnuss selbst.
+answer: Ja, ein paar. Hühner und Pfauen dürfen naturbelassene, ungesalzene Erdnüsse als gelegentliches Leckerli fressen. Erdnüsse sind sehr fettreich, deshalb reicht eine kleine Handvoll für die ganze Gruppe. Die eigentliche Gefahr ist Schimmel: Erdnüsse können Aflatoxin enthalten, das die Leber schädigt. Geben Sie nur frische, trockene, geschälte Erdnüsse und niemals gesalzene, gewürzte oder muffige.
+amount: Hühner: ein bis zwei geschälte Erdnüsse pro Tier, höchstens ein- bis zweimal pro Woche, und nur so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein paar Erdnüsse pro Tier, verstreut, damit auch die scheuen Vögel etwas abbekommen. Pfauen sind größer, aber die Leckerli-Grenze ist dieselbe.
+amount: Alle Leckerlis zusammen bleiben unter etwa 10 % der Tagesration, und das Alleinfutter kommt zuerst.
+prep: Kaufen Sie naturbelassene Erdnüsse für den Menschen: roh oder trocken geröstet, ohne Salz, Öl, Zucker oder Überzug.
+prep: Nehmen Sie sie aus der Schale. Schalen sind zäh, bringen dem Vogel nichts, und Schimmel kann sich darin verstecken.
+prep: Riechen und prüfen Sie jede Charge. Ein muffiger Geruch, dunkle Flecken oder Staub bedeuten: die ganze Tüte in den Müll.
+prep: Lagern Sie sie trocken und kühl und streuen Sie eine kleine Menge aus, statt bei feuchtem Wetter eine Schale stehen zu lassen.
+risks: Schimmel ist das erdnussspezifische Risiko. Das Merck Veterinary Manual beschreibt Aflatoxine als Giftstoffe von Schimmelpilzen auf gelagerten Feldfrüchten, die die Leber schädigen und bei Geflügel Wachstum und Legeleistung senken können; Erdnüsse sind dafür ein klassisches Beispiel. Aflatoxin sieht man nicht, und normales Kochen entfernt es nicht zuverlässig, deshalb hilft nur: frische, trockene, saubere Nüsse. Gesalzene, honiggeröstete, schokolierte oder gewürzte Erdnüsse sind tabu, denn zu viel Salz ist für Vögel giftig. Außerdem sind Erdnüsse sehr fettreich, große Portionen verdrängen das richtige Futter.
+q: Dürfen Hühner rohe Erdnüsse essen?
+a: Naturbelassene rohe Erdnüsse bieten viele Halter als Leckerli an, und wir haben keine Extension-Quelle gefunden, die sie verbietet. Sie müssen frisch und trocken sein, denn rohe Erdnüsse schimmeln leicht. Ungesalzene trocken geröstete Erdnüsse sind eine einfache Alternative.
+q: Dürfen Hühner Erdnussschalen essen?
+a: Besser nicht. Schalen sind hart und bringen keine Nährstoffe, und feuchte Schalen können Schimmel enthalten. Schälen Sie die Erdnüsse zuerst.
+q: Dürfen Pfauen Erdnüsse essen?
+a: Ja, ein paar ungesalzene Erdnüsse als Leckerli zusätzlich zu einem Alleinfutter für Wildgeflügel oder Puten.
+q: Dürfen Hühner Erdnussbutter essen?
+a: Wir würden darauf verzichten. Sie ist klebrig, viele Gläser enthalten Salz oder Zucker, und manche zuckerfreien Sorten enthalten Xylit, das für viele Tiere giftig ist. Wenn überhaupt, dann Etikett prüfen und nur eine winzige Menge geben.
+## walnuts
+name: Walnüsse
+obj: Walnüsse
+lab: Ja, wenig
+summary: Ja, wenig. Frische Walnusskerne in kleinen Stücken sind ein fettreiches Leckerli. Ranzige oder schimmelige Nüsse und die harten Schalen sind das Problem.
+answer: Ja, in kleinen Mengen. Frische, naturbelassene Walnusskerne, in kleine Stücke gebrochen, sind ein gelegentliches Leckerli für Hühner und Pfauen. Sie bestehen hauptsächlich aus Fett, halten Sie die Portionen also klein. Entfernen Sie die harte Schale und werfen Sie jede Nuss weg, die alt riecht oder schimmelig aussieht: Walnüsse werden schnell ranzig und schimmelig, und Schimmelgifte sind für Geflügel gefährlich.
+amount: Hühner: ein paar kleine Kernstücke pro Tier, etwa einmal pro Woche. Eine Walnuss reicht für mehrere Hennen.
+amount: Pfauen: ein paar Stücke pro Tier, genauso. Das Leckerli bleibt auch für einen großen Vogel klein.
+amount: Alle Leckerlis zusammen höchstens etwa 10 % der Tagesration. Nüsse gehören zu den fettreichsten Leckerlis und verbrauchen diese Grenze schnell.
+prep: Verwenden Sie frische, naturbelassene Kerne für den Menschen, ohne Salz, Zucker, Honig oder Überzug.
+prep: Entfernen Sie die harte Schale vollständig. Schalensplitter sind scharf und unverdaulich.
+prep: Brechen Sie den Kern in kleine Stücke, damit jeder Vogel etwas bekommt.
+prep: Riechen Sie zuerst an den Nüssen. Nüsse, die abgestanden, nach Farbe oder muffig riechen, sowie feuchte oder dunkle gehören in den Müll.
+risks: Das Risiko bei Walnüssen ist der Verderb. Ihr Öl wird ranzig und die Nüsse können schimmeln, und das Merck Veterinary Manual beschreibt Mykotoxine in gelagertem Futter als Ursache für Leberschäden, schlechtes Wachstum und geringere Legeleistung bei Geflügel. Sichtbaren Schimmel abzupicken macht eine Nuss nicht sicher. Walnüsse sind außerdem sehr fett- und kalorienreich, eine große Handvoll verdrängt ausgewogenes Futter. Wir haben keine Geflügelquelle gefunden, die eine sichere Menge grüner Walnussschalen, Blätter oder Holzspäne nennt, halten Sie diese deshalb von den Vögeln fern.
+q: Dürfen Hühner Walnussschalen essen?
+a: Nein. Schalen sind hart und scharf und haben keinen Futterwert. Knacken Sie die Nuss und geben Sie nur den Kern.
+q: Sind Walnüsse giftig für Hühner?
+a: Frische naturbelassene Kerne werden in den geprüften Geflügelquellen nicht als giftig geführt. Gefährlich sind ranzige oder schimmelige Nüsse sowie gesalzene oder überzogene.
+q: Dürfen Pfauen Walnüsse essen?
+a: Ja, ein paar gebrochene Stücke als Leckerli, nach der Alleinfutter-Ration.
+q: Dürfen Küken Walnüsse essen?
+a: Nein. Küken und Pfauenküken bleiben bei einem Alleinfutter für die Aufzucht. Nussstücke sind für sie ein Erstickungs- und Verdauungsrisiko.
+## quinoa
+name: Quinoa
+obj: Quinoa
+lab: Gekocht, wenig
+summary: Ja, gekocht, ohne Zutaten und in kleinen Löffeln. Vorher abspülen, denn die Samenschale enthält bittere Saponine, die in großen Mengen das Wachstum bremsen können.
+answer: Ja, gekocht und in kleinen Mengen. Abgespülte und ungewürzt gekochte Quinoa ist ein eiweißreiches Leckerli für Hühner und Pfauen. Die Samenschale enthält Saponine, und Fütterungsversuche an Masthähnchen zeigen, dass ganze Quinoa das Wachstum bremst, wenn sie einen großen Anteil der Ration ausmacht. Als Löffel Leckerli ist sie in Ordnung, als Grundfutter nicht.
+amount: Hühner: ein bis zwei Esslöffel abgekühlte, gekochte Quinoa pro Tier, nur so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein paar Löffel für die Gruppe, verstreut oder unter gehacktes Gemüse gemischt.
+amount: Ein Masthähnchen-Versuch empfahl, Quinoa unter 15 % der gesamten Ration zu halten. Ein Leckerli ist ein winziger Bruchteil davon, zählt aber trotzdem zur 10-%-Leckerli-Grenze.
+prep: Spülen Sie die trockene Quinoa in einem feinen Sieb unter fließendem Wasser ab, um die Saponinschicht zu entfernen.
+prep: Kochen Sie sie in reinem Wasser, bis die Körner weich sind und die kleinen Keimschwänzchen herausschauen. Ohne Salz, Öl, Brühe oder Gewürze.
+prep: Lassen Sie sie vollständig abkühlen und verstreuen Sie sie oder rühren Sie sie unter gehacktes Gemüse.
+prep: Räumen Sie Reste am selben Tag weg, denn gekochtes Getreide verdirbt bei Wärme schnell.
+risks: Quinoa ist in kleinen gekochten Portionen risikoarm. Das bekannte Problem sind Saponine, bittere Stoffe in der Samenschale. In einem dänischen Masthähnchen-Versuch sank das Wachstum mit steigendem Anteil ganzer Quinoa im Futter, und die Autoren folgerten, der Anteil solle 15 % der Ration nicht überschreiten. Ein Versuch von 2025 fand, dass Quinoa mit wenigen Prozent im Futter bei Masthähnchen brauchbar war, wies aber auch auf antinutritive Stoffe hin. Wir haben keine Geflügelquelle gefunden, die eine sichere Menge roher trockener Quinoa nennt, deshalb kochen wir sie. Gekochte Quinoa verdirbt in der Hitze und kann schimmeln.
+q: Dürfen Hühner rohe Quinoa essen?
+a: Wir kochen sie. Wir haben keine Geflügelquelle gefunden, die rohe trockene Quinoa als Leckerli freigibt, und die Saponine in der Samenschale sind der Grund, warum Versuche den Anteil im Futter begrenzen.
+q: Dürfen Hühner gekochte Quinoa essen?
+a: Ja, naturbelassen und abgekühlt, in kleinen Löffeln nach dem Alleinfutter.
+q: Dürfen Pfauen Quinoa essen?
+a: Ja, gekocht und in kleinen Mengen, als Teil der Körner und des Gemüses, die Pfauenempfehlungen zusätzlich zu einem Wildgeflügel- oder Putenfutter erlauben.
+q: Ist Quinoa besser als Mais oder Weizen für Hühner?
+a: Nicht als Leckerli. Sie enthält mehr Eiweiß, aber ein Alleinfutter für Legehennen oder Wildgeflügel ist schon ausgewogen, es gibt also keinen Grund, Körner dagegen zu tauschen.
+## lentils
+name: Linsen
+obj: Linsen
+lab: Nur gekocht
+summary: Ja, aber weich gekocht und ohne Zutaten. Rohe oder trockene Linsen enthalten Lektine, die ein Problem sind, deshalb vorher kochen.
+answer: Ja, gekocht. Ungewürzt gekochte Linsen sind in kleinen Löffeln ein Eiweiß-Leckerli für Hühner und Pfauen. Geben Sie keine trockenen oder rohen Linsen: Hülsenfrüchte enthalten Lektine, die laut Lebensmittelbehörden durch Einweichen und Kochen entfernt werden müssen, und Purina weist darauf hin, dass nicht ausreichend gekochte oder trockene Bohnen eine Verbindung enthalten, die bei Hühnern die Verdauung hemmen kann.
+amount: Hühner: ein bis zwei Esslöffel gekochte, abgekühlte Linsen pro Tier, nur so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein paar Löffel für die Gruppe, unter Grünzeug oder Körner gemischt.
+amount: Linsen sind eine Eiweißbeigabe, kein Grundfutter, und zählen zur 10-%-Leckerli-Grenze.
+prep: Spülen Sie die trockenen Linsen ab und kochen Sie sie in reinem Wasser, bis sie ganz weich sind. Erst das Kochen macht Hülsenfrüchte sicher.
+prep: Kein Salz, Öl, keine Brühe, Zwiebel, Knoblauch oder Gewürze hinzufügen.
+prep: Abgießen und abkühlen lassen. Kleine Löffel verstreuen oder in eine Schale geben.
+prep: Bei Linsen aus der Dose sehr gründlich abspülen, um das Salz zu entfernen, oder darauf verzichten. Reste am selben Tag wegräumen.
+risks: Das Risiko sind Lektine in rohen oder nicht ausreichend gekochten Hülsenfrüchten. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) und die irische Lebensmittelbehörde warnen beide, dass rohe oder nicht ausreichend gekochte Bohnen und Hülsenfrüchte beim Menschen Erkrankungen verursachen, wenn sie nicht eingeweicht und gekocht werden, und Purinas Hinweise zu Hühner-Leckerlis sagen, dass nicht ausreichend gekochte oder trockene Bohnen die Verdauung hemmen können. Wir haben keine Geflügelquelle gefunden, die eine sichere Menge roher Linsen nennt, deshalb gilt: gekocht. Gesalzene Dosenlinsen und Linsengerichte mit Zwiebel oder Knoblauch sind kein Vogelfutter. Gekochte Linsen verderben bei Hitze schnell.
+q: Dürfen Hühner rohe oder trockene Linsen essen?
+a: Nein. Kochen Sie sie zuerst. Rohe Hülsenfrüchte enthalten Lektine, und die gefundenen Geflügelhinweise warnen vor trockenen und nicht ausreichend gekochten Bohnen.
+q: Dürfen Hühner gekeimte Linsen essen?
+a: Keimen ist kein Kochen, und wir haben keine Geflügelquelle gefunden, die rohe gekeimte Linsen freigibt. Zur Sicherheit kochen.
+q: Dürfen Pfauen Linsen essen?
+a: Ja, gekocht und in kleinen Mengen, als Eiweißbeigabe zusätzlich zu einem Alleinfutter.
+q: Dürfen Hühner Linsen aus der Dose essen?
+a: Nur gut abgespült, denn Dosenlinsen sind gesalzen. Ungesalzene selbst gekochte Linsen sind besser.
+## honey
+name: Honig
+obj: Honig
+lab: Nur ein Hauch
+summary: Nur ein Hauch ab und zu. Honig ist Zucker, keine Medizin, und die Klebrigkeit und die angelockten Bienen machen mehr Ärger als Nutzen.
+answer: Nur ein Hauch. Honig ist für erwachsene Hühner und Pfauen nicht giftig, und wir haben keine Geflügelquelle gefunden, die ihn als giftig führt, aber er ist fast reiner Zucker. Ein kleiner Klecks oder ein Teelöffel auf einem Leckerli, ab und zu, ist das Äußerste, was wir anbieten würden. Er heilt keine Krankheiten, gehört nicht in die Tränke, und Küken brauchen ihn nicht.
+amount: Hühner: höchstens ein kleiner Klecks oder ein Faden auf einem Löffel Haferflocken oder gehacktem Grünzeug für die ganze Gruppe, ab und zu.
+amount: Pfauen: genauso, ein winziger Faden auf einem Leckerli, keine Schale voll.
+amount: Honig zählt zur Leckerli-Grenze von etwa 10 %, und er ist fast nur Zucker, deshalb bleiben wir deutlich darunter.
+prep: Geben Sie eine kleine Menge naturbelassenen Honig auf ein trockenes Leckerli wie Haferflocken, statt ihn allein anzubieten.
+prep: Erhitzen Sie ihn nicht und mischen Sie ihn nicht ins Wasser. Süßes Wasser gärt und lässt in der Tränke Bakterien wachsen.
+prep: Lassen Sie nie Honig oder Honigwaben draußen stehen. Bienen, Wespen und Ameisen kommen, und Vögel können gestochen werden.
+prep: Wischen Sie Tropfen von Schnäbeln, Federn und Boden ab, denn Honig klebt.
+risks: Honig ist in winzigen Mengen risikoarm, aber er ist Zucker ohne nützliche Zusatznährstoffe, mehr davon verdrängt nur Futter und kann den Kot weich machen. Er klebt an Federn und lockt Bienen, Wespen, Ameisen und Fliegen an. Behauptungen, Honig heile Atemwegsprobleme oder andere Krankheiten, werden von den gefundenen Geflügelquellen nicht gestützt. Ein Vogel, der schwach ist, aufgeplustert, nicht frisst oder schwer atmet, braucht einen Vogeltierarzt, keinen Honig.
+q: Dürfen Hühner Honig essen?
+a: Ein winziger Hauch, ja. Wir haben keine Geflügelquelle gefunden, die Honig als giftig führt, aber er ist Zucker, wir behandeln ihn also wie Süßigkeiten für Vögel: selten und wenig.
+q: Darf ich Honig ins Hühnerwasser geben?
+a: Wir würden es nicht tun. Klebriges Zuckerwasser gärt und lässt in der Tränke Bakterien wachsen, und es ersetzt keine Behandlung eines kranken Vogels.
+q: Dürfen Pfauen Honig essen?
+a: Ein winziger Faden auf einem Leckerli, wie bei Hühnern. Pfauenempfehlungen stellen ein Alleinfutter an erste Stelle.
+q: Dürfen Küken oder Pfauenküken Honig bekommen?
+a: Sie brauchen ihn nicht. Halten Sie junge Vögel bei einem Alleinfutter für die Aufzucht und sauberem Wasser.
+## mushrooms
+name: Pilze
+obj: Pilze
+lab: Keine Wildpilze
+summary: Niemals Wildpilze. Sie sind leicht zu verwechseln, und manche Gifte wirken innerhalb von Minuten oder schädigen die Leber. Vögel brauchen auch keine Zuchtpilze.
+answer: Geben Sie keine Wildpilze und lassen Sie Vögel keine Pilze fressen, die im Garten wachsen. Wildarten sind leicht zu verwechseln, und das Merck Veterinary Manual nennt Gifte, die innerhalb von Minuten bis zu zwei Stunden wirken oder Leber und Nieren schädigen. Naturbelassene Zuchtpilze aus dem Laden sind kein bekanntes Geflügelgift, aber Vögel brauchen sie nicht, deshalb bieten wir sie nicht als Leckerli an.
+amount: Wild wachsende oder unbekannte Pilze: keine, weder für Hühner noch für Pfauen.
+amount: Zuchtchampignons aus dem Laden: nicht nötig. Falls Sie je ein winziges Stück anbieten, muss es naturbelassen, frisch und ohne Butter, Öl, Salz, Knoblauch oder Zwiebel gegart sein.
+amount: Für Wildarten können wir keine sichere Menge nennen, denn die gefundenen Quellen nennen keine.
+prep: Gehen Sie nach Regen und bei feuchtem Wetter durch den Garten. Sammeln Sie Pilze mit Handschuh oder Beutel ein und entsorgen Sie sie im Hausmüll, nicht auf dem Kompost.
+prep: Harken Sie feuchte Einstreu und schattige Ecken auf oder trocknen Sie sie, denn dort wachsen Pilze in Stall und Auslauf.
+prep: Trocknen, kochen oder würzen Sie Wildpilze niemals für Vögel. Kochen entfernt die meisten Pilzgifte nicht.
+prep: Wenn ein Vogel möglicherweise einen Wildpilz gefressen hat, fotografieren Sie ihn, bewahren Sie eine Probe in einem Beutel auf und rufen Sie sofort einen Vogeltierarzt.
+risks: Die Giftigkeit von Pilzen hängt von der Art ab. Das Merck Veterinary Manual beschreibt manche Pilzgifte, etwa Muscarin, die Anzeichen innerhalb von 5 bis 30 Minuten und meist innerhalb von 2 Stunden auslösen, und andere, etwa die Amatoxine mancher Knollenblätterpilze, die Magen-Darm-, Nieren- und Leberschäden verursachen. Viele Giftpilze sehen harmlosen ähnlich, und es gibt keinen einfachen Test. Schimmelige Zuchtpilze sind außerdem ein Mykotoxin-Risiko. Pilzwuchs in nasser Einstreu ist zudem ein Zeichen, den Boden zu trocknen.
+q: Dürfen Hühner Wildpilze essen?
+a: Nein. Wildpilze sind leicht zu verwechseln und manche sind tödlich. Entfernen Sie sie aus Garten und Auslauf.
+q: Dürfen Hühner Pilze aus dem Laden essen?
+a: Ein naturbelassener frischer Pilz ist kein bekanntes Geflügelgift, aber Vögel brauchen ihn nicht, und schimmelige oder gewürzte Pilze sind nicht sicher. Wir bieten sie nicht an.
+q: Dürfen Pfauen Pilze essen?
+a: Frei laufende Pfauen picken womöglich an Pilzen im Gras. Entfernen Sie Wildpilze aus ihren Auslaufbereichen und füttern Sie keine als Leckerli.
+q: Was tun, wenn mein Vogel einen Pilz gefressen hat?
+a: Entfernen Sie den Rest, bewahren Sie eine Probe und Fotos auf und rufen Sie sofort einen Vogeltierarzt. Manche Pilzgifte wirken schnell, andere zeigen sich erst später.
+## oatmeal
+name: Haferflocken
+obj: Haferflocken
+lab: Ja, naturbelassen
+summary: Ja, naturbelassene Haferflocken, roh oder in Wasser gekocht. Kein Zucker, keine Milch, kein Salz und keine aromatisierten Instant-Tüten.
+answer: Ja. Naturbelassene Haferflocken, roh oder in Wasser gekocht, sind ein sicheres, günstiges Leckerli für Hühner und Pfauen, und eine warme Schale ist an kalten Morgen ein Liebling. Halten Sie sie schlicht: kein Zucker, Honig, keine Milch, kein Salz, getrocknetes Obst oder aromatisierte Instant-Tüten. Hafer ist ein Getreide, behandeln Sie ihn also als Beigabe zum Alleinfutter.
+amount: Hühner: ein bis zwei Löffel pro Tier, nur so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: ein paar Löffel für die Gruppe, im Winter warm oder im Sommer trocken.
+amount: Die Empfehlungen der Universitäts-Extension raten davon ab, Alleinfutter regelmäßig mit Hafer und anderem Getreide aufzufüllen, weil das die ausgewogene Ration verdünnt. Halten Sie Haferflocken eine gelegentliche Beigabe.
+prep: Verwenden Sie naturbelassene Haferflocken oder Instant-Haferflocken aus dem Beutel, keine aromatisierten Tüten.
+prep: Roh sind sie trocken oder in wenig Wasser eingeweicht in Ordnung. Zum Kochen die Flocken in kochendes Wasser rühren und abkühlen lassen, bis sie warm sind, nie heiß.
+prep: Fügen Sie kein Salz, keinen Zucker, Honig, keine Milch, Butter oder kein Obst hinzu.
+prep: Servieren Sie in einer sauberen Schale und räumen Sie Reste nach wenigen Stunden weg, denn nasser Haferbrei wird schnell sauer und schimmelig.
+risks: Naturbelassene Haferflocken sind risikoarm. Aromatisierte Instant-Tüten enthalten Zucker, Salz und manchmal Trockenobst oder künstliche Aromen, die Vögel nicht brauchen. Heißer Haferbrei kann einen Schnabel verbrennen, servieren Sie ihn also warm. Nasser Haferbrei im Auslauf wird in wenigen Stunden sauer und schimmelig, und Schimmel ist ein Futtermittelsicherheitsproblem. Zu viel Getreide-Leckerli verdrängt das Alleinfutter, das Eiweiß, Kalzium und Vitamine liefert.
+q: Dürfen Hühner rohe Haferflocken essen?
+a: Ja. Trockene Haferflocken sind ein normales Getreide in Körnermischungen, und rohe Haferflocken sind in kleinen Mengen in Ordnung.
+q: Dürfen Hühner Instant-Haferflocken essen?
+a: Naturbelassene Instant-Haferflocken ja. Aromatisierte Tüten nein: Sie enthalten Zucker, Salz und Aromen.
+q: Dürfen Pfauen Haferflocken essen?
+a: Ja, naturbelassen und in kleinen Mengen, als Getreidebeigabe zusätzlich zu einem Wildgeflügel- oder Putenfutter.
+q: Ist warmer Haferbrei im Winter gut für Hühner?
+a: Eine kleine warme Schale ist ein schönes Leckerli, ersetzt aber nicht Futter, Unterschlupf und eisfreies Wasser, die bei Kälte viel wichtiger sind.
+## mandarins
+name: Mandarinen
+obj: Mandarinen und Clementinen
+lab: Ja, ein paar Spalten
+summary: Ja, ein paar Spalten Fruchtfleisch. Viele Vögel verweigern saure Früchte, und Schale und Spritzmittel lässt man besser weg.
+answer: Ja, ein paar Spalten. Ein Experte von Ask Extension sagte auf eine Frage zur Grapefruit, dass Hühner Zitrusfrüchte fressen dürfen, aber saures Futter oft verweigern, also probieren Sie eine Spalte aus. Mandarinen und Clementinen sind süßer als Zitronen und damit ein einfaches Zitrus-Leckerli. Geben Sie das Fruchtfleisch, waschen Sie die Frucht und lassen Sie die Schale weg, die bei Ladenobst gewachst oder gespritzt ist.
+amount: Hühner: ein bis zwei Spalten pro Tier, höchstens ein paar Mal pro Woche.
+amount: Pfauen: ein paar Spalten pro Tier oder eine halbe Mandarine für zwei Vögel.
+amount: Obst besteht hauptsächlich aus Wasser und Zucker und zählt zur Leckerli-Grenze von etwa 10 %.
+prep: Waschen Sie die Frucht, schälen Sie sie und teilen Sie sie in Spalten.
+prep: Lassen Sie die Schale für den Kompost, denn Schale von Ladenobst ist oft gewachst oder behandelt und bringt nichts für die Ernährung.
+prep: Die kleinen Kerne dürfen im Fruchtfleisch bleiben. Wir haben keine Geflügelquelle gefunden, die Zitruskerne als Problem nennt.
+prep: Wenn Mandarinen von einem Baum in Ihrem Garten fallen, sammeln Sie Früchte ein, die weich, schimmelig oder gärend sind.
+risks: Zitrusfrüchte sind in kleinen Mengen ein risikoarmes Leckerli. Die Ask-Extension-Antwort weist darauf hin, dass Vögel saure Früchte oft einfach verweigern, zwingen Sie sie also nicht. Zu viel süßes Obst macht den Kot weich und füllt den Vogel mit Zucker statt Futter. Die Schale trägt bei Ladenobst Wachs und Spritzmittel und hilft dem Vogel nicht. Fallobst gärt bei Wärme und lockt Wespen und Fliegen an, und schimmeliges Obst ist ein Mykotoxin-Risiko. Wir haben keine Geflügelquelle für die Behauptung gefunden, Zitrusfrüchte hielten Hennen vom Legen ab.
+q: Dürfen Hühner Mandarinenschalen essen?
+a: Wir lassen sie weg. Schale von Ladenobst ist oft gewachst oder gespritzt und hat keinen Futterwert. Von Ihrem eigenen ungespritzten Baum schadet ein gewaschenes Stück wohl nicht, ist aber nicht nötig.
+q: Dürfen Hühner Clementinen oder Tangerinen essen?
+a: Ja, ein paar Spalten, genau wie bei Mandarinen.
+q: Dürfen Pfauen Mandarinen essen?
+a: Ja, ein paar Spalten als Leckerli. Pfauenempfehlungen stellen ein Alleinfutter an erste Stelle.
+q: Hindern Zitrusfrüchte Hühner am Eierlegen?
+a: Wir haben keine Extension- oder Tierarztquelle gefunden, die das sagt. Ein paar Spalten als Leckerli sind für die Legeleistung kein Risiko; zu viele Leckerlis jeder Art sind das eigentliche Problem.
+## asparagus
+name: Spargel
+obj: Spargel
+lab: Ja
+summary: Ja. Gehackte Stangen, roh oder ungewürzt gekocht, sind ein gutes Grünzeug-Leckerli. Die roten Beeren der Gartenpflanze weglassen.
+answer: Ja. Spargel ist ein sicheres Gemüse-Leckerli für Hühner und Pfauen, roh oder ungewürzt gekocht. Rohe Stangen sind zäh, hacken Sie sie also klein oder kochen Sie sie weich. Wir haben keine Geflügelquelle gefunden, die die Stangen als Problem führt. Lassen Sie Butter, Öl und Salz weg und bieten Sie nicht die roten Beeren der federigen Gartenpflanze an.
+amount: Hühner: ein paar gehackte Spitzen oder Stücke pro Tier, nur so viel, wie die Gruppe in etwa 20 Minuten aufbraucht.
+amount: Pfauen: eine Handvoll gehackte Stangen für die Gruppe oder eine ganze Stange zum Anpicken.
+amount: Gemüse und Grünzeug zusammen bleiben unter etwa 10 % der Tagesration.
+prep: Waschen Sie die Stangen und hacken Sie sie klein. Die zähen holzigen Enden schneidet man am besten ab oder kocht sie.
+prep: Gedämpfter oder gekochter Spargel, abgekühlt, ist weicher und leichter zu fressen. Ohne Butter, Öl, Salz oder Soße.
+prep: Geben Sie nur die Stangen. Lassen Sie die roten Beeren und das federige Kraut der Pflanze weg.
+prep: Räumen Sie Reste am selben Tag weg, besonders bei warmem Wetter.
+risks: Spargel ist risikoarm. Rohe holzige Stangen sind im Ganzen schwer zu picken und zu schlucken, hacken Sie sie also klein. Gewürzter oder gebutterter Spargel aus der Küche ist kein Vogelfutter. Die roten Beeren der Gartenpflanze sind keine normale Nahrung, und wir haben keine Geflügelquelle dazu gefunden, deshalb lassen wir sie weg. Welke oder schimmelige Stangen gehören in den Müll, denn Schimmel ist ein Futtermittelsicherheitsproblem.
+q: Dürfen Hühner rohen Spargel essen?
+a: Ja, klein gehackt. Ungewürzt gekochter Spargel ist weicher und für sie leichter.
+q: Dürfen Hühner Spargelenden essen?
+a: Die zähen Enden sind roh schwer zu fressen. Hacken Sie sie sehr klein oder kochen Sie sie zuerst.
+q: Dürfen Pfauen Spargel essen?
+a: Ja, gehackt, als Teil des Gemüses in der Pfauenernährung.
+q: Dürfen Hühner Spargelbeeren oder Spargelkraut essen?
+a: Wir lassen sie weg. Wir haben keine Geflügelquelle dazu gefunden, und die Stangen sind der Teil, den man füttert.
+## jalapenos
+name: Jalapeños und scharfe Paprika
+obj: Jalapeños und scharfe Paprika
+lab: Ja, die Frucht
+summary: Ja, die Frucht. Der Schmerzrezeptor des Huhns reagiert kaum auf Capsaicin, die Schärfe stört Vögel also nicht. Blätter und Stängel der Pflanze sind etwas anderes.
+answer: Ja, die Frucht, in kleinen Mengen. Scharfe Paprika brennen bei Vögeln nicht wie bei uns: Laborarbeiten zeigen, dass die Hühnerversion des Hitzerezeptors etwa tausendmal weniger empfindlich auf Capsaicin reagiert als die der Säugetiere. Jalapeño-Fruchtfleisch und -Kerne sind als Leckerli in Ordnung. Lassen Sie Blätter und Stängel der Paprikapflanze sowie gekochte, gesalzene oder mit Käse gefüllte Jalapeños aus der Küche weg.
+amount: Hühner: ein Stück Jalapeño oder eine halbe kleine Schote für ein paar Vögel, ein- bis zweimal pro Woche.
+amount: Pfauen: eine kleine Schote oder ein Teil davon für die Gruppe. Wir haben keine Studie zu Capsaicin bei Pfauen selbst gefunden, deshalb behandeln wir sie wie Hühner und halten die Menge klein.
+amount: Paprika zählen zusammen mit anderem Gemüse zur Leckerli-Grenze von etwa 10 %.
+prep: Tragen Sie Handschuhe oder waschen Sie sich danach sehr gründlich die Hände. Capsaicin brennt bei Menschen, nicht bei Vögeln.
+prep: Waschen Sie die Schote, schneiden Sie sie auf und hacken Sie sie. Die Kerne dürfen drinbleiben.
+prep: Geben Sie nur die Frucht. Lassen Sie die Vögel keine Blätter oder Stängel der Paprikapflanze fressen.
+prep: Lassen Sie eingelegte, eingedoste, frittierte oder gefüllte Jalapeños weg, sie enthalten Salz, Essig, Öl oder Käse.
+risks: Die Schärfe selbst ist nicht das Problem. Arbeiten an Hühnern zeigen, dass ihr Capsaicin-Rezeptor fast unempfindlich ist, sie fressen scharfe Paprika also ohne Beschwerden. Die Risiken sind die Zutaten: Salz, Essig und Fett in eingelegten oder gekochten Jalapeños sowie Blätter und Stängel der Paprikapflanze, die zu den Nachtschattengewächsen gehören. Unsere eigenen Hinweise halten Tomaten- und Paprikablätter ohnehin von Vögeln fern. Wir haben keine Geflügelquelle gefunden, die Behauptungen stützt, scharfe Paprika heilten Würmer oder steigerten die Legeleistung, verlassen Sie sich also nicht darauf. Waschen Sie sich die Hände, bevor Sie sich an die Augen fassen.
+q: Dürfen Hühner Jalapeño-Kerne essen?
+a: Ja. Die Kerne gehören zur Frucht und sind für Vögel kein Problem.
+q: Dürfen Hühner Jalapeño-Pflanzen und -Blätter essen?
+a: Nein. Blätter und Stängel von Paprikapflanzen sind Nachtschatten-Laub. Füttern Sie nur die Frucht.
+q: Dürfen Pfauen scharfe Paprika essen?
+a: Ja, ein wenig von der Frucht. Die Rezeptorforschung stammt von Hühnern, und wir haben keine pfauenspezifische Studie gefunden, halten Sie die Portionen also klein.
+q: Heilen scharfe Paprika Würmer bei Hühnern?
+a: Wir haben keine Tierarzt- oder Extension-Quelle gefunden, die das sagt. Bei Verdacht auf Würmer fragen Sie einen Tierarzt nach einer Kotuntersuchung.

@@ -1,0 +1,220 @@
+## peanuts
+name: Cacahuetes
+obj: cacahuetes
+lab: Sí, unos pocos
+summary: Sí, unos pocos cacahuetes naturales, sin sal y frescos. El problema son los cacahuetes salados, con moho o con olor a rancio, no el cacahuete en sí.
+answer: Sí, unos pocos. Las gallinas y los pavos reales pueden comer cacahuetes naturales y sin sal como premio ocasional. Los cacahuetes son muy grasos, así que un puñado pequeño para todo el grupo es suficiente. El verdadero peligro es el moho: los cacahuetes pueden llevar aflatoxina, que daña el hígado. Ofrezca solo cacahuetes frescos, secos y sin cáscara, y nunca salados, con sabores o con olor a humedad.
+amount: Gallinas: uno o dos cacahuetes pelados por ave, una o dos veces por semana como máximo, y solo lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: unos pocos cacahuetes por ave, esparcidos para que también los más tímidos alcancen algo. Son más grandes, pero el límite del premio es el mismo.
+amount: Todos los premios juntos se quedan por debajo de alrededor del 10 % de la comida del día, y primero va el pienso completo.
+prep: Compre cacahuetes naturales para personas: crudos o tostados en seco, sin sal, aceite, azúcar ni cobertura.
+prep: Sáquelos de la cáscara. Las cáscaras son duras, no aportan nada al ave y el moho puede esconderse en ellas.
+prep: Huela y mire cada lote. Un olor a humedad, manchas oscuras o polvo significan que toda la bolsa va a la basura.
+prep: Guárdelos secos y frescos, y esparza una porción pequeña en lugar de dejar un cuenco fuera con tiempo húmedo.
+risks: El riesgo propio del cacahuete es el moho. El Manual Veterinario Merck describe las aflatoxinas como toxinas de mohos en cultivos almacenados que dañan el hígado y pueden reducir el crecimiento y la puesta en las aves de corral, y el cacahuete es un cultivo clásico para ello. La aflatoxina no se ve y la cocción normal no la elimina de forma fiable, así que la única protección son frutos frescos, secos y limpios. Los cacahuetes salados, tostados con miel, con chocolate o con especias quedan descartados, porque el exceso de sal es un veneno para las aves. Además, los cacahuetes son muy grasos y las raciones grandes desplazan al pienso adecuado.
+q: ¿Pueden las gallinas comer cacahuetes crudos?
+a: Muchos criadores ofrecen cacahuetes crudos naturales como premio y no encontramos ninguna fuente de extensión que los prohíba. Deben estar frescos y secos, porque los cacahuetes crudos se enmohecen con facilidad. Los cacahuetes tostados en seco y sin sal son una alternativa sencilla.
+q: ¿Pueden las gallinas comer cáscaras de cacahuete?
+a: Mejor no. Las cáscaras son duras y no alimentan, y las cáscaras húmedas pueden tener moho. Pele primero los cacahuetes.
+q: ¿Pueden los pavos reales comer cacahuetes?
+a: Sí, unos pocos cacahuetes sin sal como premio, además de un pienso completo para aves de caza o pavos.
+q: ¿Pueden las gallinas comer mantequilla de cacahuete?
+a: Nosotros la evitaríamos. Es pegajosa, muchos botes llevan sal o azúcar y algunas marcas sin azúcar usan xilitol, que es venenoso para muchos animales. Si alguna vez la usa, revise la etiqueta y dé solo una pizca.
+## walnuts
+name: Nueces
+obj: nueces
+lab: Sí, un poco
+summary: Sí, un poco. La nuez fresca en trocitos es un premio rico en grasa. Las nueces rancias o con moho y las cáscaras duras son el problema.
+answer: Sí, un poco. Las nueces frescas y naturales, partidas en trocitos pequeños, son un premio ocasional para gallinas y pavos reales. Son sobre todo grasa, así que las raciones deben ser pequeñas. Quite la cáscara dura y tire cualquier nuez que huela a rancio o tenga moho: las nueces se enrancian y se enmohecen pronto, y las toxinas del moho son peligrosas para las aves de corral.
+amount: Gallinas: unos trocitos pequeños de pulpa por ave, más o menos una vez por semana. Una nuez alcanza para varias gallinas.
+amount: Pavos reales: unos trozos por ave, de la misma manera. El premio es pequeño incluso para un ave grande.
+amount: Todos los premios juntos, como máximo alrededor del 10 % de la comida del día. Los frutos secos son de los premios más ricos y agotan ese margen enseguida.
+prep: Use pulpa fresca y natural para personas, sin sal, azúcar, miel ni cobertura.
+prep: Quite por completo la cáscara dura. Los fragmentos de cáscara son afilados e indigeribles.
+prep: Parta la pulpa en trozos pequeños para que cada ave pruebe un poco.
+prep: Huela primero las nueces. Las que huelen a rancio, a pintura o a humedad, y las que estén mojadas u oscuras, van a la basura.
+risks: El riesgo de las nueces es que se estropean. Su aceite se enrancia y pueden criar moho, y el Manual Veterinario Merck describe las micotoxinas del pienso almacenado como causa de daño hepático, mal crecimiento y menor puesta en las aves de corral. Quitar el moho visible no hace segura una nuez. Las nueces son además muy ricas en grasa y calorías, y un puñado grande desplaza al pienso equilibrado. No encontramos ninguna fuente avícola que fije una cantidad segura de cáscara verde, hojas o virutas de nogal, así que manténgalos lejos de las aves.
+q: ¿Pueden las gallinas comer cáscaras de nuez?
+a: No. Las cáscaras son duras, afiladas y no tienen valor alimenticio. Abra la nuez y ofrezca solo la pulpa.
+q: ¿Son tóxicas las nueces para las gallinas?
+a: La pulpa fresca y natural no figura como tóxica en las fuentes avícolas que revisamos. El peligro son las nueces rancias o con moho, y las saladas o con cobertura.
+q: ¿Pueden los pavos reales comer nueces?
+a: Sí, unos trozos partidos como premio, después de la ración de pienso completo.
+q: ¿Pueden los pollitos comer nueces?
+a: No. Los pollitos y las crías de pavo real se quedan con un pienso completo de iniciación. Los trozos de fruto seco son un riesgo de atragantamiento y de mala digestión para ellos.
+## quinoa
+name: Quinoa
+obj: quinoa
+lab: Cocida, un poco
+summary: Sí, cocida, sin aliños y en cucharadas pequeñas. Enjuáguela antes, porque la cubierta de la semilla tiene saponinas amargas que en cantidad pueden frenar el crecimiento.
+answer: Sí, cocida y en pequeñas cantidades. La quinoa enjuagada y hervida sin nada es un premio rico en proteínas para gallinas y pavos reales. La cubierta de la semilla lleva saponinas, y los ensayos de alimentación en pollos de engorde muestran que la quinoa entera frena el crecimiento cuando es una parte grande de la dieta. Como cucharada de premio está bien; como alimento base, no.
+amount: Gallinas: una o dos cucharadas de quinoa cocida y fría por ave, y solo lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: unas cucharadas para el grupo, esparcidas o mezcladas con verduras picadas.
+amount: Un estudio en pollos de engorde aconsejó mantener la quinoa por debajo del 15 % de toda la dieta. Un premio es una fracción mínima de eso, pero cuenta igualmente para el límite del 10 % de premios.
+prep: Enjuague la quinoa seca bajo el agua del grifo en un colador fino para quitar la capa de saponinas.
+prep: Hiérvala en agua sola hasta que los granos estén blandos y asomen las pequeñas colitas. Sin sal, aceite, caldo ni especias.
+prep: Déjela enfriar por completo y esparza o mezcle con verduras picadas.
+prep: Retire las sobras el mismo día, porque los cereales cocidos se estropean rápido con calor.
+risks: La quinoa es de bajo riesgo en porciones pequeñas y cocidas. El problema conocido son las saponinas, compuestos amargos de la cubierta de la semilla. En un ensayo danés con pollos de engorde, el crecimiento bajó al subir la proporción de quinoa entera en el pienso, y los autores concluyeron que no debería superar el 15 % de la dieta. Un ensayo de 2025 encontró que la quinoa en unos pocos puntos porcentuales del pienso era viable en pollos de engorde, pero también señaló factores antinutricionales. No encontramos ninguna fuente avícola que fije una cantidad segura de quinoa seca cruda, por eso la cocemos. La quinoa cocida dejada al calor se estropea y puede enmohecerse.
+q: ¿Pueden las gallinas comer quinoa cruda?
+a: Nosotros la cocemos. No encontramos ninguna fuente avícola que dé el visto bueno a la quinoa seca cruda como premio, y las saponinas de la cubierta de la semilla son la razón por la que los ensayos limitan cuánta va en el pienso.
+q: ¿Pueden las gallinas comer quinoa cocida?
+a: Sí, sin aliños y fría, en cucharadas pequeñas después de su pienso completo.
+q: ¿Pueden los pavos reales comer quinoa?
+a: Sí, cocida y en pequeñas cantidades, como parte de los cereales y verduras que las recomendaciones para pavos reales permiten además de un pienso para aves de caza o pavos.
+q: ¿Es la quinoa mejor que el maíz o el trigo para las gallinas?
+a: No como premio. Tiene más proteína, pero un pienso completo para ponedoras o aves de caza ya equilibra la proteína, así que no hace falta cambiar cereales por ella.
+## lentils
+name: Lentejas
+obj: lentejas
+lab: Solo cocidas
+summary: Sí, pero muy cocidas y sin aliños. Las lentejas crudas o secas contienen lectinas que son un problema, así que hiérvalas antes.
+answer: Sí, cocidas. Las lentejas hervidas sin nada son un premio de proteína para gallinas y pavos reales en cucharadas pequeñas. No dé lentejas secas ni crudas: las legumbres contienen lectinas que, según las autoridades de seguridad alimentaria, hay que eliminar con remojo y cocción, y Purina señala que las judías mal cocidas o secas llevan un compuesto que puede inhibir la digestión de las gallinas.
+amount: Gallinas: una o dos cucharadas de lentejas cocidas y frías por ave, y solo lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: unas cucharadas para el grupo, mezcladas con verduras o cereales.
+amount: Las lentejas son un extra de proteína, no un alimento base, y cuentan para el límite del 10 % de premios.
+prep: Enjuague las lentejas secas y hiérvalas en agua sola hasta que estén totalmente blandas. La cocción es lo que hace seguras las legumbres.
+prep: No añada sal, aceite, caldo, cebolla, ajo ni especias.
+prep: Escurra y deje enfriar. Ofrezca cucharadas pequeñas, esparcidas o en un comedero.
+prep: Si usa lentejas de bote, enjuáguelas muy bien para quitar la sal, o no las use. Retire las sobras el mismo día.
+risks: El riesgo son las lectinas de las legumbres crudas o poco cocidas. La Autoridad Europea de Seguridad Alimentaria (EFSA) y la autoridad irlandesa de seguridad alimentaria advierten ambas de que las judías y legumbres crudas o mal cocidas enferman a las personas si no se remojan y hierven, y la guía de Purina sobre premios para gallinas dice que las judías mal cocidas o secas pueden inhibir la digestión. No encontramos ninguna fuente avícola que fije una cantidad segura de lentejas crudas, por eso la regla es cocidas. Las lentejas de bote con sal y los guisos de lentejas con cebolla o ajo no son comida para aves. Las lentejas cocidas se estropean rápido con calor.
+q: ¿Pueden las gallinas comer lentejas crudas o secas?
+a: No. Hiérvalas primero. Las legumbres crudas contienen lectinas, y la guía avícola que encontramos advierte contra las judías secas y mal cocidas.
+q: ¿Pueden las gallinas comer lentejas germinadas?
+a: Germinar no es cocinar, y no encontramos ninguna fuente avícola que dé el visto bueno a las lentejas germinadas crudas. Cuézalas para estar seguro.
+q: ¿Pueden los pavos reales comer lentejas?
+a: Sí, cocidas y en pequeñas cantidades, como extra de proteína además de un pienso completo.
+q: ¿Pueden las gallinas comer lentejas de bote?
+a: Solo si se enjuagan bien, porque las lentejas de bote llevan sal. Mejor las lentejas hervidas en casa, sin nada.
+## honey
+name: Miel
+obj: miel
+lab: Solo una pizca
+summary: Solo una pizca de vez en cuando. La miel es azúcar, no medicina, y lo pegajosa que es y las abejas que atrae dan más problemas que beneficios.
+answer: Solo una pizca. La miel no es venenosa para gallinas ni pavos reales adultos, y no encontramos ninguna fuente avícola que la dé como tóxica, pero es casi azúcar puro. Una gota pequeña o una cucharadita sobre un premio, de vez en cuando, es lo máximo que ofreceríamos. No cura enfermedades, no va en el bebedero y los pollitos no la necesitan.
+amount: Gallinas: como máximo una gota pequeña o un hilo sobre una cucharada de avena o verduras picadas para todo el grupo, de vez en cuando.
+amount: Pavos reales: lo mismo, un hilito sobre un premio, no un cuenco.
+amount: La miel cuenta para el límite aproximado del 10 % de premios y es casi solo azúcar, así que nos quedamos muy por debajo.
+prep: Use una pequeña cantidad de miel natural sobre un premio seco como copos de avena, en lugar de ofrecerla sola.
+prep: No la caliente ni la mezcle con el agua. El agua azucarada fermenta y cría bacterias en el bebedero.
+prep: Nunca deje miel ni panal fuera. Vendrán abejas, avispas y hormigas, y las aves pueden recibir picaduras.
+prep: Limpie las gotas de picos, plumas y suelos, porque la miel es pegajosa.
+risks: La miel es de bajo riesgo en cantidades mínimas, pero es azúcar sin otros nutrientes útiles, y más cantidad solo desplaza al pienso y puede ablandar las heces. Se pega a las plumas y atrae abejas, avispas, hormigas y moscas. Las afirmaciones de que la miel cura problemas respiratorios u otras enfermedades no están respaldadas por las fuentes avícolas que encontramos. Un ave débil, con las plumas erizadas, que no come o que respira con dificultad necesita un veterinario de aves, no miel.
+q: ¿Pueden las gallinas comer miel?
+a: Una pizca mínima, sí. No encontramos ninguna fuente avícola que dé la miel como tóxica, pero es azúcar, así que la tratamos como caramelos para aves: rara vez y poco.
+q: ¿Puedo poner miel en el agua de las gallinas?
+a: Nosotros no lo haríamos. El agua azucarada pegajosa fermenta y cría bacterias en el bebedero, y no sustituye el tratamiento de un ave enferma.
+q: ¿Pueden los pavos reales comer miel?
+a: Un hilito sobre un premio, igual que las gallinas. Las recomendaciones para pavos reales ponen primero un pienso completo.
+q: ¿Pueden los pollitos o las crías de pavo real tomar miel?
+a: No la necesitan. Mantenga a las aves jóvenes con un pienso completo de iniciación y agua limpia.
+## mushrooms
+name: Setas
+obj: setas
+lab: Nada de setas silvestres
+summary: Nunca setas silvestres. Son fáciles de confundir y algunas toxinas actúan en minutos o dañan el hígado. Las aves tampoco necesitan setas de tienda.
+answer: No dé setas silvestres ni deje que las aves coman las que salen en el jardín. Las especies silvestres son fáciles de confundir, y el Manual Veterinario Merck recoge toxinas que actúan en minutos o en un par de horas o que dañan el hígado y los riñones. Las setas de tienda, naturales, no son una toxina conocida para las aves de corral, pero las aves no las necesitan, así que no las ofrecemos como premio.
+amount: Setas silvestres o sin identificar: ninguna, ni para gallinas ni para pavos reales.
+amount: Champiñones de tienda: no hacen falta. Si alguna vez ofrece un trocito mínimo, debe ser natural, fresco y cocinado sin mantequilla, aceite, sal, ajo ni cebolla.
+amount: Para las especies silvestres no podemos dar una cantidad segura, porque las fuentes que encontramos no fijan ninguna.
+prep: Recorra el jardín después de la lluvia y con tiempo húmedo. Recoja las setas con guante o bolsa y échelas a la basura de casa, no al compost.
+prep: Rastrille o seque la cama húmeda y los rincones sombríos, donde crecen setas en gallineros y corrales.
+prep: Nunca seque, cocine ni sazone setas silvestres para las aves. Cocinarlas no elimina la mayoría de las toxinas de las setas.
+prep: Si un ave pudo comer una seta silvestre, haga fotos, guarde una muestra en una bolsa y llame de inmediato a un veterinario de aves.
+risks: La toxicidad de las setas depende de la especie. El Manual Veterinario Merck describe algunas toxinas, como la muscarina, que causan síntomas en 5 a 30 minutos y por lo general en 2 horas, y otras, como las amatoxinas de algunas especies de Amanita, que dañan el aparato digestivo, los riñones y el hígado. Muchas especies venenosas se parecen a otras inofensivas y no hay una prueba sencilla. Las setas de tienda con moho son además un riesgo de micotoxinas. El hongo que crece en la cama mojada es también una señal para secar el suelo.
+q: ¿Pueden las gallinas comer setas silvestres?
+a: No. Las setas silvestres son fáciles de confundir y algunas son mortales. Retírelas del jardín y del corral.
+q: ¿Pueden las gallinas comer setas de tienda?
+a: Una seta natural y fresca no es una toxina conocida para las aves de corral, pero no la necesitan, y las setas con moho o sazonadas no son seguras. No las ofrecemos.
+q: ¿Pueden los pavos reales comer setas?
+a: Los pavos reales sueltos pueden picotear setas en el césped. Retire las setas silvestres de las zonas por donde andan y no dé ninguna como premio.
+q: ¿Qué hago si mi ave se comió una seta?
+a: Retire el resto, guarde una muestra y fotos y llame de inmediato a un veterinario de aves. Algunas toxinas de setas actúan rápido y otras se notan más tarde.
+## oatmeal
+name: Avena en copos
+obj: avena en copos
+lab: Sí, natural
+summary: Sí, avena en copos natural, cruda o cocida en agua. Sin azúcar, leche, sal ni sobres instantáneos con sabores.
+answer: Sí. Los copos de avena naturales, crudos o cocidos en agua, son un premio seguro y barato para gallinas y pavos reales, y un cuenco caliente es el favorito en mañanas frías. Manténgalos sencillos: sin azúcar, miel, leche, sal, fruta seca ni sobres instantáneos con sabores. La avena es un cereal, así que trátela como un extra sobre el pienso completo.
+amount: Gallinas: una o dos cucharadas por ave, y solo lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: unas cucharadas para el grupo, tibias en invierno o secas en verano.
+amount: Las recomendaciones de extensión universitaria aconsejan no completar a menudo el pienso completo con avena y otros cereales, porque eso diluye la ración equilibrada. Mantenga la avena en copos como un extra ocasional.
+prep: Use copos de avena naturales o instantáneos sin sabor de una bolsa, no sobres con sabores.
+prep: Crudos están bien secos o remojados en un poco de agua. Para cocerlos, eche los copos en agua hirviendo y deje enfriar hasta que estén tibios, nunca calientes.
+prep: No añada sal, azúcar, miel, leche, mantequilla ni fruta.
+prep: Sirva en un comedero limpio y retire las sobras en unas horas, porque la avena húmeda se agria y se enmohece rápido.
+risks: La avena en copos natural es de bajo riesgo. Los sobres instantáneos con sabores añaden azúcar, sal y a veces fruta seca o aromas artificiales que las aves no necesitan. La avena caliente puede quemar el pico, así que sírvala tibia. La avena húmeda dejada en el corral se agria y se enmohece en pocas horas, y el moho es un problema de seguridad del pienso. Demasiado premio de cereal desplaza al pienso completo, que aporta proteína, calcio y vitaminas.
+q: ¿Pueden las gallinas comer avena en copos cruda?
+a: Sí. Los copos secos son un cereal normal en las mezclas de grano, y la avena cruda está bien en pequeñas cantidades.
+q: ¿Pueden las gallinas comer avena instantánea?
+a: La avena instantánea natural, sí. Los sobres con sabores, no: llevan azúcar, sal y aromas añadidos.
+q: ¿Pueden los pavos reales comer avena en copos?
+a: Sí, natural y en pequeñas cantidades, como extra de cereal además de un pienso para aves de caza o pavos.
+q: ¿Es buena la avena caliente para las gallinas en invierno?
+a: Un cuenco tibio pequeño es un buen premio, pero no sustituye al pienso, el refugio y el agua sin helar, que importan mucho más con frío.
+## mandarins
+name: Mandarinas
+obj: mandarinas
+lab: Sí, unos gajos
+summary: Sí, unos gajos de pulpa. Muchas aves rechazan la fruta ácida, y la piel y los tratamientos mejor dejarlos fuera.
+answer: Sí, unos gajos. Un experto de Ask Extension, al responder una pregunta sobre el pomelo, dijo que las gallinas pueden comer cítricos pero a menudo rechazan lo ácido, así que pruebe con un gajo. Las mandarinas y las clementinas son más dulces que los limones, por eso son un cítrico fácil como premio. Ofrezca la pulpa, lave la fruta y deje la piel, que en la fruta de tienda va encerada o tratada.
+amount: Gallinas: uno o dos gajos por ave, unas pocas veces por semana como máximo.
+amount: Pavos reales: unos gajos por ave, o media mandarina entre dos aves.
+amount: La fruta es sobre todo agua y azúcar y cuenta para el límite aproximado del 10 % de premios.
+prep: Lave la fruta, pélela y sepárela en gajos.
+prep: Deje la piel para el compost, porque la de la fruta de tienda suele ir encerada o tratada y no aporta nada a la dieta.
+prep: Las semillitas pueden quedarse en la pulpa. No encontramos ninguna fuente avícola que dé las semillas de cítricos como un problema.
+prep: Si caen mandarinas de un árbol de su jardín, recoja las que estén blandas, con moho o fermentando.
+risks: Los cítricos son un premio de bajo riesgo en pequeñas cantidades. La respuesta de Ask Extension señala que las aves pueden simplemente rechazar la fruta ácida, así que no las obligue. Demasiada fruta dulce ablanda las heces y llena al ave de azúcar en lugar de pienso. La piel lleva cera y tratamientos en la fruta de tienda y no ayuda al ave. La fruta caída fermenta con calor y atrae avispas y moscas, y la fruta con moho es un riesgo de micotoxinas. No encontramos ninguna fuente avícola detrás de la afirmación de que los cítricos hacen que las gallinas dejen de poner.
+q: ¿Pueden las gallinas comer piel de mandarina?
+a: Nosotros la dejamos fuera. La piel de la fruta de tienda suele ir encerada o tratada y no tiene valor alimenticio para el ave. Si es de su propio árbol sin tratar, un trozo lavado difícilmente hará daño, pero no hace falta.
+q: ¿Pueden las gallinas comer clementinas o mandarinas pequeñas?
+a: Sí, unos gajos, igual que las mandarinas.
+q: ¿Pueden los pavos reales comer mandarinas?
+a: Sí, unos gajos como premio. Las recomendaciones para pavos reales ponen primero una ración completa.
+q: ¿Los cítricos hacen que las gallinas dejen de poner huevos?
+a: No encontramos ninguna fuente de extensión o veterinaria que lo diga. Unos gajos como premio no son un riesgo para la puesta; demasiado premio de cualquier tipo es el verdadero problema.
+## asparagus
+name: Espárragos
+obj: espárragos
+lab: Sí
+summary: Sí. Los tallos picados, crudos o cocidos sin nada, son un buen premio verde. Deje fuera las bayas rojas de la planta del huerto.
+answer: Sí. Los espárragos son un premio de verdura seguro para gallinas y pavos reales, crudos o cocidos sin nada. Los tallos crudos son duros, así que píquelos bien o cuézalos hasta que estén blandos. No encontramos ninguna fuente avícola que dé los tallos como un problema. Evite la mantequilla, el aceite y la sal, y no ofrezca las bayas rojas de la planta plumosa del huerto.
+amount: Gallinas: unas puntas o trozos picados por ave, y solo lo que el grupo termina en unos 20 minutos.
+amount: Pavos reales: un puñado de tallos picados para el grupo, o un espárrago entero para picotear.
+amount: Las verduras y hojas juntas se quedan por debajo de alrededor del 10 % de la comida del día.
+prep: Lave los espárragos y píquelos pequeños. Los extremos duros y leñosos es mejor cortarlos o cocerlos.
+prep: Los espárragos al vapor o hervidos y fríos son más blandos y fáciles de comer. Sin mantequilla, aceite, sal ni salsa.
+prep: Ofrezca solo los tallos. Deje fuera las bayas rojas y el follaje plumoso de la planta.
+prep: Retire las sobras el mismo día, sobre todo con tiempo cálido.
+risks: Los espárragos son de bajo riesgo. Los tallos crudos y leñosos son difíciles de picotear y tragar si se dejan enteros, así que píquelos. Los espárragos sazonados o con mantequilla de la cocina no son comida para aves. Las bayas rojas de la planta del huerto no son un alimento normal y no encontramos ninguna fuente avícola sobre ellas, por eso las dejamos fuera. Los tallos mustios o con moho van a la basura, porque el moho es un problema de seguridad del pienso.
+q: ¿Pueden las gallinas comer espárragos crudos?
+a: Sí, picados pequeños. Los espárragos cocidos sin nada son más blandos y les resultan más fáciles.
+q: ¿Pueden las gallinas comer los extremos de los espárragos?
+a: Los extremos duros son difíciles de comer crudos. Píquelos muy pequeños o cuézalos antes.
+q: ¿Pueden los pavos reales comer espárragos?
+a: Sí, picados, como parte de las verduras de la dieta de los pavos reales.
+q: ¿Pueden las gallinas comer bayas o follaje de espárrago?
+a: Los dejamos fuera. No encontramos ninguna fuente avícola sobre ellos, y los tallos son la parte que se da.
+## jalapenos
+name: Jalapeños y pimientos picantes
+obj: jalapeños
+lab: Sí, el fruto
+summary: Sí, el fruto. El receptor de dolor de la gallina casi no responde a la capsaicina, así que el picante no molesta a las aves. Las hojas y los tallos de la planta son otra cosa.
+answer: Sí, el fruto, en pequeñas cantidades. Los pimientos picantes no queman a las aves como a nosotros: trabajos de laboratorio muestran que la versión de la gallina del receptor del calor es unas mil veces menos sensible a la capsaicina que la de los mamíferos. La pulpa y las semillas del jalapeño están bien como premio. Deje fuera las hojas y los tallos de la planta del pimiento y cualquier jalapeño cocinado, salado o relleno de queso de la cocina.
+amount: Gallinas: un trozo de jalapeño o medio pimiento pequeño para unas pocas aves, una o dos veces por semana.
+amount: Pavos reales: un pimiento pequeño o parte de uno para el grupo. No encontramos ningún estudio de la capsaicina en el propio pavo real, así que los tratamos como a las gallinas y damos poco.
+amount: Los pimientos cuentan, junto con otras verduras, para el límite aproximado del 10 % de premios.
+prep: Use guantes o lávese muy bien las manos después. La capsaicina quema a las personas, no a las aves.
+prep: Lave el pimiento, ábralo y píquelo. Las semillas pueden quedarse.
+prep: Ofrezca solo el fruto. No deje que las aves coman las hojas ni los tallos de la planta del pimiento.
+prep: Evite los jalapeños en vinagre, en conserva, fritos o rellenos, que llevan sal, vinagre, aceite o queso.
+risks: El picante en sí no es el problema. Los trabajos con gallinas muestran que su receptor de capsaicina es casi insensible, así que comen pimientos picantes sin molestias. Los riesgos son los añadidos: sal, vinagre y grasa en los jalapeños en vinagre o cocinados, y las hojas y los tallos de la planta del pimiento, que es de la familia de las solanáceas. Nuestras propias recomendaciones ya mantienen las hojas de tomate y pimiento lejos de las aves. No encontramos ninguna fuente avícola que respalde las afirmaciones de que los pimientos picantes curan los gusanos o aumentan la puesta, así que no cuente con eso. Lávese las manos antes de tocarse los ojos.
+q: ¿Pueden las gallinas comer semillas de jalapeño?
+a: Sí. Las semillas son parte del fruto y no son un problema para las aves.
+q: ¿Pueden las gallinas comer plantas y hojas de jalapeño?
+a: No. Las hojas y los tallos de las plantas de pimiento son follaje de solanácea. Dé solo el fruto.
+q: ¿Pueden los pavos reales comer pimientos picantes?
+a: Sí, un poco del fruto. La investigación del receptor es en gallinas y no encontramos ningún estudio específico de pavos reales, así que dé porciones pequeñas.
+q: ¿Los pimientos picantes curan los gusanos de las gallinas?
+a: No encontramos ninguna fuente veterinaria o de extensión que lo diga. Si sospecha de gusanos, pregunte a un veterinario por un análisis de heces.

@@ -1,0 +1,220 @@
+## peanuts
+name: Amendoins
+obj: amendoins
+lab: Sim, alguns
+summary: Sim, alguns amendoins naturais, sem sal e frescos. O problema são os amendoins salgados, com bolor ou rançosos, não o amendoim em si.
+answer: Sim, alguns. Galinhas e pavões podem comer amendoins naturais e sem sal como petisco ocasional. Os amendoins são muito gordos, por isso um punhado pequeno para o grupo todo chega. O verdadeiro perigo é o bolor: os amendoins podem ter aflatoxina, que faz mal ao fígado. Ofereça só amendoins frescos, secos e sem casca, e nunca salgados, temperados ou com cheiro a mofo.
+amount: Galinhas: um ou dois amendoins descascados por ave, no máximo uma ou duas vezes por semana, e só o que o grupo acaba em cerca de 20 minutos.
+amount: Pavões: alguns amendoins por ave, espalhados para que os mais tímidos também consigam. São maiores, mas o limite de petiscos é o mesmo.
+amount: Todos os petiscos juntos ficam abaixo de cerca de 10 % da comida do dia, e a ração completa vem primeiro.
+prep: Compre amendoins naturais feitos para pessoas: crus ou torrados a seco, sem sal, óleo, açúcar nem cobertura.
+prep: Tire-os da casca. As cascas são duras, não dão nada à ave e o bolor pode esconder-se nelas.
+prep: Cheire e olhe cada lote. Cheiro a mofo, manchas escuras ou pó significam que o saco inteiro vai para o lixo.
+prep: Guarde-os secos e frescos, e espalhe uma porção pequena em vez de deixar uma tigela fora com tempo húmido.
+risks: O risco próprio do amendoim é o bolor. O Manual Veterinário Merck descreve as aflatoxinas como toxinas de bolores em culturas armazenadas que fazem mal ao fígado e podem reduzir o crescimento e a postura nas aves de capoeira, e o amendoim é uma cultura clássica para isso. A aflatoxina não se vê e a cozedura normal não a elimina de forma fiável, por isso a única proteção é usar frutos frescos, secos e limpos. Amendoins salgados, com mel, com chocolate ou com especiarias estão fora, porque o excesso de sal é um veneno para as aves. Os amendoins são também muito gordos e as porções grandes tiram o lugar à ração certa.
+q: As galinhas podem comer amendoins crus?
+a: Muitos criadores oferecem amendoins crus naturais como petisco, e não encontrámos nenhuma fonte de extensão que os proíba. Têm de estar frescos e secos, porque os amendoins crus criam bolor com facilidade. Os amendoins torrados a seco e sem sal são uma alternativa simples.
+q: As galinhas podem comer cascas de amendoim?
+a: Melhor não. As cascas são duras e não alimentam, e cascas húmidas podem ter bolor. Descasque primeiro os amendoins.
+q: Os pavões podem comer amendoins?
+a: Sim, alguns amendoins sem sal como petisco, além de uma ração completa para aves de caça ou perus.
+q: As galinhas podem comer manteiga de amendoim?
+a: Nós evitávamos. É pegajosa, muitos frascos têm sal ou açúcar e algumas marcas sem açúcar usam xilitol, que é venenoso para muitos animais. Se alguma vez a usar, leia o rótulo e dê só uma pontinha.
+## walnuts
+name: Nozes
+obj: nozes
+lab: Sim, um pouco
+summary: Sim, um pouco. A noz fresca em pedacinhos é um petisco rico em gordura. Nozes rançosas ou com bolor e as cascas duras são o problema.
+answer: Sim, um pouco. Nozes frescas e naturais, partidas em pedacinhos, são um petisco ocasional para galinhas e pavões. São sobretudo gordura, por isso mantenha as porções pequenas. Tire a casca dura e deite fora qualquer noz que cheire a rançoso ou tenha bolor: as nozes ficam rançosas e criam bolor depressa, e as toxinas do bolor são perigosas para as aves de capoeira.
+amount: Galinhas: uns pedacinhos pequenos de miolo por ave, mais ou menos uma vez por semana. Uma noz dá para várias galinhas.
+amount: Pavões: uns pedaços por ave, da mesma maneira. O petisco é pequeno mesmo para uma ave grande.
+amount: Todos os petiscos juntos, no máximo cerca de 10 % da comida do dia. Os frutos secos estão entre os petiscos mais ricos e gastam esse limite depressa.
+prep: Use miolo fresco e natural para pessoas, sem sal, açúcar, mel nem cobertura.
+prep: Tire por completo a casca dura. Os pedaços de casca são afiados e indigestos.
+prep: Parta o miolo em pedaços pequenos para que cada ave prove um pouco.
+prep: Cheire primeiro as nozes. As que cheiram a velho, a tinta ou a mofo, e as que estejam molhadas ou escuras, vão para o lixo.
+risks: O risco das nozes é estragarem-se. O óleo fica rançoso e elas podem criar bolor, e o Manual Veterinário Merck descreve as micotoxinas da ração armazenada como causa de lesão do fígado, mau crescimento e menor postura nas aves de capoeira. Tirar o bolor visível não torna uma noz segura. As nozes são também muito ricas em gordura e calorias, e um punhado grande tira o lugar à ração equilibrada. Não encontrámos nenhuma fonte avícola que indique uma quantidade segura de casca verde, folhas ou aparas de nogueira, por isso mantenha-os longe das aves.
+q: As galinhas podem comer cascas de noz?
+a: Não. As cascas são duras, afiadas e sem valor alimentar. Parta a noz e ofereça só o miolo.
+q: As nozes são tóxicas para as galinhas?
+a: O miolo fresco e natural não consta como tóxico nas fontes avícolas que consultámos. O perigo são as nozes rançosas ou com bolor, e as salgadas ou com cobertura.
+q: Os pavões podem comer nozes?
+a: Sim, uns pedaços partidos como petisco, depois da ração completa.
+q: Os pintainhos podem comer nozes?
+a: Não. Pintainhos e crias de pavão ficam com uma ração completa de iniciação. Os pedaços de fruto seco são um risco de engasgamento e de má digestão para eles.
+## quinoa
+name: Quinoa
+obj: quinoa
+lab: Cozida, um pouco
+summary: Sim, cozida sem tempero e em colheres pequenas. Enxague-a antes, porque a casca da semente tem saponinas amargas que, em grande quantidade, podem travar o crescimento.
+answer: Sim, cozida e em pequenas quantidades. A quinoa enxaguada e cozida sem nada é um petisco rico em proteína para galinhas e pavões. A casca da semente tem saponinas, e ensaios de alimentação em frangos de engorda mostram que a quinoa inteira trava o crescimento quando é uma parte grande da dieta. Como colher de petisco está bem; como alimento de base, não.
+amount: Galinhas: uma ou duas colheres de sopa de quinoa cozida e fria por ave, e só o que o grupo acaba em cerca de 20 minutos.
+amount: Pavões: umas colheres para o grupo, espalhadas ou misturadas com legumes picados.
+amount: Um estudo em frangos de engorda aconselhou manter a quinoa abaixo de 15 % da dieta total. Um petisco é uma fração mínima disso, mas conta na mesma para o limite de 10 % de petiscos.
+prep: Enxague a quinoa seca em água corrente, num passador fino, para tirar a camada de saponinas.
+prep: Coza-a em água simples até os grãos ficarem macios e as pequenas caudinhas aparecerem. Sem sal, óleo, caldo nem especiarias.
+prep: Deixe arrefecer por completo e espalhe-a ou misture-a com legumes picados.
+prep: Retire as sobras no mesmo dia, porque os cereais cozidos estragam-se depressa com calor.
+risks: A quinoa é de baixo risco em porções pequenas e cozidas. O problema conhecido são as saponinas, compostos amargos da casca da semente. Num ensaio dinamarquês com frangos de engorda, o crescimento baixou à medida que subia a proporção de quinoa inteira na ração, e os autores concluíram que essa proporção não devia passar de 15 % da dieta. Um ensaio de 2025 concluiu que a quinoa a poucos por cento da ração era viável em frangos de engorda, mas também apontou fatores antinutricionais. Não encontrámos nenhuma fonte avícola que indique uma quantidade segura de quinoa seca crua, por isso cozemo-la. A quinoa cozida deixada ao calor estraga-se e pode criar bolor.
+q: As galinhas podem comer quinoa crua?
+a: Nós cozemo-la. Não encontrámos nenhuma fonte avícola que dê luz verde à quinoa seca crua como petisco, e as saponinas da casca da semente são a razão por que os ensaios limitam a quantidade na ração.
+q: As galinhas podem comer quinoa cozida?
+a: Sim, simples e fria, em colheres pequenas depois da ração completa.
+q: Os pavões podem comer quinoa?
+a: Sim, cozida e em pequenas quantidades, como parte dos cereais e legumes que as recomendações para pavões permitem além de uma ração para aves de caça ou perus.
+q: A quinoa é melhor do que o milho ou o trigo para as galinhas?
+a: Não como petisco. Tem mais proteína, mas uma ração completa para poedeiras ou aves de caça já equilibra a proteína, por isso não é preciso trocar cereais por ela.
+## lentils
+name: Lentilhas
+obj: lentilhas
+lab: Só cozidas
+summary: Sim, mas bem cozidas e sem tempero. As lentilhas cruas ou secas contêm lectinas que são um problema, por isso coza-as primeiro.
+answer: Sim, cozidas. As lentilhas cozidas sem nada são um petisco de proteína para galinhas e pavões, em colheres pequenas. Não dê lentilhas secas nem cruas: as leguminosas contêm lectinas que, segundo as autoridades de segurança alimentar, têm de ser eliminadas com demolha e cozedura, e a Purina assinala que os feijões mal cozidos ou secos têm um composto que pode inibir a digestão nas galinhas.
+amount: Galinhas: uma ou duas colheres de sopa de lentilhas cozidas e frias por ave, e só o que o grupo acaba em cerca de 20 minutos.
+amount: Pavões: umas colheres para o grupo, misturadas com verduras ou cereais.
+amount: As lentilhas são um extra de proteína, não um alimento de base, e contam para o limite de 10 % de petiscos.
+prep: Enxague as lentilhas secas e coza-as em água simples até ficarem totalmente macias. É a cozedura que torna as leguminosas seguras.
+prep: Não junte sal, óleo, caldo, cebola, alho nem especiarias.
+prep: Escorra e deixe arrefecer. Ofereça colheres pequenas, espalhadas ou num comedouro.
+prep: Se usar lentilhas de lata, enxague-as muito bem para tirar o sal, ou dispense-as. Retire as sobras no mesmo dia.
+risks: O risco são as lectinas das leguminosas cruas ou mal cozidas. A Autoridade Europeia para a Segurança dos Alimentos (EFSA) e a autoridade irlandesa de segurança alimentar avisam ambas que feijões e leguminosas crus ou mal cozidos fazem mal às pessoas se não forem demolhados e fervidos, e as orientações da Purina sobre petiscos para galinhas dizem que os feijões mal cozidos ou secos podem inibir a digestão. Não encontrámos nenhuma fonte avícola que indique uma quantidade segura de lentilhas cruas, por isso a regra é cozidas. Lentilhas de lata com sal e pratos de lentilhas com cebola ou alho não são comida para aves. As lentilhas cozidas estragam-se depressa com calor.
+q: As galinhas podem comer lentilhas cruas ou secas?
+a: Não. Coza-as primeiro. As leguminosas cruas contêm lectinas, e as orientações avícolas que encontrámos avisam contra feijões secos e mal cozidos.
+q: As galinhas podem comer lentilhas germinadas?
+a: Germinar não é cozinhar, e não encontrámos nenhuma fonte avícola que dê luz verde às lentilhas germinadas cruas. Coza-as por segurança.
+q: Os pavões podem comer lentilhas?
+a: Sim, cozidas e em pequenas quantidades, como extra de proteína além de uma ração completa.
+q: As galinhas podem comer lentilhas de lata?
+a: Só se bem enxaguadas, porque as lentilhas de lata têm sal. Melhor lentilhas cozidas em casa, sem nada.
+## honey
+name: Mel
+obj: mel
+lab: Só um pouquinho
+summary: Só um pouquinho de vez em quando. O mel é açúcar, não é remédio, e o que tem de pegajoso e as abelhas que atrai dão mais problemas do que benefícios.
+answer: Só um pouquinho. O mel não é venenoso para galinhas e pavões adultos, e não encontrámos nenhuma fonte avícola que o indique como tóxico, mas é quase açúcar puro. Um fio pequeno ou uma colher de chá num petisco, de vez em quando, é o máximo que ofereceríamos. Não cura doenças, não vai no bebedouro e os pintainhos não precisam dele.
+amount: Galinhas: no máximo um fio pequeno sobre uma colher de aveia ou verduras picadas para o grupo todo, de vez em quando.
+amount: Pavões: o mesmo, um fiozinho num petisco, não uma tigela.
+amount: O mel conta para o limite de cerca de 10 % de petiscos e é quase só açúcar, por isso ficamos muito abaixo.
+prep: Use uma pequena quantidade de mel natural num petisco seco como flocos de aveia, em vez de o oferecer sozinho.
+prep: Não o aqueça nem o misture na água. A água açucarada fermenta e cria bactérias no bebedouro.
+prep: Nunca deixe mel ou favo de mel cá fora. Vêm abelhas, vespas e formigas, e as aves podem levar ferroadas.
+prep: Limpe as gotas de bicos, penas e chão, porque o mel é pegajoso.
+risks: O mel é de baixo risco em quantidades mínimas, mas é açúcar sem outros nutrientes úteis, e mais quantidade só tira o lugar à ração e pode amolecer as fezes. Cola-se às penas e atrai abelhas, vespas, formigas e moscas. As afirmações de que o mel cura problemas respiratórios ou outras doenças não são apoiadas pelas fontes avícolas que encontrámos. Uma ave fraca, de penas eriçadas, que não come ou respira com dificuldade precisa de um veterinário de aves, não de mel.
+q: As galinhas podem comer mel?
+a: Um pouquinho mínimo, sim. Não encontrámos nenhuma fonte avícola que indique o mel como tóxico, mas é açúcar, por isso tratamo-lo como doces para aves: raramente e pouco.
+q: Posso pôr mel na água das galinhas?
+a: Nós não o faríamos. A água açucarada pegajosa fermenta e cria bactérias no bebedouro, e não substitui o tratamento de uma ave doente.
+q: Os pavões podem comer mel?
+a: Um fiozinho num petisco, como as galinhas. As recomendações para pavões põem primeiro uma ração completa.
+q: Os pintainhos ou crias de pavão podem tomar mel?
+a: Não precisam dele. Mantenha as aves jovens com uma ração completa de iniciação e água limpa.
+## mushrooms
+name: Cogumelos
+obj: cogumelos
+lab: Nada de cogumelos silvestres
+summary: Nunca cogumelos silvestres. São fáceis de confundir e algumas toxinas atuam em minutos ou danificam o fígado. As aves também não precisam de cogumelos de loja.
+answer: Não dê cogumelos silvestres nem deixe as aves comer os que nascem no jardim. As espécies silvestres são fáceis de confundir, e o Manual Veterinário Merck refere toxinas que atuam em minutos ou em duas horas ou que danificam o fígado e os rins. Os cogumelos de loja, naturais, não são uma toxina conhecida para as aves de capoeira, mas as aves não precisam deles, por isso não os oferecemos como petisco.
+amount: Cogumelos silvestres ou não identificados: nenhum, nem para galinhas nem para pavões.
+amount: Cogumelos de Paris de loja: não são precisos. Se alguma vez oferecer um pedacinho mínimo, tem de ser natural, fresco e cozinhado sem manteiga, óleo, sal, alho nem cebola.
+amount: Para as espécies silvestres não podemos dar nenhuma quantidade segura, porque as fontes que encontrámos não indicam nenhuma.
+prep: Percorra o jardim depois da chuva e com tempo húmido. Apanhe os cogumelos com luva ou saco e deite-os no lixo de casa, não na compostagem.
+prep: Rasteleie ou seque a cama húmida e os cantos sombrios, onde crescem cogumelos nos galinheiros e parques.
+prep: Nunca seque, cozinhe nem tempere cogumelos silvestres para as aves. Cozinhar não elimina a maioria das toxinas dos cogumelos.
+prep: Se uma ave pode ter comido um cogumelo silvestre, tire fotografias, guarde uma amostra num saco e ligue logo a um veterinário de aves.
+risks: A toxicidade dos cogumelos depende da espécie. O Manual Veterinário Merck descreve algumas toxinas de cogumelos, como a muscarina, que causam sinais em 5 a 30 minutos e em geral em 2 horas, e outras, como as amatoxinas de algumas espécies de Amanita, que causam lesões digestivas, renais e hepáticas. Muitas espécies venenosas parecem inofensivas e não há um teste simples. Cogumelos de loja com bolor são também um risco de micotoxinas. O fungo que cresce na cama molhada é ainda um sinal para secar o chão.
+q: As galinhas podem comer cogumelos silvestres?
+a: Não. Os cogumelos silvestres são fáceis de confundir e alguns são mortais. Retire-os do jardim e do parque.
+q: As galinhas podem comer cogumelos de loja?
+a: Um cogumelo natural e fresco não é uma toxina conhecida para as aves de capoeira, mas elas não precisam dele, e cogumelos com bolor ou temperados não são seguros. Nós não os oferecemos.
+q: Os pavões podem comer cogumelos?
+a: Pavões soltos podem debicar cogumelos na relva. Retire os cogumelos silvestres das zonas por onde andam e não dê nenhum como petisco.
+q: O que faço se a minha ave comeu um cogumelo?
+a: Retire o resto, guarde uma amostra e fotografias e ligue logo a um veterinário de aves. Algumas toxinas de cogumelos atuam depressa e outras só se notam mais tarde.
+## oatmeal
+name: Flocos de aveia
+obj: flocos de aveia
+lab: Sim, naturais
+summary: Sim, flocos de aveia naturais, crus ou cozidos em água. Sem açúcar, leite, sal nem saquetas instantâneas com sabores.
+answer: Sim. Os flocos de aveia naturais, crus ou cozidos em água, são um petisco seguro e barato para galinhas e pavões, e uma tigela quente é a favorita em manhãs frias. Mantenha-os simples: sem açúcar, mel, leite, sal, fruta seca nem saquetas instantâneas com sabores. A aveia é um cereal, por isso trate-a como um extra além da ração completa.
+amount: Galinhas: uma ou duas colheres por ave, e só o que o grupo acaba em cerca de 20 minutos.
+amount: Pavões: umas colheres para o grupo, mornas no inverno ou secas no verão.
+amount: As recomendações da extensão universitária aconselham a não completar com frequência a ração completa com aveia e outros cereais, porque isso dilui a ração equilibrada. Mantenha os flocos de aveia como um extra ocasional.
+prep: Use flocos de aveia naturais ou instantâneos simples de um saco, não saquetas com sabores.
+prep: Crus, servem secos ou demolhados em pouca água. Para cozer, deite os flocos em água a ferver e deixe arrefecer até ficarem mornos, nunca quentes.
+prep: Não junte sal, açúcar, mel, leite, manteiga nem fruta.
+prep: Sirva num comedouro limpo e retire as sobras em poucas horas, porque a papa húmida azeda e cria bolor depressa.
+risks: Os flocos de aveia naturais são de baixo risco. As saquetas instantâneas com sabores juntam açúcar, sal e por vezes fruta seca ou aromas artificiais de que as aves não precisam. A papa a ferver pode queimar o bico, por isso sirva-a morna. A papa húmida deixada no parque azeda e cria bolor em poucas horas, e o bolor é um problema de segurança da ração. Demasiado petisco de cereal tira o lugar à ração completa, que dá proteína, cálcio e vitaminas.
+q: As galinhas podem comer flocos de aveia crus?
+a: Sim. Os flocos secos são um cereal normal nas misturas de grãos, e a aveia crua está bem em pequenas quantidades.
+q: As galinhas podem comer aveia instantânea?
+a: Aveia instantânea simples, sim. Saquetas com sabores, não: têm açúcar, sal e aromas juntados.
+q: Os pavões podem comer flocos de aveia?
+a: Sim, naturais e em pequenas quantidades, como extra de cereal além de uma ração para aves de caça ou perus.
+q: A papa de aveia quente é boa para as galinhas no inverno?
+a: Uma tigela morna pequena é um bom petisco, mas não substitui a ração, o abrigo e a água sem gelo, que importam muito mais com frio.
+## mandarins
+name: Tangerinas
+obj: tangerinas e clementinas
+lab: Sim, uns gomos
+summary: Sim, uns gomos de polpa. Muitas aves recusam fruta ácida, e a casca e os tratamentos é melhor deixar de fora.
+answer: Sim, uns gomos. Um especialista do Ask Extension, ao responder a uma pergunta sobre toranja, disse que as galinhas podem comer citrinos mas muitas vezes recusam o que é ácido, por isso experimente um gomo. As tangerinas e as clementinas são mais doces do que os limões, por isso são um citrino fácil como petisco. Ofereça a polpa, lave a fruta e deixe a casca, que na fruta de loja vem encerada ou tratada.
+amount: Galinhas: um ou dois gomos por ave, algumas vezes por semana no máximo.
+amount: Pavões: uns gomos por ave, ou meia tangerina para duas aves.
+amount: A fruta é sobretudo água e açúcar e conta para o limite de cerca de 10 % de petiscos.
+prep: Lave a fruta, descasque-a e separe-a em gomos.
+prep: Deixe a casca para a compostagem, porque a da fruta de loja costuma estar encerada ou tratada e não dá nada à dieta.
+prep: As sementinhas podem ficar na polpa. Não encontrámos nenhuma fonte avícola que dê as sementes de citrinos como um problema.
+prep: Se caírem tangerinas de uma árvore do seu jardim, apanhe as que estejam moles, com bolor ou a fermentar.
+risks: Os citrinos são um petisco de baixo risco em pequenas quantidades. A resposta do Ask Extension assinala que as aves podem simplesmente recusar fruta ácida, por isso não as force. Demasiada fruta doce amolece as fezes e enche a ave de açúcar em vez de ração. A casca leva cera e tratamentos na fruta de loja e não ajuda a ave. A fruta caída fermenta com calor e atrai vespas e moscas, e a fruta com bolor é um risco de micotoxinas. Não encontrámos nenhuma fonte avícola por trás da ideia de que os citrinos fazem as galinhas deixar de pôr.
+q: As galinhas podem comer casca de tangerina?
+a: Nós deixamo-la de fora. A casca da fruta de loja costuma estar encerada ou tratada e não tem valor alimentar para a ave. Se for da sua própria árvore sem tratamentos, um pedaço lavado dificilmente faz mal, mas não é preciso.
+q: As galinhas podem comer clementinas ou mandarinas?
+a: Sim, uns gomos, como as tangerinas.
+q: Os pavões podem comer tangerinas?
+a: Sim, uns gomos como petisco. As recomendações para pavões põem primeiro uma ração completa.
+q: Os citrinos fazem as galinhas deixar de pôr ovos?
+a: Não encontrámos nenhuma fonte de extensão ou veterinária que o diga. Uns gomos como petisco não são um risco para a postura; demasiado petisco de qualquer tipo é o verdadeiro problema.
+## asparagus
+name: Espargos
+obj: espargos
+lab: Sim
+summary: Sim. Os talos picados, crus ou cozidos sem nada, são um bom petisco verde. Deixe de fora as bagas vermelhas da planta da horta.
+answer: Sim. Os espargos são um petisco de legume seguro para galinhas e pavões, crus ou cozidos sem nada. Os talos crus são duros, por isso pique-os bem ou coza-os até ficarem macios. Não encontrámos nenhuma fonte avícola que dê os talos como um problema. Evite manteiga, óleo e sal, e não ofereça as bagas vermelhas da planta de folhagem plumosa da horta.
+amount: Galinhas: umas pontas ou pedaços picados por ave, e só o que o grupo acaba em cerca de 20 minutos.
+amount: Pavões: um punhado de talos picados para o grupo, ou um espargo inteiro para debicar.
+amount: Legumes e verduras juntos ficam abaixo de cerca de 10 % da comida do dia.
+prep: Lave os espargos e pique-os pequenos. As pontas duras e lenhosas é melhor cortá-las ou cozê-las.
+prep: Espargos cozidos a vapor ou em água, frios, são mais macios e fáceis de comer. Sem manteiga, óleo, sal nem molho.
+prep: Ofereça só os talos. Deixe de fora as bagas vermelhas e a folhagem plumosa da planta.
+prep: Retire as sobras no mesmo dia, sobretudo com tempo quente.
+risks: Os espargos são de baixo risco. Os talos crus e lenhosos são difíceis de debicar e engolir se ficarem inteiros, por isso pique-os. Espargos temperados ou com manteiga da cozinha não são comida para aves. As bagas vermelhas da planta da horta não são um alimento normal e não encontrámos nenhuma fonte avícola sobre elas, por isso deixamo-las de fora. Talos murchos ou com bolor vão para o lixo, porque o bolor é um problema de segurança da ração.
+q: As galinhas podem comer espargos crus?
+a: Sim, picados pequenos. Os espargos cozidos sem nada são mais macios e mais fáceis para elas.
+q: As galinhas podem comer as pontas dos espargos?
+a: As pontas duras são difíceis de comer cruas. Pique-as muito pequenas ou coza-as primeiro.
+q: Os pavões podem comer espargos?
+a: Sim, picados, como parte dos legumes na dieta dos pavões.
+q: As galinhas podem comer bagas ou folhagem de espargo?
+a: Deixamo-las de fora. Não encontrámos nenhuma fonte avícola sobre elas, e os talos são a parte que se dá.
+## jalapenos
+name: Jalapenhos e pimentas picantes
+obj: jalapenhos e pimentas picantes
+lab: Sim, o fruto
+summary: Sim, o fruto. O recetor de dor da galinha quase não responde à capsaicina, por isso o picante não incomoda as aves. As folhas e os caules da planta são outra coisa.
+answer: Sim, o fruto, em pequenas quantidades. As pimentas picantes não queimam as aves como nos queimam a nós: trabalhos de laboratório mostram que a versão da galinha do recetor do calor é cerca de mil vezes menos sensível à capsaicina do que a dos mamíferos. A polpa e as sementes do jalapenho servem como petisco. Deixe de fora as folhas e os caules da planta da pimenta e qualquer jalapenho cozinhado, salgado ou recheado com queijo da cozinha.
+amount: Galinhas: um pedaço de jalapenho ou meia pimenta pequena para algumas aves, uma ou duas vezes por semana.
+amount: Pavões: uma pimenta pequena ou parte dela para o grupo. Não encontrámos nenhum estudo da capsaicina no próprio pavão, por isso tratamo-los como galinhas e damos pouco.
+amount: As pimentas contam, junto com outros legumes, para o limite de cerca de 10 % de petiscos.
+prep: Use luvas ou lave muito bem as mãos depois. A capsaicina queima as pessoas, não as aves.
+prep: Lave a pimenta, abra-a e pique-a. As sementes podem ficar.
+prep: Ofereça só o fruto. Não deixe as aves comer as folhas nem os caules da planta da pimenta.
+prep: Evite jalapenhos em vinagre, de conserva, fritos ou recheados, que levam sal, vinagre, óleo ou queijo.
+risks: O picante em si não é o problema. Trabalhos com galinhas mostram que o seu recetor da capsaicina é quase insensível, por isso comem pimentas picantes sem incómodo. Os riscos são os extras: sal, vinagre e gordura nos jalapenhos em vinagre ou cozinhados, e as folhas e os caules da planta da pimenta, que é da família das solanáceas. As nossas próprias orientações já mantêm as folhas de tomate e de pimento longe das aves. Não encontrámos nenhuma fonte avícola que apoie as afirmações de que as pimentas picantes curam vermes ou aumentam a postura, por isso não conte com isso. Lave as mãos antes de tocar nos olhos.
+q: As galinhas podem comer sementes de jalapenho?
+a: Sim. As sementes fazem parte do fruto e não são um problema para as aves.
+q: As galinhas podem comer plantas e folhas de jalapenho?
+a: Não. As folhas e os caules das plantas de pimenta são folhagem de solanácea. Dê só o fruto.
+q: Os pavões podem comer pimentas picantes?
+a: Sim, um pouco do fruto. A investigação do recetor é em galinhas e não encontrámos nenhum estudo específico de pavões, por isso dê porções pequenas.
+q: As pimentas picantes curam vermes nas galinhas?
+a: Não encontrámos nenhuma fonte veterinária ou de extensão que o diga. Se suspeitar de vermes, pergunte a um veterinário por uma análise às fezes.
