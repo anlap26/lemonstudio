@@ -57,6 +57,58 @@ def cta_html(lang):
             f'</aside>')
 
 
+def vid_paths(lang, kind):
+    base = f"/assets/video/christmas/pava_{kind}_{lang}"
+    return base + ".mp4", base + ".jpg"
+
+
+def videos_html(lang):
+    m = MODS[lang]; u = m.UI
+    v1, p1 = vid_paths(lang, "christmas_dance")
+    v2, p2 = vid_paths(lang, "newyear_skating")
+    figs = []
+    for vu, pu, n, d in ((v1, p1, u["v1_name"], u["v1_desc"]), (v2, p2, u["v2_name"], u["v2_desc"])):
+        figs.append(
+            f'<figure class="hol-video"><video controls playsinline preload="none" poster="{pu}" width="540" height="960">'
+            f'<source src="{vu}" type="video/mp4"></video>'
+            f'<figcaption><strong>{e(n)}</strong><br>{e(d)}</figcaption></figure>'
+        )
+    return (
+        f'<section class="gr-section xm-videos" id="videos"><div class="gr-wrap">'
+        f'<h2>{e(u["videos_h"])}</h2>'
+        f'<div class="hol-videos">{"".join(figs)}</div>'
+        f'<p class="xm-vid-note">{e(u["videos_share"])}</p>'
+        f'<p class="xm-vid-note">{e(u["videos_note"])}</p>'
+        f'<div class="hero-actions"><a class="btn btn-gold" href="{m.ORDER}#order">{e(u["videos_cta"])}</a></div>'
+        f'</div></section>'
+    )
+
+
+def video_ld(lang, page_url):
+    u = MODS[lang].UI
+    items = []
+    for i, kind, name, desc in (
+        (1, "christmas_dance", u["v1_name"], u["v1_desc"]),
+        (2, "newyear_skating", u["v2_name"], u["v2_desc"]),
+    ):
+        vu, pu = vid_paths(lang, kind)
+        items.append({
+            "@type": "VideoObject",
+            "@id": page_url + f"#video{i}",
+            "name": name,
+            "description": desc,
+            "thumbnailUrl": SITE + pu,
+            "contentUrl": SITE + vu,
+            "uploadDate": PUB + "T15:00:00+02:00",
+            "duration": "PT10S",
+            "inLanguage": lang,
+            "isFamilyFriendly": True,
+            "embedUrl": page_url,
+            "publisher": {"@id": SITE + "/#organization"},
+        })
+    return items
+
+
 def render_blocks(lang, blocks):
     u = MODS[lang].UI
     out = []
@@ -104,12 +156,15 @@ def build(lang, key):
         crumbs.append({"@type": "ListItem", "position": 2, "name": pg["crumb"], "item": url})
         crumb_html = f'<a href="/">{e(u["home"])}</a> · <span>{e(pg["crumb"])}</span>'
     faq = [(q, a) for q, a in pg["faq"]]
+    vids = video_ld(lang, url)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": ["Article", "WebPage"], "@id": url + "#article", "url": url, "mainEntityOfPage": url,
          "headline": pg["h1"][:110], "name": pg["title"], "description": pg["desc"], "inLanguage": lang,
          "keywords": pg["keywords"], "datePublished": PUB, "dateModified": PUB, "image": OG,
          "isPartOf": {"@id": SITE + "/#website"},
-         "author": {"@id": SITE + "/#organization"}, "publisher": {"@id": SITE + "/#organization"}},
+         "author": {"@id": SITE + "/#organization"}, "publisher": {"@id": SITE + "/#organization"},
+         "video": [{"@id": url + "#video1"}, {"@id": url + "#video2"}]},
+        vids[0], vids[1],
         {"@type": "BreadcrumbList", "itemListElement": crumbs},
         {"@type": "Organization", "@id": SITE + "/#organization", "name": "Pava, Hen & Rooster", "url": SITE + "/"},
         {"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
@@ -121,6 +176,7 @@ def build(lang, key):
     rel += [(m.HOLIDAY, m.HOLIDAY_T), (m.ORDER, m.ORDER_T)]
     rel_html = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in rel)
     body = render_blocks(lang, pg["blocks"])
+    videos = videos_html(lang)
     page = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -174,6 +230,7 @@ def build(lang, key):
     <nav class="lang-switch hol-langs" aria-label="{e(u['langs_label'])}"><a href="{path(other, key)}" hreflang="{other}" lang="{other}">{e(MODS[other].UI['other_lang'])}</a></nav>
   </div>
 </section>
+{videos}
 
 <section class="gr-section"><div class="gr-wrap">
 <article class="xm-article">
@@ -288,4 +345,4 @@ if __name__ == "__main__":
             print("wrote", build(lang, key).relative_to(ROOT))
     print("sitemap entries added:", update_sitemap())
     link_from_existing()
-    link_from_order_pages()
+    # Do not rewrite the order pages from here.
