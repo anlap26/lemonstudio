@@ -2,13 +2,13 @@
 
 Ordered build queue for lemonstudiocy.com bird pages, produced from `docs/bird-keywords.md` (read that first: it explains clusters C01-C25, the language plan, URL architecture, and the fact rules). Generated 2026-12-05.
 
-**581 page ideas** in 25 clusters, scheduled **10 per day over 58 days** starting Sunday 2026-12-06 (day 1). One idea = one topic; the *Langs* column says which language versions to build. Languages in brackets are second-wave translations: build them after the first language shows impressions in Search Console, or when a batch has spare capacity.
+**598 page ideas** in 25 clusters, scheduled **10 per day over 60 days** starting Sunday 2026-12-06 (day 1). One idea = one topic; the *Langs* column says which language versions to build. Languages in brackets are second-wave translations: build them after the first language shows impressions in Search Console, or when a batch has spare capacity.
 
-Priority mix: High 201, Med 215, Low 165. Priority is a judgement from the reasoning in the keywords doc (fit with what already ranks, question-style intent, our first-hand expertise, low competition), **not** from search volumes. No volume numbers appear anywhere: the sources used (Google autocomplete, Search Console at 20 impressions total) do not give them.
+Priority mix: High 218, Med 215, Low 165. Priority is a judgement from the reasoning in the keywords doc (fit with what already ranks, question-style intent, our first-hand expertise, low competition), **not** from search volumes. No volume numbers appear anywhere: the sources used (Google autocomplete, Search Console at 20 impressions total) do not give them.
 
 ## How the daily routine should use this file
 
-1. Take the next unchecked day. Build the 10 pages in the listed order. If a page needs facts that are not already on the site, cite a primary source (extension service, veterinary manual, WOAH, BirdLife) in the page's Sources section, as the existing food pages do. Never invent numbers, prices, vets, shops, or photos.
+1. Take the next unchecked day. Build the 10 pages in the listed order. If a **Day 00** / **Day 00b** priority insert sits after Day 2, do that before Day 3. If a page needs facts that are not already on the site, cite a primary source (extension service, veterinary manual, WOAH, BirdLife) in the page's Sources section, as the existing food pages do. Never invent numbers, prices, vets, shops, or photos.
 2. Build type codes:
    - **T-FOOD**: add the food to `tools/food_data_batch4.py` (same fields as `food_data_batch3.py`) plus the four/five translation blocks in `tools/i18n/foods_<lang>.txt`; run `python3 tools/build_pages.py`. The pipeline already makes hreflang, sitemap, OG and Pinterest images.
    - **T-SPECIES-FOOD (new)**: needs a one-time template: copy `build_food` into `tools/build_species_pages.py` with a species column set and a different URL silo. Build the template on its first day in the queue, then reuse it.
@@ -61,6 +61,36 @@ Published 6 December 2026 (commit 87ae220): 02.01 ru; 02.02, 02.03, 02.06, 02.08
 | [x] | 02.08 | C22 | Feed amount calculator by species and age (extends /feed-calculator/) | `/feed-amount-calculator-by-species/` | chicken feed calculator / сколько корма нужно курам | en ru (+de es fr pt) | WebApplication | T-TOOL | High | Existing /feed-calculator/ covers chicken and peafowl; add ducks/quail/turkeys + ru |
 | [x] | 02.09 | C19 | How to feed wild birds: what, when, where | `/wild-birds/how-to-feed-wild-birds/` | how to feed wild birds | en de fr es el (+ru) | Article+FAQPage | T-GUIDE | High | Greek version only where garden-bird query exists locally |
 | [x] | 02.10 | C18 | Budgie care guide: cage, diet, vet, daily routine | `/pet-birds/budgie-care-guide/` | budgie care / волнистый попугай уход | en ru de es fr | Article+FAQPage+HowTo | T-GUIDE | High |  |
+
+
+### Day 00 (do next, before Day 3) — 2026-12-07
+
+Priority insert from the 6 Dec 2026 Search Console and autocomplete gap pass (commit b29d45a). Do this before Day 3. Items already queued or already live with no ranking gap were skipped: onion, garlic, avocado and potato (live pages); pumpkin and pumpkin seeds (live); rice and pasta (live); cheese and yogurt (live); cherries (live); corn on the cob and popcorn (live, cob is already on the corn page); watermelon rind (33.02); peachick starter (19.03, 19.08); turkey, quail and pigeon food lists (54.08, 29.06, 31.01); chicken cat and dog food (live); duck and goose bread (04.08, 12.03).
+
+| ✓ | # | Cluster | Page idea | Slug | Primary query | Langs | Schema | Build | Prio | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [ ] | 00.01 | C01 | Refresh: can chickens and peafowl eat chocolate? (add "is chocolate bad for chickens") | `/can-chickens-and-peacocks-eat-chocolate/` | is chocolate bad for chickens | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place, do not create a new slug. GSC: query pos. 58, page pos. 26.8; add the "bad for" wording to title, FAQ and keywords. |
+| [ ] | 00.02 | C01 | Refresh: are mealworms safe for chickens? (live vs dried) | `/can-chickens-and-peacocks-eat-mealworms/` | are mealworms safe for chickens | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place. GSC pos. 45.5; the page already covers live vs dried, but keywords use "is mealworms safe"; tighten for this query. |
+| [ ] | 00.03 | C01 | Can chickens and peafowl eat honeydew melon? | `/can-chickens-and-peacocks-eat-honeydew/` | can chickens eat honeydew | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | New page. Distinct from honey and from cantaloupe or watermelon. Move honeydew keywords off the honey page. |
+| [ ] | 00.04 | C01 | Refresh honey page: honeycomb and raw honey | `/can-chickens-and-peacocks-eat-honey/` | can chickens eat honeycomb | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place. Cover honeycomb raw; remove honeydew-melon keywords (see 00.03). |
+| [ ] | 00.05 | C02 | Can geese eat cat and dog food? | `/ducks-geese/can-geese-eat-cat-and-dog-food/` | can geese eat cat food | en de fr (+ru) | Article+FAQPage | T-SPECIES-FOOD (new) | High | GSC query. Chicken cat- and dog-food pages already exist; the ducks version is 54.09. |
+| [ ] | 00.06 | C01 | Refresh: foods toxic to birds / what can birds not eat | `/guides/foods-toxic-to-birds/` | what can birds not eat | en (+de es fr pt ru) | Article+FAQPage | T-GUIDE | High | EXISTING PAGE — refresh in place, do not create a new slug. GSC pos. 80; add keywords and a clear "what can birds not eat" heading. The page currently has no keywords meta. |
+| [ ] | 00.07 | C01 | Refresh cauliflower (and de/fr greens) for cauliflower leaves | `/can-chickens-and-peacocks-eat-cauliflower/` | peut on donner des feuilles de chou fleur aux poules | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place, especially the fr and de versions. GSC fr pos. 39.5. Broccoli, celery and spinach pages already exist and rank better (de pos. 6–10); give those a keyword pass only. |
+| [ ] | 00.08 | C01 | Refresh peppers page for German "Paprika" queries | `/can-chickens-and-peacocks-eat-peppers/` | dürfen hühner paprika essen | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place (de slug is already `/de/duerfen-huehner-und-pfauen-paprika-essen/`). GSC de pos. 17; strengthen title, FAQ and body for sweet pepper and paprika. |
+| [ ] | 00.09 | C01 | Refresh: can chickens and peafowl eat bread? | `/can-chickens-and-peacocks-eat-bread/` | can peacocks eat bread | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | EXISTING PAGE — refresh in place. GSC: query pos. 11.6, page pos. 13.4. Duck and goose bread pages are already queued (04.08, 12.03). |
+| [ ] | 00.10 | C02 | Can swans eat bread? | `/ducks-geese/can-swans-eat-bread/` | can swans eat bread | en de fr es (+ru) | Article+FAQPage | T-SPECIES-FOOD (new) | High | Not queued. Pair with the duck and goose bread pages. |
+
+### Day 00b (do after Day 00, before Day 3) — 2026-12-08
+
+| ✓ | # | Cluster | Page idea | Slug | Primary query | Langs | Schema | Build | Prio | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [ ] | 00.11 | C02 | What can guinea fowl eat? Food list | `/guinea-fowl/what-can-guinea-fowl-eat/` | what can guinea fowl eat | en de fr es (+ru) | Article+FAQPage+ItemList | T-SPECIES-FOOD (new) | High | Turkey, quail and pigeon food-list pages are already queued (54.08, 29.06, 31.01). |
+| [ ] | 00.12 | C16 | Winter feeding for chickens and peafowl | `/feeding/winter-feeding-chickens-and-peafowl/` | what to feed chickens in winter | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Distinct from 28.01 (keeping chickens warm) and 27.05 (peafowl cold tolerance). Warm mash, calories, grit, water, oatmeal. |
+| [ ] | 00.13 | C14 | What to feed a laying peahen (layer feed) | `/peafowl/what-to-feed-a-laying-peahen/` | what to feed a laying peahen | en ru (+de fr es pt) | Article+FAQPage | T-GUIDE | High | Layer ration vs grower; calcium. Not the same as 19.03/19.08 (peachick starter, already queued). |
+| [ ] | 00.14 | C01 | Can chickens and peafowl eat coconut? | `/can-chickens-and-peacocks-eat-coconut/` | can chickens eat coconut | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | Not on the general nuts page. Cover flesh, water, oil, flour and desiccated coconut. |
+| [ ] | 00.15 | C01 | Can chickens and peafowl eat almonds? | `/can-chickens-and-peacocks-eat-almonds/` | can chickens eat almonds | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | Mentioned on the nuts page but has no dedicated article. Bitter vs sweet; cyanide in bitter almonds. |
+| [ ] | 00.16 | C01 | Can chickens and peafowl eat cashews? | `/can-chickens-and-peacocks-eat-cashews/` | can chickens eat cashews | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | Mentioned once on the nuts page; no dedicated article. Raw vs roasted; salt and oil. |
+| [ ] | 00.17 | C01 | Russian versions of the 58 older chicken and peafowl food pages | `/ru/mozhno-li-kuram-i-pavlinam-est-*/` | можно ли курам есть | ru | Article+FAQPage | T-FOOD | High | Batch of 58, may span several days. The 10 batch-5 foods (b29d45a) already have ru. Reuse tools/i18n and the ru slugify in build_pages.py; add the set to the /ru/guides/ hub. |
 
 ### Day 3 (2026-12-08)
 
