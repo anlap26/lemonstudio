@@ -1086,3 +1086,25 @@ q: Les poules peuvent-elles manger les feuilles et fleurs de courgette ?
 a: Les fleurs, oui. Les feuilles piquent et restent souvent.
 q: Les paons peuvent-ils manger de la courgette ?
 a: Oui, en rondelles ou ouverte, dans leur part de légumes.
+## kiwi
+name: Kiwi
+obj: kiwi
+lab: Oui, un peu
+summary: Oui, un peu: la chair mûre en friandise. Retirez les restes le jour même.
+answer: Oui, un peu. Les poules et les paons peuvent manger de la chair de kiwi mûr en friandise après l'aliment complet. C'est surtout de l'eau et du sucre, avec un goût vif, donc quelques morceaux suffisent. Lavez le fruit. La plupart des oiseaux laissent la peau duveteuse ; retirez les restes le jour même pour qu'ils ne fermentent pas.
+amount: Poules : quelques petits morceaux de chair par oiseau, ou ce que le groupe termine en une vingtaine de minutes. Les fiches d'extension agricole fixent cette limite pour tous les restes et friandises.
+amount: Paons : un ou deux morceaux chacun, de la même façon. Un grand oiseau n'a pas besoin d'une plus grande friandise ; l'aliment complet fait toujours le travail.
+amount: Gardez toutes les friandises ensemble à pas plus d'environ 10 % de la ration du jour. Deux ou trois fois par semaine suffisent.
+prep: Lavez le fruit. La peau a été touchée et peut porter de la terre.
+prep: Enlevez la peau duveteuse ou offrez une moitié et laissez les oiseaux prendre la chair. La plupart laissent la peau.
+prep: Les petites graines noires peuvent rester dans la chair. Nous n'avons trouvé aucune source avicole qui traite les graines de kiwi comme les pépins de pomme, qui se trouvent dans un trognon à retirer.
+prep: Servez à température ambiante ou un peu frais. Retirez les restes le jour même, surtout dans la chaleur de Chypre.
+risks: Trop de kiwi, comme un autre fruit sucré, peut assouplir les fientes et remplir l'oiseau de sucre au lieu d'aliment. Le fruit coupé fermente et moisit vite par temps chaud, et les fiches d'extension préviennent que des restes pourris peuvent mener au botulisme. La moisissure est un problème de sécurité alimentaire à elle seule. N'offrez pas de fruit moisi ni de fruit très vert et dur. Le kiwi est une friandise, pas un repas ni un médicament.
+q: Les poules peuvent-elles manger la peau du kiwi ?
+a: Elle ne figure pas sur une liste de toxiques, mais la peau est duveteuse et souvent sale. Lavez-la si vous l'offrez. La plupart des poules picorent la chair et laissent la peau, donc retirez les restes le jour même.
+q: Les poules peuvent-elles manger les graines de kiwi ?
+a: Les petites graines dans la chair peuvent rester. Nous n'avons trouvé aucune source avicole qui les traite comme les pépins de pomme, qui se trouvent dans un trognon à retirer.
+q: Les paons peuvent-ils manger du kiwi ?
+a: Oui, en petits morceaux comme friandise. Les conseils pour les paons mettent d'abord un aliment complet pour gibier ou dinde, avec le fruit en extra.
+q: Les poussins ou les paonneaux peuvent-ils manger du kiwi ?
+a: Pas au début. Gardez les jeunes oiseaux sur un aliment de démarrage complet et ajoutez le fruit plus tard.

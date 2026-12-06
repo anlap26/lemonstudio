@@ -814,5 +814,18 @@
     "summary": "Use the formula that matches the age and the species. Adult layer feed must not be poured for day-old chicks or peachicks.",
     "details": "Layer feed is high in calcium, which harms a chick's kidneys. Chicks need a starter, often about 18 to 20 percent protein for chickens. Peachicks are often started on a game-bird starter around 26 to 28 percent protein. Do not guess a dose of medicated feed, and do not give a medicine labeled for one species to another. If the bag has no analysis, it is not a universal food.",
     "article": "/guides/found-a-baby-bird/"
+  },
+  {
+    "id": "kiwi",
+    "title": "Kiwi",
+    "aliases": [
+      "kiwi",
+      "kiwifruit",
+      "kiwi fruit"
+    ],
+    "verdict": "limit",
+    "summary": "Ripe flesh is a small treat. Most birds leave the fuzzy skin. Clear leftovers the same day.",
+    "details": "Wash the fruit. A few pieces after the complete feed are enough. Cut fruit spoils fast in the heat, so take leftovers away before they ferment.",
+    "article": "/can-chickens-and-peacocks-eat-kiwi/"
   }
 ]

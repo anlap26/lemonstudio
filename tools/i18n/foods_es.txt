@@ -1086,3 +1086,25 @@ q: ¿Pueden las gallinas comer hojas y flores de calabacín?
 a: Las flores, sí. Las hojas pican y suelen dejarlas.
 q: ¿Pueden los pavos reales comer calabacín?
 a: Sí, en rodajas o abierto, como parte de sus verduras.
+## kiwi
+name: Kiwi
+obj: kiwi
+lab: Sí, un poco
+summary: Sí, un poco: pulpa madura como golosina. Retire las sobras el mismo día.
+answer: Sí, un poco. Las gallinas y los pavos reales pueden comer pulpa de kiwi maduro como golosina después del pienso completo. Es sobre todo agua y azúcar con un sabor ácido, así que bastan unos trozos. Lave la fruta. La mayoría deja la piel peluda; retire las sobras el mismo día para que no fermenten.
+amount: Gallinas: unos trozos pequeños de pulpa por ave, o lo que el grupo termine en unos 20 minutos. Las guías de extensión agraria fijan ese límite para todas las sobras y golosinas.
+amount: Pavos reales: un par de trozos cada uno, del mismo modo. Un ave grande no necesita una golosina más grande; el pienso completo sigue haciendo el trabajo.
+amount: Mantenga todas las golosinas juntas en no más de un 10 % de la comida del día. Dos o tres veces por semana es suficiente.
+prep: Lave la fruta. La piel ha sido tocada y puede llevar tierra.
+prep: Quite la piel peluda o ofrezca una mitad y deje que picoteen la pulpa. La mayoría deja la piel.
+prep: Las semillas negras pequeñas pueden quedarse en la pulpa. No encontramos ninguna fuente avícola que trate las semillas de kiwi como las de manzana, que van en un corazón que hay que quitar.
+prep: Sírvalo a temperatura ambiente o un poco fresco. Retire las sobras el mismo día, sobre todo con el calor de Chipre.
+risks: Demasiado kiwi, como otra fruta dulce, ablanda las heces y llena al ave de azúcar en lugar de pienso. La fruta cortada fermenta y se enmohece rápido con calor, y las guías de extensión advierten de que las sobras podridas pueden causar botulismo. El moho es un problema de seguridad del alimento por sí mismo. No ofrezca fruta mohosa ni muy verde y dura. El kiwi es un capricho, no una comida ni un medicamento.
+q: ¿Pueden las gallinas comer la piel del kiwi?
+a: No es un tóxico de la lista, pero la piel es peluda y a menudo sucia. Lávela si la ofrece. La mayoría pica la pulpa y deja la piel, así que retire las sobras el mismo día.
+q: ¿Pueden las gallinas comer las semillas de kiwi?
+a: Las semillas pequeñas de la pulpa pueden quedarse. No encontramos ninguna fuente avícola que las trate como las semillas de manzana, que van en un corazón que hay que quitar.
+q: ¿Pueden los pavos reales comer kiwi?
+a: Sí, en trozos pequeños como golosina. Las guías para pavos reales ponen primero un pienso completo para aves de caza o pavos, con la fruta como extra.
+q: ¿Pueden los pollitos o pavipollos comer kiwi?
+a: No al principio. Mantenga a las aves jóvenes con un pienso de arranque completo y añada la fruta más adelante.

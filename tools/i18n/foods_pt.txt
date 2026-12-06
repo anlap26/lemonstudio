@@ -1086,3 +1086,25 @@ q: As galinhas podem comer folhas e flores de abobrinha?
 a: As flores, sim. As folhas são ásperas e costumam sobrar.
 q: Os pavões podem comer abobrinha?
 a: Sim, em rodelas ou aberta, como parte dos vegetais.
+## kiwi
+name: Kiwi
+obj: kiwi
+lab: Sim, um pouco
+summary: A polpa madura é um extra agridoce. Pouca quantidade. A casca peluda costuma ficar, e as sobras estragam depressa.
+answer: Sim, um pouco. Galinhas e pavões podem comer polpa de kiwi maduro como guloseima depois da ração completa. É sobretudo água e açúcar, com um sabor ácido, por isso bastam alguns pedaços. Lave a fruta. A maior parte deixa a casca peluda; retire as sobras no mesmo dia para não fermentarem.
+amount: Galinhas: alguns pedaços pequenos de polpa por ave, ou o que o grupo terminar em cerca de 20 minutos. As guias de extensão agrícolas fixam esse limite para todas as sobras e guloseimas.
+amount: Pavões: um par de pedaços cada um, do mesmo modo. Uma ave grande não precisa de uma guloseima maior; a ração completa continua a fazer o trabalho.
+amount: Mantenha todas as guloseimas juntas em não mais de cerca de 10 % da comida do dia. Duas ou três vezes por semana chega.
+prep: Lave a fruta. A casca foi manuseada e pode trazer terra.
+prep: Corte a casca peluda ou ofereça uma metade e deixe as aves comerem a polpa. A maior parte deixa a casca.
+prep: As sementes pretas pequenas podem ficar na polpa. Não encontrámos nenhuma fonte avícola que trate as sementes de kiwi como as de maçã, que ficam no caroço que se deve tirar.
+prep: Sirva à temperatura ambiente ou um pouco fresco. Retire as sobras no mesmo dia, sobretudo no calor de Chipre.
+risks: Demasiado kiwi, como outra fruta doce, pode amolecer as fezes e encher a ave de açúcar em vez de ração. A fruta cortada fermenta e cria bolor depressa no calor, e as guias de extensão avisam que sobras podres podem levar a botulismo. O bolor é um problema de segurança do alimento por si. Não ofereça fruta com bolor nem muito verde e dura. O kiwi é uma guloseima, não uma refeição nem um medicamento.
+q: As galinhas podem comer a casca do kiwi?
+a: Não está numa lista de tóxicos, mas a casca é peluda e muitas vezes suja. Lave-a se a oferecer. A maior parte bica a polpa e deixa a casca, por isso retire as sobras no mesmo dia.
+q: As galinhas podem comer as sementes de kiwi?
+a: As sementes pequenas da polpa podem ficar. Não encontrámos nenhuma fonte avícola que as trate como as sementes de maçã, que ficam no caroço que se deve tirar.
+q: Os pavões podem comer kiwi?
+a: Sim, em pedaços pequenos como guloseima. As guias para pavões põem primeiro uma ração completa para aves de caça ou perus, com a fruta como extra.
+q: Os pintainhos ou pavãozinhos podem comer kiwi?
+a: Não no início. Mantenha as aves jovens numa ração de arranque completa e acrescente a fruta mais tarde.

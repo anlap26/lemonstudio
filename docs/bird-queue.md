@@ -30,18 +30,20 @@ Columns: ID, build slug (relative to `https://lemonstudiocy.com/`), page idea, p
 
 ### Day 1 (2026-12-06)
 
+Published 6 December 2026: en+ru guides, kiwi in en/de/es/pt/fr. Commit c91c4c8.
+
 | ✓ | # | Cluster | Page idea | Slug | Primary query | Langs | Schema | Build | Prio | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [ ] | 01.01 | C10 | How to candle eggs step by step | `/incubation/how-to-candle-eggs/` | how to candle eggs | en ru (+de es fr pt) | HowTo+FAQPage | T-GUIDE | High | HowTo; link tool |
-| [ ] | 01.02 | C07 | Peacock losing feathers: molt or problem? | `/peafowl/health/peacock-losing-feathers/` | peacock feathers fall / линька павлина | en ru (+de fr es) | Article+FAQPage | T-GUIDE | High | When tail drops, how long regrowth takes; own-yard photos |
-| [ ] | 01.03 | C13 | Peafowl colors and varieties: Indian blue, white, black-shouldered, pied, cameo (photo guide) | `/peafowl/peafowl-colors-and-varieties/` | peacock colors / павлины виды | en ru (+de fr es pt) | Article+FAQPage | T-GUIDE | High | Image search: use own photos of Pava; alt text with species/color/age |
-| [ ] | 01.04 | C17 | How long do peacocks live? Wild vs captivity | `/peafowl/how-long-do-peacocks-live/` | how long do peacocks live / сколько живут павлины | en ru (+de fr es pt) | Article+FAQPage | T-GUIDE | High | Warning: 'peacock' queries are polluted by the Peacock TV app; use 'peafowl'/'peacock bird' in titles and add 'bird' context |
-| [ ] | 01.05 | C01 | Can chickens and peafowl eat kiwi? | `/can-chickens-and-peacocks-eat-kiwi/` | can chickens eat kiwi | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | Kiwi skin and kiwi fruit both in autocomplete for 12 species |
-| [ ] | 01.06 | C05 | Why is my chicken sneezing? | `/chickens/why-is-my-chicken-sneezing/` | why is my chicken sneezing / чихает курица | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Autocomplete in en and ru; respiratory causes, when to see a vet |
-| [ ] | 01.07 | C09 | Why chickens stop laying eggs: 12 causes | `/eggs/why-chickens-stop-laying-eggs/` | hens stopped laying / куры не несутся | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Seasonal, molt, age, stress, mites |
-| [ ] | 01.08 | C11 | Incubator temperature and humidity by species (table) | `/incubation/incubator-temperature-and-humidity-by-species/` | incubator temperature chicken eggs / температура в инкубаторе | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Complements the by-species period guide |
-| [ ] | 01.09 | C15 | Baby chick care week by week (with photos) | `/chickens/baby-chick-care-week-by-week/` | baby chick care week by week / цыплята до месяца | en ru (+de es fr pt) | Article+HowTo+FAQPage | T-GUIDE | High |  |
-| [ ] | 01.10 | C06 | Chicken diseases and symptoms: illustrated checklist | `/chickens/health/chicken-diseases-and-symptoms/` | chicken diseases and symptoms / болезни кур | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Hub for the health silo |
+| [x] | 01.01 | C10 | How to candle eggs step by step | `/incubation/how-to-candle-eggs/` | how to candle eggs | en ru (+de es fr pt) | HowTo+FAQPage | T-GUIDE | High | HowTo; link tool |
+| [x] | 01.02 | C07 | Peacock losing feathers: molt or problem? | `/peafowl/health/peacock-losing-feathers/` | peacock feathers fall / линька павлина | en ru (+de fr es) | Article+FAQPage | T-GUIDE | High | When tail drops, how long regrowth takes; own-yard photos |
+| [x] | 01.03 | C13 | Peafowl colors and varieties: Indian blue, white, black-shouldered, pied, cameo (photo guide) | `/peafowl/peafowl-colors-and-varieties/` | peacock colors / павлины виды | en ru (+de fr es pt) | Article+FAQPage | T-GUIDE | High | Image search: use own photos of Pava; alt text with species/color/age |
+| [x] | 01.04 | C17 | How long do peacocks live? Wild vs captivity | `/peafowl/how-long-do-peacocks-live/` | how long do peacocks live / сколько живут павлины | en ru (+de fr es pt) | Article+FAQPage | T-GUIDE | High | Warning: 'peacock' queries are polluted by the Peacock TV app; use 'peafowl'/'peacock bird' in titles and add 'bird' context |
+| [x] | 01.05 | C01 | Can chickens and peafowl eat kiwi? | `/can-chickens-and-peacocks-eat-kiwi/` | can chickens eat kiwi | en de es pt fr (+ru) | Article+FAQPage | T-FOOD | High | Kiwi skin and kiwi fruit both in autocomplete for 12 species |
+| [x] | 01.06 | C05 | Why is my chicken sneezing? | `/chickens/why-is-my-chicken-sneezing/` | why is my chicken sneezing / чихает курица | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Autocomplete in en and ru; respiratory causes, when to see a vet |
+| [x] | 01.07 | C09 | Why chickens stop laying eggs: 12 causes | `/eggs/why-chickens-stop-laying-eggs/` | hens stopped laying / куры не несутся | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Seasonal, molt, age, stress, mites |
+| [x] | 01.08 | C11 | Incubator temperature and humidity by species (table) | `/incubation/incubator-temperature-and-humidity-by-species/` | incubator temperature chicken eggs / температура в инкубаторе | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Complements the by-species period guide |
+| [x] | 01.09 | C15 | Baby chick care week by week (with photos) | `/chickens/baby-chick-care-week-by-week/` | baby chick care week by week / цыплята до месяца | en ru (+de es fr pt) | Article+HowTo+FAQPage | T-GUIDE | High |  |
+| [x] | 01.10 | C06 | Chicken diseases and symptoms: illustrated checklist | `/chickens/health/chicken-diseases-and-symptoms/` | chicken diseases and symptoms / болезни кур | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High | Hub for the health silo |
 
 ### Day 2 (2026-12-07)
 

@@ -1150,3 +1150,5 @@ th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; colo
 .cookie-actions button[data-consent="rejected"]{background:transparent;color:var(--cream)}
 .cookie-actions button:hover{background:var(--cream);color:var(--teal-deep)}
 .cookie-actions button:focus{outline:2px solid var(--gold);outline-offset:2px}
+
+.prose figure.guide-photo img { width: min(720px, 100%); }

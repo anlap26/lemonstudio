@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""How-to-candle-eggs page data."""
+from guide_page import SITE, figure
+
+YARD = "Photo: Anna, Pava, Hen & Rooster yard, Cyprus."
+SRC_UGA = ("Management guide for the backyard flock (University of Georgia Extension)",
+           "https://fieldreport.caes.uga.edu/publications/C969/management-guide-for-the-backyard-flock/")
+SRC_CALC = ("Bird incubation calculator (this site)", f"{SITE}/incubation/")
+SRC_DAYS = ("Incubation period by bird species (this site)", f"{SITE}/guides/incubation-period-by-bird-species/")
+SRC_CHART = ("Egg candling chart (this site)", f"{SITE}/egg-candling-chart/")
+
+
+def candle():
+    return {
+        "date": "2026-12-06",
+        "og_slug": "how-to-candle-eggs",
+        "og_photo": "incubator-egg",
+        "og_title": "How to Candle Eggs",
+        "og_sub": "A bright light, a dark room, short looks",
+        "en": {
+            "path": "/incubation/how-to-candle-eggs/",
+            "title": "How to Candle Eggs | Pava, Hen & Rooster",
+            "h1": "How to candle eggs",
+            "lede": "A bright light and a dark room show whether an egg is developing. Keep each look short.",
+            "desc": "How to candle chicken and peafowl eggs: when to look, what veins and a blood ring mean, and how not to cook the egg.",
+            "kw": "how to candle eggs, candling chicken eggs, candling peafowl eggs, blood ring in egg, infertile egg candling, when to candle eggs, egg candling days",
+            "crumbs": [("Home", "/"), ("Incubation", "/incubation/"), ("How to candle eggs", "")],
+            "faq": [
+                ("When should I candle chicken eggs?",
+                 "On this site the first useful look for a chicken egg is around day 7, then around day 14. Set day counts as day zero."),
+                ("When should I candle peafowl eggs?",
+                 "For peafowl, this site uses day 10 and day 21. Peafowl eggs have thicker shells, so the picture is often fainter."),
+                ("What is a blood ring?",
+                 "A ring or smear of blood with no growing embryo usually means the embryo died early. Do not put that egg back to hatch."),
+                ("Can I candle during lockdown?",
+                 "Leave the incubator closed in lockdown unless you must check a problem. Opening it drops humidity when the chick needs it most."),
+            ],
+            "sources": [SRC_CALC, SRC_DAYS, SRC_CHART, SRC_UGA],
+            "related": [
+                ("/egg-candling-chart/", "Egg candling chart"),
+                ("/incubation/", "Incubation calculator"),
+                ("/guides/incubation-period-by-bird-species/", "Incubation period by bird species"),
+                ("/incubation/incubator-temperature-and-humidity-by-species/", "Incubator temperature and humidity"),
+                ("/chickens/baby-chick-care-week-by-week/", "Baby chick care week by week"),
+            ],
+            "body": "".join([
+                "<p>Candling is simply shining a bright light through an eggshell in a dark room. You are not x-raying the chick. You are looking for a living shadow: veins early on, then a dark form and a growing air cell. The <a href=\"/egg-candling-chart/\">candling chart</a> shows the same days this page uses. The <a href=\"/incubation/\">incubation calculator</a> counts those days from the set date, which is day zero.</p>",
+                figure("/assets/img/guides/incubator-egg.jpg", "A peafowl or chicken egg in a small incubator, ready to be candled", YARD),
+                "<h2>When to look</h2>",
+                "<p>A fresh egg is a glow with no map. That is normal on day one. For chickens, the first look that usually tells you something is around day 7, and a second look around day 14. For peafowl, this site uses day 10 and day 21, matching the calculator. Those are not magic hours. They are points where a developing egg is usually readable, and a clear or ringed egg is usually obvious.</p>",
+                "<p>Peafowl shells are thicker and often tinted. The picture is fainter than in a white chicken egg. If you see little on day 10, wait for the later date before you throw the egg away. A late developer is less common than a thick shell that hides the early veins.</p>",
+                "<h2>How to do it without cooking the egg</h2>",
+                "<p>Work in a dark room. Use a candler or a bright torch. Hold the egg at the large end, where the air cell sits, and keep the light on the shell, not in your eyes. A few seconds is enough. The point is to look, not to warm the embryo with the lamp.</p>",
+                "<ol>",
+                "<li>Wash your hands. Oil and dirt on the shell are not a sanitation plan, and you do not want to smear the window you are trying to read.</li>",
+                "<li>Take out one egg, or a small handful if the machine holds temperature well with a brief open lid. Put the rest back if the room is cool.</li>",
+                "<li>Shine, look, decide, and return the egg the same way up if you can. Then close the incubator.</li>",
+                "</ol>",
+                figure("/assets/img/guides/candling-chick.jpg", "A newly hatched chick in an incubator after a candled hatch", YARD),
+                "<h2>What you hope to see</h2>",
+                "<p>Early on, live veins look like a faint tree or spider reaching from a darker spot. Later, the egg darkens as the chick takes up space, and the air cell at the blunt end grows. Near hatch you may see movement. You may also see very little if the shell is dark. That is why a second date exists.</p>",
+                "<p>A blood ring, or a smear of blood with no growing shape, usually means the embryo died early. A yolk that stays a neat floating shadow with no veins, after the first useful date, is often infertile or so early a death that nothing formed. Those eggs do not belong in the hatcher. They can spoil and contaminate the others.</p>",
+                figure("/assets/img/guides/incubator-dome.jpg", "A closed tabletop incubator with a clear dome, the machine to close again after candling", YARD),
+                "<h2>Leave lockdown alone</h2>",
+                "<p>On this site, chicken lockdown starts on day 18, and peafowl lockdown on day 25. Humidity should be higher then, and the lid should stay shut. Candling in those last days rarely changes a good plan, and it dries the air the chick needs to hatch. If a chick is already pipping, do not chase it with a torch.</p>",
+                "<p>Temperatures and humidity for each species are on the <a href=\"/incubation/incubator-temperature-and-humidity-by-species/\">incubator settings guide</a>. Day counts are in the <a href=\"/guides/incubation-period-by-bird-species/\">incubation period guide</a>. This page is only the habit of looking, briefly, at the right time.</p>",
+            ]),
+        },
+        "ru": {
+            "path": "/ru/inkubaciya/kak-ovoskopirovat-yaytsa/",
+            "title": "Как овоскопировать яйца | Pava, Hen & Rooster",
+            "h1": "Как овоскопировать яйца",
+            "lede": "Яркий свет и тёмная комната показывают, развивается ли яйцо. Смотрите недолго.",
+            "desc": "Как овоскопировать яйца кур и павлинов: на какой день смотреть, что значат сосуды и кровяное кольцо, и как не перегреть яйцо.",
+            "kw": "как овоскопировать яйца, овоскопирование куриных яиц, овоскопирование яиц павлина, кровяное кольцо в яйце, неоплод при овоскопии, когда овоскопировать яйца",
+            "crumbs": [("Главная", "/"), ("Инкубация", "/incubation/"), ("Как овоскопировать яйца", "")],
+            "faq": [
+                ("Когда овоскопировать куриные яйца?",
+                 "На этом сайте первый полезный просмотр куриного яйца — около 7-го дня, второй — около 14-го. День закладки считается нулевым."),
+                ("Когда овоскопировать яйца павлинов?",
+                 "Для павлинов на сайте стоят 10-й и 21-й дни. Скорлупа толще, поэтому картинка часто бледнее."),
+                ("Что такое кровяное кольцо?",
+                 "Кольцо или мазок крови без растущего зародыша обычно значит, что зародыш погиб рано. Такое яйцо не оставляют до вывода."),
+                ("Можно ли овоскопировать в локдауне?",
+                 "В локдауне инкубатор лучше не открывать. С влажностью в эти дни лучше не рисковать."),
+            ],
+            "sources": [SRC_CALC, SRC_DAYS, SRC_CHART, SRC_UGA],
+            "related": [
+                ("/ru/ovoskopirovanie-yaic-po-dnyam/", "Овоскопирование яиц по дням"),
+                ("/incubation/", "Калькулятор инкубации"),
+                ("/ru/inkubaciya/temperatura-i-vlazhnost/", "Температура и влажность в инкубаторе"),
+                ("/ru/kury/ukhod-za-tsyplyatami-po-nedelyam/", "Уход за цыплятами по неделям"),
+                ("/guides/incubation-period-by-bird-species/", "Сроки инкубации по видам"),
+            ],
+            "body": "".join([
+                "<p>Овоскопия — это яркий свет сквозь скорлупу в тёмной комнате. Вы не делаете снимок цыплёнка. Вы ищете живую тень: сначала сосуды, потом тёмную форму и растущую воздушную камеру. Те же дни стоят в <a href=\"/ru/ovoskopirovanie-yaic-po-dnyam/\">таблице овоскопирования</a>. <a href=\"/incubation/\">Калькулятор инкубации</a> считает их от даты закладки, и эта дата — нулевой день.</p>",
+                figure("/assets/img/guides/incubator-egg.jpg", "Яйцо в небольшом инкубаторе, готовое к овоскопии", YARD),
+                "<h2>Когда смотреть</h2>",
+                "<p>Свежее яйцо — просто светлое пятно. На первый день это нормально. У кур первый просмотр, который обычно уже о чём-то говорит, — около 7-го дня, второй — около 14-го. У павлинов на сайте стоят 10-й и 21-й дни, как в калькуляторе. Это не волшебные часы, а моменты, когда развивающееся яйцо уже читается, а пустое или с кольцом обычно видно.</p>",
+                "<p>Скорлупа павлина толще и часто с оттенком. Картинка бледнее, чем у белого куриного яйца. Если на 10-й день почти ничего не видно, не выбрасывайте яйцо до второй даты. Позднее развитие бывает реже, чем толстая скорлупа, которая прячет ранние сосуды.</p>",
+                "<h2>Как смотреть и не перегреть яйцо</h2>",
+                "<p>Работайте в темноте. Возьмите овоскоп или яркий фонарик. Держите яйцо тупым концом к свету, там воздушная камера, и светите на скорлупу, а не себе в глаза. Хватает нескольких секунд. Задача — посмотреть, а не согреть зародыш лампой.</p>",
+                "<ol>",
+                "<li>Вымойте руки. Грязь на скорлупе только мешает рассматривать яйцо.</li>",
+                "<li>Достаньте одно яйцо или небольшую горсть, если машина не сильно теряет тепло при коротком открытии. Остальные сразу верните, если в комнате прохладно.</li>",
+                "<li>Посветите, решите, верните яйцо по возможности той же стороной и закройте инкубатор.</li>",
+                "</ol>",
+                figure("/assets/img/guides/candling-chick.jpg", "Только что вылупившийся цыплёнок в инкубаторе после овоскопии кладки", YARD),
+                "<h2>Что должно быть видно</h2>",
+                "<p>Рано живые сосуды похожи на слабое деревце или паутинку от тёмного пятна. Позже яйцо темнеет, потому что птенец занимает место, а воздушная камера у тупого конца растёт. Перед выводом иногда видно движение. Если скорлупа тёмная, можно почти ничего не увидеть. Поэтому и нужна вторая дата.</p>",
+                "<p>Кровяное кольцо или мазок крови без растущей формы обычно значит, что зародыш погиб рано. Желток, который так и остаётся аккуратной плавающей тенью без сосудов после первой полезной даты, часто неоплод или очень ранняя гибель. Такие яйца не оставляют до вывода: они могут испортиться и испортить остальные.</p>",
+                figure("/assets/img/guides/incubator-dome.jpg", "Закрытый настольный инкубатор с прозрачным куполом — его снова закрывают после овоскопии", YARD),
+                "<h2>Локдаун не трогают</h2>",
+                "<p>На этом сайте локдаун у кур начинается на 18-й день, у павлинов — на 25-й. Влажность тогда должна быть выше, крышку не открывают. Овоскопия в эти дни редко меняет хороший план и сушит воздух, который нужен для вывода. Если птенец уже наклюнулся, не гоняйтесь за ним с фонариком.</p>",
+                "<p>Температура и влажность по видам — в <a href=\"/ru/inkubaciya/temperatura-i-vlazhnost/\">гайде по настройкам инкубатора</a>. Сроки — в <a href=\"/guides/incubation-period-by-bird-species/\">гайде по периодам инкубации</a>. Эта страница только про то, как коротко посмотреть в правильный день.</p>",
+            ]),
+        },
+    }

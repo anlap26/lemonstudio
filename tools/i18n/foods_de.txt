@@ -1086,3 +1086,25 @@ q: Dürfen Hühner Zucchiniblätter und -blüten essen?
 a: Die Blüten ja. Die Blätter sind stachelig und bleiben meist liegen.
 q: Dürfen Pfauen Zucchini essen?
 a: Ja, in Scheiben oder aufgeschnitten, als Teil ihres Gemüses.
+## kiwi
+name: Kiwi
+obj: Kiwi
+lab: Ja, ein wenig
+summary: Reifes Kiwi-Fruchtfleisch ist ein sauer-süßer Snack. Wenig reicht. Die pelzige Schale bleibt oft liegen, und Reste verderben schnell.
+answer: Ja, ein wenig. Hühner und Pfauen können reifes Kiwi-Fruchtfleisch als Leckerbissen nach dem Alleinfutter fressen. Es ist vor allem Wasser und Zucker mit einem herben Geschmack, deshalb reichen ein paar Stücke. Waschen Sie die Frucht. Die meisten Vögel lassen die pelzige Schale liegen; nehmen Sie die Reste noch am selben Tag weg, bevor sie gären.
+amount: Hühner: ein paar kleine Stücke Fruchtfleisch je Vogel, oder was die Gruppe in etwa 20 Minuten aufbraucht. Die Extension-Hinweise setzen diese Grenze für alle Reste und Leckerbissen.
+amount: Pfauen: ein paar Stücke je Vogel, ebenso. Ein großer Vogel braucht keinen größeren Snack; das Alleinfutter macht weiter die Arbeit.
+amount: Halten Sie alle Leckerbissen zusammen bei höchstens etwa 10 % der Tagesration. Zwei- oder dreimal die Woche reicht.
+prep: Waschen Sie die Frucht. Die Schale wurde angefasst und kann Erde tragen.
+prep: Schneiden Sie die pelzige Schale ab oder bieten Sie eine Hälfte an und lassen Sie die Vögel das Fleisch picken. Die meisten lassen die Schale liegen.
+prep: Die kleinen schwarzen Kerne dürfen im Fruchtfleisch bleiben. Wir haben keine Geflügelquelle gefunden, die Kiwi-Kerne so behandelt wie Apfelkerne, die im Gehäuse sitzen und entfernt werden sollen.
+prep: Bei Zimmertemperatur oder leicht kühl anbieten. Reste noch am selben Tag entfernen, besonders in der Hitze Zyperns.
+risks: Zu viel Kiwi kann wie anderes süßes Obst den Kot lockern und den Vogel mit Zucker statt Futter füllen. Aufgeschnittenes Obst gärt und schimmelt in der Wärme schnell, und Extension-Hinweise warnen, dass verrottende Reste zu Botulismus führen können. Schimmel ist für sich ein Futterproblem. Bieten Sie kein schimmeliges oder sehr unreifes, hartes Obst an. Kiwi ist ein Snack, keine Mahlzeit und kein Arzneimittel.
+q: Dürfen Hühner Kiwi-Schale fressen?
+a: Sie steht nicht auf einer Giftliste, aber die Schale ist pelzig und oft schmutzig. Waschen Sie sie, wenn Sie sie anbieten. Die meisten Hennen picken das Fleisch und lassen die Schale liegen, also nehmen Sie die Reste am selben Tag weg.
+q: Dürfen Hühner Kiwi-Kerne fressen?
+a: Die kleinen Kerne im Fruchtfleisch können bleiben. Wir haben keine Geflügelquelle gefunden, die Kiwi-Kerne wie Apfelkerne behandelt, die im Gehäuse sitzen und entfernt werden sollen.
+q: Dürfen Pfauen Kiwi fressen?
+a: Ja, in kleinen Stücken als Leckerbissen. Die Hinweise für Pfauen stellen ein Alleinfutter für Wildgeflügel oder Puten voran, mit Obst als Extra.
+q: Dürfen Küken oder Pfauenküken Kiwi fressen?
+a: Nicht am Anfang. Halten Sie junge Vögel bei einem vollständigen Starterfutter und geben Sie Obst später dazu.

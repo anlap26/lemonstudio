@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "tools" / "i18n"))
 from food_data import FOODS as FOODS_A, SOURCES, COMMON_PEAFOWL_NOTE  # noqa: E402
 from food_data_new import NEW_FOODS  # noqa: E402
 from food_data_batch3 import NEW_FOODS3  # noqa: E402
+from food_data_batch4 import NEW_FOODS4  # noqa: E402
 
 SITE = "https://lemonstudiocy.com"
 DATE = "2026-12-04"
@@ -52,7 +53,7 @@ def pick_food_related(f, n=6):
     others.sort(key=score, reverse=True)
     return (preferred + [x["slug"] for x in others])[:n]
 
-FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3
+FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3 + NEW_FOODS4
 TEMPLATE = ROOT / "guides" / "can-birds-eat-eggshells" / "index.html"
 PHOTOS = ["peachick-bowl", "peachick-bowl-2", "hens-blanket", "pava-peahen", "pava-closeup",
           "rooster-swing", "young-bird-floor", "peafowl-train", "first-flight", "peafowl-train-2"]
