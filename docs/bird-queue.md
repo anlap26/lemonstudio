@@ -47,18 +47,20 @@ Published 6 December 2026: en+ru guides, kiwi in en/de/es/pt/fr. Commit c91c4c8.
 
 ### Day 2 (2026-12-07)
 
+Published 6 December 2026 (commit 87ae220): 02.01 ru; 02.02, 02.03, 02.06, 02.08, 02.10 en+ru; 02.04, 02.05, 02.07, 02.09 en. Not built yet (second wave): 02.02 el, 02.04/02.05 de es fr, 02.06/02.10 de es fr, 02.09 de fr es el, 02.01 en. Also new: /ru/guides/ hub. 02.04 and 02.05 were built as handwritten guides with an ItemList, not the T-SPECIES-FOOD template; the template is still to do.
+
 | ✓ | # | Cluster | Page idea | Slug | Primary query | Langs | Schema | Build | Prio | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [ ] | 02.01 | C25 | Комбикорм для кур: состав, норма, как выбрать | `/ru/kombikorm-dlya-kur-sostav-i-norma/` | комбикорм для кур | ru (+en) | Article+FAQPage | T-GUIDE (ru-original) | High | Autocomplete ru; links to /feed-calculator/ |
-| [ ] | 02.02 | C20 | Birds of Cyprus: guide to common and endemic species (photo) | `/cyprus-birds/birds-of-cyprus-complete-list/` | birds of cyprus / птицы кипра / πουλιά κύπρου | en ru el | Article+ItemList+FAQPage | T-GUIDE | High | Endemics: Cyprus wheatear, Cyprus warbler, Cyprus scops owl: verify against BirdLife Cyprus before publishing |
-| [ ] | 02.03 | C16 | How much space do chickens need? Coop and run | `/chickens/how-much-space-do-chickens-need/` | how much space do chickens need | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High |  |
-| [ ] | 02.04 | C02 | Can ducks and geese eat...? Hub: waterfowl food list | `/ducks-geese/what-can-ducks-and-geese-eat/` | can ducks eat | en de es fr (+ru) | Article+FAQPage+ItemList | T-SPECIES-FOOD (new) | High | Autocomplete for ducks shows the longest food lists of any poultry species |
-| [ ] | 02.05 | C03 | What can budgies eat? Safe and unsafe food list | `/pet-birds/what-can-budgies-eat/` | what do budgies eat | en de es fr (+ru) | Article+FAQPage+ItemList | T-SPECIES-FOOD (new) | High | Pet-bird food queries are the biggest food family in the autocomplete |
-| [ ] | 02.06 | C08 | Why is my budgie puffed up or fluffed up? | `/pet-birds/health/budgie-puffed-up-fluffed/` | why is my budgie puffed up / почему волнистый попугай надувается | en ru de es fr | Article+FAQPage | T-GUIDE | High | Add 'see an avian vet' triage box; no dosing advice |
-| [ ] | 02.07 | C12 | Buff Orpington chicken: profile, eggs, temperament | `/chickens/breeds/orpington/` | buff orpington chicken | en (+ru de fr es) | Article+FAQPage | T-GUIDE | High |  |
-| [ ] | 02.08 | C22 | Feed amount calculator by species and age (extends /feed-calculator/) | `/feed-amount-calculator-by-species/` | chicken feed calculator / сколько корма нужно курам | en ru (+de es fr pt) | WebApplication | T-TOOL | High | Existing /feed-calculator/ covers chicken and peafowl; add ducks/quail/turkeys + ru |
-| [ ] | 02.09 | C19 | How to feed wild birds: what, when, where | `/wild-birds/how-to-feed-wild-birds/` | how to feed wild birds | en de fr es el (+ru) | Article+FAQPage | T-GUIDE | High | Greek version only where garden-bird query exists locally |
-| [ ] | 02.10 | C18 | Budgie care guide: cage, diet, vet, daily routine | `/pet-birds/budgie-care-guide/` | budgie care / волнистый попугай уход | en ru de es fr | Article+FAQPage+HowTo | T-GUIDE | High |  |
+| [x] | 02.01 | C25 | Комбикорм для кур: состав, норма, как выбрать | `/ru/kombikorm-dlya-kur-sostav-i-norma/` | комбикорм для кур | ru (+en) | Article+FAQPage | T-GUIDE (ru-original) | High | Autocomplete ru; links to /feed-calculator/ |
+| [x] | 02.02 | C20 | Birds of Cyprus: guide to common and endemic species (photo) | `/cyprus-birds/birds-of-cyprus-complete-list/` | birds of cyprus / птицы кипра / πουλιά κύπρου | en ru el | Article+ItemList+FAQPage | T-GUIDE | High | Endemics: Cyprus wheatear, Cyprus warbler, Cyprus scops owl: verify against BirdLife Cyprus before publishing |
+| [x] | 02.03 | C16 | How much space do chickens need? Coop and run | `/chickens/how-much-space-do-chickens-need/` | how much space do chickens need | en ru (+de es fr pt) | Article+FAQPage | T-GUIDE | High |  |
+| [x] | 02.04 | C02 | Can ducks and geese eat...? Hub: waterfowl food list | `/ducks-geese/what-can-ducks-and-geese-eat/` | can ducks eat | en de es fr (+ru) | Article+FAQPage+ItemList | T-SPECIES-FOOD (new) | High | Autocomplete for ducks shows the longest food lists of any poultry species |
+| [x] | 02.05 | C03 | What can budgies eat? Safe and unsafe food list | `/pet-birds/what-can-budgies-eat/` | what do budgies eat | en de es fr (+ru) | Article+FAQPage+ItemList | T-SPECIES-FOOD (new) | High | Pet-bird food queries are the biggest food family in the autocomplete |
+| [x] | 02.06 | C08 | Why is my budgie puffed up or fluffed up? | `/pet-birds/health/budgie-puffed-up-fluffed/` | why is my budgie puffed up / почему волнистый попугай надувается | en ru de es fr | Article+FAQPage | T-GUIDE | High | Add 'see an avian vet' triage box; no dosing advice |
+| [x] | 02.07 | C12 | Buff Orpington chicken: profile, eggs, temperament | `/chickens/breeds/orpington/` | buff orpington chicken | en (+ru de fr es) | Article+FAQPage | T-GUIDE | High |  |
+| [x] | 02.08 | C22 | Feed amount calculator by species and age (extends /feed-calculator/) | `/feed-amount-calculator-by-species/` | chicken feed calculator / сколько корма нужно курам | en ru (+de es fr pt) | WebApplication | T-TOOL | High | Existing /feed-calculator/ covers chicken and peafowl; add ducks/quail/turkeys + ru |
+| [x] | 02.09 | C19 | How to feed wild birds: what, when, where | `/wild-birds/how-to-feed-wild-birds/` | how to feed wild birds | en de fr es el (+ru) | Article+FAQPage | T-GUIDE | High | Greek version only where garden-bird query exists locally |
+| [x] | 02.10 | C18 | Budgie care guide: cage, diet, vet, daily routine | `/pet-birds/budgie-care-guide/` | budgie care / волнистый попугай уход | en ru de es fr | Article+FAQPage+HowTo | T-GUIDE | High |  |
 
 ### Day 3 (2026-12-08)
 
