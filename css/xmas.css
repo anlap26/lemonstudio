@@ -29,3 +29,6 @@
 .xm-page .hol-video figcaption{padding:.9rem 1rem 1.1rem;font-size:.95rem;line-height:1.5;color:var(--ink,#14352f)}
 .xm-page .xm-vid-note{margin-top:.8rem;color:var(--ink-soft,#4a5a57);font-size:.95rem;max-width:760px;margin-left:auto;margin-right:auto}
 .xm-page .xm-videos .hero-actions{justify-content:center;margin-top:1.2rem}
+
+.xm-page .gr-hero .lang-switch{display:flex;flex-wrap:wrap;gap:.4rem .9rem;justify-content:center;font-size:.9rem;margin-top:.6rem}
+.xm-page .gr-hero .lang-switch a{color:#f0d48a}

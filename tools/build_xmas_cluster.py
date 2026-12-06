@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Builds the Christmas / New Year content cluster (8 pages in ru and en).
+"""Builds the Christmas / New Year content cluster (8 pages in ru, en, de, fr, es, pt).
 
     python3 tools/build_xmas_cluster.py
 
-Content lives in tools/xmas/content_ru.py and content_en.py. The script also
-updates sitemap.xml (idempotent) and the related blocks of the Pava Christmas
-pages and the order pages. Text with braces is never passed through str.format
+Content lives in tools/xmas/content_*.py. The script also updates sitemap.xml
+(idempotent) and the related blocks of the Pava Christmas pages. It does not
+rewrite the order pages. Text with braces is never passed through str.format
 or f-string templates; link placeholders like {boss} are replaced explicitly.
 """
 from __future__ import annotations
@@ -14,20 +14,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from xmas import content_ru, content_en  # noqa: E402
+from xmas import content_ru, content_en, content_de, content_fr, content_es, content_pt  # noqa: E402
 from adsense_head import with_adsense
 
 SITE = "https://lemonstudiocy.com"
 PUB = "2026-12-06"
 OG = SITE + "/assets/img/greetings/og-pava-christmas-greetings.jpg"
 KEYS = ["hub", "gifts", "boss", "colleague", "mom", "daughter", "abroad", "corporate"]
-MODS = {"ru": content_ru, "en": content_en}
+CLUSTER_LANGS = ["en", "ru", "de", "fr", "es", "pt"]
+LANG_NAME = {"en": "English", "ru": "Русский", "de": "Deutsch", "fr": "Français", "es": "Español", "pt": "Português"}
+MODS = {"ru": content_ru, "en": content_en, "de": content_de, "fr": content_fr, "es": content_es, "pt": content_pt}
 e = lambda s: html.escape(s, quote=True)
 
 
 def path(lang, key):
     slug = MODS[lang].SLUG[key]
-    return f"/ru/{slug}/" if lang == "ru" else f"/{slug}/"
+    return f"/{slug}/" if lang == "en" else f"/{lang}/{slug}/"
 
 
 def sub(text, lang):
@@ -143,10 +145,13 @@ def strip_tags(s):
 def build(lang, key):
     m = MODS[lang]; u = m.UI; pg = m.PAGES[key]
     url = SITE + path(lang, key)
-    other = "en" if lang == "ru" else "ru"
-    alts = (f'  <link rel="alternate" hreflang="en" href="{SITE}{path("en", key)}">\n'
-            f'  <link rel="alternate" hreflang="ru" href="{SITE}{path("ru", key)}">\n'
-            f'  <link rel="alternate" hreflang="x-default" href="{SITE}{path("en", key)}">')
+    header = HEADER.get(lang, HEADER["en"])
+    alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{SITE}{path(l, key)}">' for l in CLUSTER_LANGS)
+    alts += f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}{path("en", key)}">'
+    langs_nav = " ".join(
+        f'<a href="{path(l, key)}" hreflang="{l}" lang="{l}">{e(LANG_NAME[l])}</a>'
+        for l in CLUSTER_LANGS if l != lang
+    )
     hub_url = SITE + path(lang, "hub")
     crumbs = [{"@type": "ListItem", "position": 1, "name": u["home"], "item": SITE + "/"}]
     if key != "hub":
@@ -217,7 +222,7 @@ def build(lang, key):
 </head>
 <body class="gr-page xm-page">
   <a class="skip" href="#content">{e(u['skip'])}</a>
-{HEADER[lang]}
+{header}
 <main id="content" class="gr-main">
 <section class="gr-hero">
   <div class="gr-wrap">
@@ -228,7 +233,7 @@ def build(lang, key):
       <a class="btn btn-gold" href="{m.ORDER}#order">{e(u['cta_btn'])}</a>
     </div>
     <p class="xm-meta">{e(u['updated'])}</p>
-    <nav class="lang-switch hol-langs" aria-label="{e(u['langs_label'])}"><a href="{path(other, key)}" hreflang="{other}" lang="{other}">{e(MODS[other].UI['other_lang'])}</a></nav>
+    <nav class="lang-switch" aria-label="{e(u['langs_label'])}">{langs_nav}</nav>
   </div>
 </section>
 {videos}
@@ -275,38 +280,59 @@ def build(lang, key):
     return out
 
 
+def hreflang_xml(key):
+    lines = [f'    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{path(l, key)}"/>' for l in CLUSTER_LANGS]
+    lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path("en", key)}"/>')
+    return "\n".join(lines)
+
+
+def url_block(lang, key):
+    url = SITE + path(lang, key)
+    pri = "0.8" if key in ("hub", "gifts", "abroad") else "0.7"
+    return (
+        f"  <url>\n    <loc>{url}</loc>\n    <lastmod>{PUB}</lastmod>\n"
+        f"    <changefreq>weekly</changefreq>\n    <priority>{pri}</priority>\n"
+        f"{hreflang_xml(key)}\n  </url>\n"
+    )
+
+
 def update_sitemap():
+    """Replace every cluster URL block, then append any that were missing."""
     sm_path = ROOT / "sitemap.xml"
     sm = sm_path.read_text(encoding="utf-8")
-    blocks = []
-    for key in KEYS:
-        for lang in ("en", "ru"):
-            url = SITE + path(lang, key)
-            if f"<loc>{url}</loc>" in sm:
-                continue
-            blocks.append(f"""  <url>
-    <loc>{url}</loc>
-    <lastmod>{PUB}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>{'0.8' if key in ('hub', 'gifts', 'abroad') else '0.7'}</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="{SITE}{path('en', key)}"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="{SITE}{path('ru', key)}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path('en', key)}"/>
-  </url>
-""")
-    if blocks:
-        sm = sm.replace("</urlset>", "".join(blocks) + "</urlset>")
-        sm_path.write_text(sm, encoding="utf-8")
-    return len(blocks)
+    cluster_urls = {SITE + path(lang, key) for key in KEYS for lang in CLUSTER_LANGS}
+
+    def drop(m):
+        loc = re.search(r"<loc>(.*?)</loc>", m.group(0))
+        return "" if loc and loc.group(1) in cluster_urls else m.group(0)
+
+    sm = re.sub(r"[ \t]*<url>\s*<loc>.*?</url>\s*", drop, sm, flags=re.S)
+    blocks = "".join(url_block(lang, key) for key in KEYS for lang in CLUSTER_LANGS)
+    if "</urlset>" not in sm:
+        raise SystemExit("sitemap.xml is missing </urlset>")
+    sm = sm.replace("</urlset>", blocks + "</urlset>")
+    sm_path.write_text(sm, encoding="utf-8")
+    return len(cluster_urls)
 
 
 def link_from_existing():
-    """Add the cluster links to the Pava Christmas pages (en, ru). Idempotent."""
+    """Add the cluster links to the Pava Christmas pages. Idempotent."""
     targets = {
         "en": ROOT / "pava-christmas-holidays/index.html",
         "ru": ROOT / "ru/rozhdestvo-i-novyj-god-s-pavoj/index.html",
+        "es": ROOT / "es/navidad-y-reyes-con-pava/index.html",
+        "pt": ROOT / "pt/feliz-natal-com-a-pava/index.html",
+        "de": ROOT / "de/frohe-weihnachten-mit-pava/index.html",
+        "fr": ROOT / "fr/joyeux-noel-avec-pava/index.html",
     }
-    heads = {"en": "Christmas gifts and messages", "ru": "Подарки и поздравления на Рождество и Новый год"}
+    heads = {
+        "en": "Christmas gifts and messages",
+        "ru": "Подарки и поздравления на Рождество и Новый год",
+        "es": "Regalos y felicitaciones de Navidad y Año Nuevo",
+        "pt": "Prendas e mensagens de Natal e Ano Novo",
+        "de": "Weihnachtsgeschenke und Festtagsgrüße",
+        "fr": "Cadeaux et messages de Noël et du Nouvel An",
+    }
     for lang, f in targets.items():
         t = f.read_text(encoding="utf-8")
         marker = "<!-- xmas-cluster:start -->"
@@ -342,7 +368,7 @@ def link_from_order_pages():
 
 if __name__ == "__main__":
     for key in KEYS:
-        for lang in ("ru", "en"):
+        for lang in CLUSTER_LANGS:
             print("wrote", build(lang, key).relative_to(ROOT))
     print("sitemap entries added:", update_sitemap())
     link_from_existing()

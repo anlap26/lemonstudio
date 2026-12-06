@@ -157,7 +157,15 @@ for rel, p in pages.items():
             fail(f"{rel}: no image with data-pin-description")
     # nav + footer links to the sanctuary page on every full page
     # the greetings order pages are deliberately free of fundraiser blocks
-    if rel in indexable and rel != "sanctuary/index.html" and "christmas" not in rel and "rozhdestv" not in rel and "novyj-god" not in rel and "novym-godom" not in rel and "new-year" not in rel and "podarok-za-granitsu" not in rel and "what-to-give" not in rel and "-gift-" not in rel and p.refs.count("/sanctuary/") < 3:
+    # Christmas cluster and greeting pages have no fundraiser/sanctuary CTAs
+    raw = (ROOT / rel).read_text(encoding="utf-8")
+    skip_sanctuary = (
+        rel == "sanctuary/index.html"
+        or "xm-page" in raw
+        or "christmas" in rel or "rozhdestv" in rel or "novyj-god" in rel or "novym-godom" in rel
+        or "new-year" in rel or "podarok-za-granitsu" in rel or "what-to-give" in rel or "-gift-" in rel
+    )
+    if rel in indexable and not skip_sanctuary and p.refs.count("/sanctuary/") < 3:
         fail(f"{rel}: expected nav, sidebar and footer links to /sanctuary/")
     # internal links
     for ref in p.refs:

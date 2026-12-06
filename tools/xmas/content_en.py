@@ -394,7 +394,7 @@ PAGES["daughter"] = dict(
 
 PAGES["abroad"] = dict(
     title="Send a Christmas Gift Abroad When Parcels Don't Arrive: Ideas",
-    desc="What to give family abroad when post and parcels don't work: video greetings, e-cards, digital gifts and delivery in their city. A practical Christmas 2026 checklist.",
+    desc="What to give family abroad when parcels never arrive: video greetings, e-cards, digital gifts and delivery in their city. A practical 2026 checklist.",
     keywords="send a gift abroad, parcels not arriving, christmas gift for family abroad, digital gift ideas, e-card, video greeting, send a gift from russia to cyprus, gift for parents abroad, new year gift when post does not work",
     h1="Sending a Christmas gift abroad when parcels don't arrive: what to give so it gets there",
     crumb="Gift abroad",
