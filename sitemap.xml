@@ -3670,4 +3670,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/egg-candling-chart/"/>
   </url>
   <!-- candling:end -->
+  <!-- peafowl-eggs:start -->
+  <url>
+    <loc>https://lemonstudiocy.com/guides/are-peacock-eggs-edible/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/guides/are-peacock-eggs-edible/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lemonstudiocy.com/ru/guides/mozhno-li-est-pavlinie-yaytsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/guides/are-peacock-eggs-edible/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/ru/guides/mozhno-li-est-pavlinie-yaytsa/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/guides/are-peacock-eggs-edible/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lemonstudiocy.com/ru/guides/mozhno-li-est-pavlinie-yaytsa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/guides/are-peacock-eggs-edible/"/>
+  </url>
+  <!-- peafowl-eggs:end -->
 </urlset>
