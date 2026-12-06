@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from xmas import content_ru, content_en  # noqa: E402
+from adsense_head import with_adsense
 
 SITE = "https://lemonstudiocy.com"
 PUB = "2026-12-06"
@@ -37,7 +38,7 @@ def sub(text, lang):
 
 order_en = (ROOT / "pava-christmas-greetings/index.html").read_text(encoding="utf-8")
 order_ru = (ROOT / "ru/rozhdestvenskie-videopozdravleniya-ot-pavy/index.html").read_text(encoding="utf-8")
-HEAD_TRACK = "\n".join(l for l in order_en.splitlines() if "gtag('consent','default'" in l or 'src="/js/ga.js"' in l)
+HEAD_TRACK = with_adsense("\n".join(l for l in order_en.splitlines() if "gtag('consent','default'" in l or 'src="/js/ga.js"' in l))
 HEADER = {
     "en": re.search(r'<header class="site-header">.*?</header>', order_en, re.S).group(0),
     "ru": re.search(r'<header class="site-header">.*?</header>', order_ru, re.S).group(0),

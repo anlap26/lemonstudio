@@ -7,10 +7,12 @@ Videos live in assets/video/christmas/ (pava_christmas_dance_<lang>.mp4 and
 pava_newyear_skating_<lang>.mp4, with .jpg posters of the same name).
 """
 from __future__ import annotations
-import html, json, re
+import html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from adsense_head import with_adsense  # noqa: E402
 SITE = "https://lemonstudiocy.com"
 PUB = "2026-12-06"
 EN_ORDER = "/pava-christmas-greetings/"
@@ -295,7 +297,7 @@ C["el"] = dict(
 e = lambda s: html.escape(s, quote=True)
 order_page = (ROOT / "pava-christmas-greetings/index.html").read_text(encoding="utf-8")
 ru_order_page = (ROOT / RU_ORDER.strip("/") / "index.html").read_text(encoding="utf-8")
-HEAD_TRACK = "\n".join(l for l in order_page.splitlines() if "gtag('consent','default'" in l or 'src="/js/ga.js"' in l)
+HEAD_TRACK = with_adsense("\n".join(l for l in order_page.splitlines() if "gtag('consent','default'" in l or 'src="/js/ga.js"' in l))
 HEADER_EN = re.search(r"<header class=\"site-header\">.*?</header>", order_page, re.S).group(0)
 HEADER_RU = re.search(r"<header class=\"site-header\">.*?</header>", ru_order_page, re.S).group(0)
 
