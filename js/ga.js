@@ -74,16 +74,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
-
-  gtag("consent", "default", {
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
-    analytics_storage: "denied",
-    wait_for_update: 500
-  });
-  gtag("set", "ads_data_redaction", true);
-  gtag("set", "url_passthrough", false);
+  // Consent Mode defaults are set inline in <head> before this file and AdSense.
 
   var saved = "";
   try { saved = localStorage.getItem(KEY) || ""; } catch (err) {}
