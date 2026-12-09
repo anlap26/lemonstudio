@@ -21,7 +21,7 @@ UI = dict(
     cta_facts=[
         "Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Os pormenores estão na página de encomenda.",
         "Podes acrescentar um bolo, um postal, uma prenda em cena, confettis, o teu próprio texto no ecrã e entrega urgente em 24 horas.",
-        "O pagamento é adiantado por Revolut; enviamos o link depois de confirmarmos a encomenda. O vídeo chega por e-mail, normalmente no prazo de 3 dias após o pagamento.",
+        "Confirmamos a encomenda e enviamos um link Revolut. O vídeo chega por e-mail, normalmente no prazo de 3 dias.",
         "Para chegar a tempo do Natal, encomenda até 19 de dezembro. A locução é em inglês e podes pôr as tuas palavras no ecrã.",
     ],
     cta_sample="Ver os vídeos de festa grátis da Pava",
@@ -109,7 +109,7 @@ PAGES["hub"] = dict(
         ("Quando é melhor enviar as felicitações?", "Para o Ano Novo, por volta do meio-dia de 30 ou 31 de dezembro, para a tua mensagem não se perder entre centenas à meia-noite. Para o Natal, na manhã do dia 25 ou na véspera. Para o Dia de Reis, na manhã de 6 de janeiro. Um vídeo personalizado leva tempo: para chegar a tempo do Natal, encomenda até 19 de dezembro."),
         ("E se não me ocorrer o que escrever?", "Parte de um texto desta página e acrescenta um pormenor pessoal: um agradecimento concreto, uma memória ou uma brincadeira. Basta uma frase. Põe o nome no início para não parecer um envio em massa."),
         ("Posso copiar os textos desta página?", "Sim, copia, adapta e envia à vontade. Carrega em «Copiar» ao lado de qualquer mensagem."),
-        ("O que é uma felicitação em vídeo de uma pavoa?", "Um vídeo curto e pessoal em que a Pava aparece com o seu visual de festa e uma locução em inglês diz as tuas palavras. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Paga-se adiantado por Revolut e chega por e-mail. Os pormenores estão na página de encomenda."),
+        ("O que é uma felicitação em vídeo de uma pavoa?", "Um vídeo curto e pessoal em que a Pava aparece com o seu visual de festa e uma locução em inglês diz as tuas palavras. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Chega por e-mail. Os pormenores estão na página de encomenda."),
     ],
     related=["gifts", "boss", "colleague", "mom", "daughter", "abroad"],
 )
@@ -161,7 +161,7 @@ PAGES["gifts"] = dict(
         ("O que posso oferecer se quase não tenho orçamento?", "Palavras e atenção. Escolhe um texto próximo, grava uma mensagem de voz ou envia um postal eletrónico. Uma felicitação em vídeo da Pava também pode substituir uma prenda física. Uma nota com um pormenor pessoal lembra-se muitas vezes mais do que algo comprado."),
         ("O que dou a alguém que vive no estrangeiro?", "Uma prenda digital ou uma entrega no país dela: uma felicitação em vídeo, um postal eletrónico, um cartão de um serviço que funcione lá, ou comida e flores de um serviço local. As encomendas entre alguns países demoram muito ou não chegam."),
         ("Até quando tenho de encomendar o vídeo para chegar a tempo do Natal?", "Até 19 de dezembro. Costuma chegar no prazo de 3 dias após o pagamento, ou em 24 horas após a confirmação do pagamento se escolheres a entrega urgente."),
-        ("Como se paga uma felicitação em vídeo?", "Adiantado, por Revolut. Quando enviares a encomenda confirmamos os pormenores e mandamos um link de pagamento. Não pagues antes de te respondermos."),
+        ("Como se paga uma felicitação em vídeo?", "Quando enviares a encomenda confirmamos os pormenores e mandamos um link Revolut."),
     ],
     related=["hub", "abroad", "mom", "boss", "colleague", "corporate"],
 )
@@ -217,7 +217,7 @@ PAGES["boss"] = dict(
         ("Até que ponto posso tratar por tu se no dia a dia o fazemos?", "Podes escrever com mais proximidade e simplicidade, mas mantém um tom respeitoso. Um parágrafo caloroso com um agradecimento concreto vale mais do que um texto longo e rígido."),
         ("É preciso oferecer alguma coisa ao chefe?", "Não necessariamente. Costuma chegar um bom postal ou uma prenda partilhada da equipa. As prendas caras e pessoais podem deixar as duas partes desconfortáveis."),
         ("Quando envio a mensagem?", "Nos dias antes das festas, de 28 a 30 de dezembro, ou na manhã de 31. Evita enviá-la à meia-noite na Passagem de Ano."),
-        ("Pode encomendar-se uma felicitação em vídeo para o chefe da parte de toda a equipa?", "Sim. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Para chegar a tempo do Natal, encomenda até 19 de dezembro. Paga-se adiantado por Revolut. Os pormenores estão na página de encomenda."),
+        ("Pode encomendar-se uma felicitação em vídeo para o chefe da parte de toda a equipa?", "Sim. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Para chegar a tempo do Natal, encomenda até 19 de dezembro. Os pormenores estão na página de encomenda."),
     ],
     related=["colleague", "corporate", "hub", "gifts", "mom", "abroad"],
 )
@@ -386,7 +386,7 @@ PAGES["daughter"] = dict(
         ("O que escrevo a uma filha adulta?", "Diz-lhe de que tens orgulho e o que lhe agradeces: «Tornaste-te tudo o que sonhei». Acrescenta desejos simples: saúde, calor, tempo para ela."),
         ("Como felicito uma adolescente sem ela revirar os olhos?", "Sê breve e poupa o sermão. Diz que tens orgulho, que gostas dela e que estás sempre. Uma brincadeira que só vocês duas percebam ajuda."),
         ("Como a felicito se viver no estrangeiro?", "Uma videochamada, uma mensagem de voz, uma prenda entregue no país dela ou uma prenda digital. Podes encomendar uma felicitação em vídeo da Pava: chega por e-mail, por isso ela não tem de esperar pela encomenda."),
-        ("Posso encomendar uma felicitação em vídeo para a minha filha?", "Sim. Podes acrescentar um bolo, um postal, uma prenda e confettis. Para chegar a tempo do Natal, encomenda até 19 de dezembro. Paga-se adiantado por Revolut. Os pormenores estão na página de encomenda."),
+        ("Posso encomendar uma felicitação em vídeo para a minha filha?", "Sim. Podes acrescentar um bolo, um postal, uma prenda e confettis. Para chegar a tempo do Natal, encomenda até 19 de dezembro. Os pormenores estão na página de encomenda."),
     ],
     related=["mom", "abroad", "gifts", "hub", "colleague", "boss"],
 )
@@ -436,7 +436,7 @@ PAGES["abroad"] = dict(
         ("O que dou a alguém no estrangeiro se as encomendas não chegam?", "Uma prenda digital: uma felicitação em vídeo, um postal eletrónico, um cartão de um serviço do país dela, comida ou flores ao domicílio na cidade dela, um livro eletrónico ou uma subscrição. E uma videochamada na noite da festa."),
         ("Como envio uma prenda da Rússia para o Chipre?", "As condições postais mudam, por isso consulta as regras atuais nos correios ou com o transportador. Se as encomendas não forem aceites ou demorarem demasiado, escolhe uma prenda que não viaje: uma felicitação em vídeo, um postal eletrónico ou uma encomenda a um serviço local no Chipre."),
         ("Como é que a pessoa recebe o vídeo?", "Enviamos-te por e-mail um link de descarga: um MP4 vertical para o telemóvel e os mensageiros, e um horizontal para o portátil. Podes reencaminhá-lo assim que te chegar."),
-        ("Quando tenho de encomendar?", "Para chegar a tempo do Natal, até 19 de dezembro. Paga-se adiantado por Revolut. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Os pormenores estão na página de encomenda."),
+        ("Quando tenho de encomendar?", "Para chegar a tempo do Natal, até 19 de dezembro. Podes encomendar uma só felicitação ou um conjunto para uma equipa ou um escritório. Os pormenores estão na página de encomenda."),
     ],
     related=["gifts", "mom", "daughter", "hub", "boss", "corporate"],
 )
@@ -492,7 +492,7 @@ PAGES["corporate"] = dict(
         ("Quando envio os cumprimentos de empresa?", "A clientes e parceiros, 3 a 7 dias antes das festas, de 21 a 28 de dezembro. À equipa, no último dia útil antes das festas ou a 30–31 de dezembro. Não deixes para a última noite."),
         ("Podem encomendar-se felicitações em vídeo para a empresa?", "Sim. Podes encomendar uma só felicitação, um conjunto para uma equipa ou um conjunto para um escritório. Se precisares de mais de dez, indica o número no formulário e responderemos. Os pormenores estão na página de encomenda."),
         ("Pode aparecer o nome da empresa no vídeo?", "Sim, com a opção «o teu texto no ecrã»: o teu nome ou a tua mensagem aparece como legenda ou faixa."),
-        ("Como se paga uma encomenda de empresa?", "Adiantado, por Revolut. Quando confirmarmos a encomenda enviamos-te um link de pagamento por e-mail. A Pava começa a trabalhar quando chega o pagamento."),
+        ("Como se paga uma encomenda de empresa?", "Quando confirmarmos a encomenda enviamos-te um link Revolut por e-mail."),
     ],
     related=["boss", "colleague", "hub", "gifts", "abroad", "daughter"],
 )
