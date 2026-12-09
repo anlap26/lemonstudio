@@ -21,7 +21,7 @@ UI = dict(
     cta_facts=[
         "Vous pouvez commander une seule vidéo de vœux ou un lot pour une équipe ou un bureau. Les détails sont sur la page de commande.",
         "Vous pouvez ajouter un gâteau, une carte, un cadeau dans l'image, des confettis, votre propre texte à l'écran et une livraison express en 24 heures.",
-        "Le paiement se fait d'avance par Revolut ; nous envoyons le lien une fois la commande confirmée. La vidéo arrive par e-mail, en général dans les 3 jours après le paiement.",
+        "Nous confirmons la commande et envoyons un lien Revolut. La vidéo arrive par e-mail, en général dans les 3 jours.",
         "Pour être à l'heure pour Noël, commandez avant le 19 décembre. La voix off est en anglais, et vous pouvez faire apparaître vos mots à l'écran.",
     ],
     cta_sample="Voir les vidéos de fête gratuites de Pava",
@@ -109,7 +109,7 @@ PAGES["hub"] = dict(
         ("Quand vaut-il mieux envoyer les vœux ?", "Pour le Nouvel An, vers midi le 30 ou le 31 décembre, pour que votre message ne se perde pas parmi des centaines à minuit. Pour Noël, le matin du 25 ou la veille. Pour l'Épiphanie, le matin du 6 janvier. Une vidéo personnalisée demande du temps : pour être à l'heure pour Noël, commandez avant le 19 décembre."),
         ("Et si rien ne me vient ?", "Partez d'un texte de cette page et ajoutez un détail personnel : un merci précis, un souvenir ou une blague. Une phrase suffit. Mettez le prénom en premier pour que cela ne ressemble pas à un envoi de masse."),
         ("Puis-je copier les textes de cette page ?", "Oui, copiez, adaptez et envoyez-les librement. Appuyez sur « Copier » à côté de n'importe quel message."),
-        ("Qu'est-ce qu'une vidéo de vœux d'une paonne ?", "Une courte vidéo personnelle où Pava apparaît dans sa tenue de fête et une voix off en anglais dit vos mots. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. Le paiement se fait d'avance par Revolut, la livraison par e-mail. Les détails sont sur la page de commande."),
+        ("Qu'est-ce qu'une vidéo de vœux d'une paonne ?", "Une courte vidéo personnelle où Pava apparaît dans sa tenue de fête et une voix off en anglais dit vos mots. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. La livraison se fait par e-mail. Les détails sont sur la page de commande."),
     ],
     related=["gifts", "boss", "colleague", "mom", "daughter", "abroad"],
 )
@@ -161,7 +161,7 @@ PAGES["gifts"] = dict(
         ("Que puis-je offrir si j'ai presque pas de budget ?", "Des mots et de l'attention. Choisissez un texte chaleureux, enregistrez un message vocal ou envoyez une carte électronique. Une vidéo de vœux de Pava peut aussi remplacer un cadeau physique. Une note avec un détail personnel reste souvent plus longtemps en mémoire qu'un achat."),
         ("Que donner à quelqu'un qui vit à l'étranger ?", "Un cadeau numérique ou une livraison dans son pays : une vidéo de vœux, une carte électronique, une carte d'un service qui fonctionne là-bas, ou des repas et des fleurs via un service local. Les colis entre certains pays mettent très longtemps ou n'arrivent pas."),
         ("Pour quand dois-je commander la vidéo si je veux qu'elle arrive pour Noël ?", "Avant le 19 décembre. Elle arrive en général dans les 3 jours après le paiement, ou dans les 24 heures après confirmation du paiement si vous choisissez l'express."),
-        ("Comment paie-t-on une vidéo de vœux ?", "D'avance, par Revolut. Quand vous avez envoyé la commande, nous confirmons les détails et envoyons un lien de paiement. Ne payez pas avant d'avoir de nos nouvelles."),
+        ("Comment paie-t-on une vidéo de vœux ?", "Quand vous avez envoyé la commande, nous confirmons les détails et envoyons un lien Revolut."),
     ],
     related=["hub", "abroad", "mom", "boss", "colleague", "corporate"],
 )
@@ -217,7 +217,7 @@ PAGES["boss"] = dict(
         ("Jusqu'où puis-je tutoyer si c'est déjà le cas au quotidien ?", "Vous pouvez écrire de façon plus proche et plus simple, tout en gardant un ton respectueux. Un paragraphe chaleureux avec un merci précis vaut mieux qu'un long texte raide."),
         ("Faut-il offrir quelque chose au patron ?", "Pas forcément. Une belle carte ou un cadeau partagé de l'équipe suffit souvent. Les cadeaux chers et personnels peuvent mettre les deux parties mal à l'aise."),
         ("Quand envoyer le message ?", "Dans les jours qui précèdent les fêtes, du 28 au 30 décembre, ou le matin du 31. Évitez minuit le soir de la Saint-Sylvestre."),
-        ("Peut-on commander une vidéo de vœux pour le patron au nom de toute l'équipe ?", "Oui. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. Pour être à l'heure pour Noël, commandez avant le 19 décembre. Le paiement se fait d'avance par Revolut. Les détails sont sur la page de commande."),
+        ("Peut-on commander une vidéo de vœux pour le patron au nom de toute l'équipe ?", "Oui. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. Pour être à l'heure pour Noël, commandez avant le 19 décembre. Les détails sont sur la page de commande."),
     ],
     related=["colleague", "corporate", "hub", "gifts", "mom", "abroad"],
 )
@@ -386,7 +386,7 @@ PAGES["daughter"] = dict(
         ("Que écrire à une fille adulte ?", "Dites-lui de quoi vous êtes fier et ce que vous lui devez : « Tu es devenue tout ce dont j'ai rêvé. » Ajoutez des souhaits simples : la santé, de la chaleur, du temps pour elle."),
         ("Comment souhaiter les fêtes à une adolescente sans qu'elle lève les yeux au ciel ?", "Restez court et épargnez-lui le sermon. Dites que vous êtes fier, que vous l'aimez et que vous êtes toujours là. Une blague que vous seules comprenez aide."),
         ("Comment lui souhaiter les fêtes si elle vit à l'étranger ?", "Une visio, un message vocal, un cadeau livré dans son pays ou un cadeau numérique. Vous pouvez commander une vidéo de vœux de Pava : elle arrive par e-mail, elle n'a donc pas à attendre un colis."),
-        ("Puis-je commander une vidéo de vœux pour ma fille ?", "Oui. Vous pouvez ajouter un gâteau, une carte, un cadeau et des confettis. Pour être à l'heure pour Noël, commandez avant le 19 décembre. Le paiement se fait d'avance par Revolut. Les détails sont sur la page de commande."),
+        ("Puis-je commander une vidéo de vœux pour ma fille ?", "Oui. Vous pouvez ajouter un gâteau, une carte, un cadeau et des confettis. Pour être à l'heure pour Noël, commandez avant le 19 décembre. Les détails sont sur la page de commande."),
     ],
     related=["mom", "abroad", "gifts", "hub", "colleague", "boss"],
 )
@@ -436,7 +436,7 @@ PAGES["abroad"] = dict(
         ("Que donner à quelqu'un à l'étranger si les colis n'arrivent pas ?", "Un cadeau numérique : une vidéo de vœux, une carte électronique, une carte d'un service de son pays, des repas ou des fleurs livrés dans sa ville, un livre numérique ou un abonnement. Et une visio le soir de la fête."),
         ("Comment envoyer un cadeau de Russie à Chypre ?", "Les conditions postales changent, donc consultez les règles actuelles à la poste ou auprès du transporteur. Si les colis ne sont pas acceptés ou mettent trop longtemps, choisissez un cadeau qui ne voyage pas : une vidéo de vœux, une carte électronique ou une commande auprès d'un service local à Chypre."),
         ("Comment la personne reçoit-elle la vidéo ?", "Nous vous envoyons par e-mail un lien de téléchargement : un MP4 vertical pour le téléphone et les messagers, et un horizontal pour l'ordinateur. Vous pouvez le transférer dès qu'il vous parvient."),
-        ("Pour quand dois-je commander ?", "Pour être à l'heure pour Noël, avant le 19 décembre. Le paiement se fait d'avance par Revolut. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. Les détails sont sur la page de commande."),
+        ("Pour quand dois-je commander ?", "Pour être à l'heure pour Noël, avant le 19 décembre. Vous pouvez commander une seule vidéo ou un lot pour une équipe ou un bureau. Les détails sont sur la page de commande."),
     ],
     related=["gifts", "mom", "daughter", "hub", "boss", "corporate"],
 )
@@ -492,7 +492,7 @@ PAGES["corporate"] = dict(
         ("Quand envoyer les vœux d'entreprise ?", "Aux clients et partenaires, 3 à 7 jours avant les fêtes, du 21 au 28 décembre. À l'équipe, le dernier jour ouvré avant les fêtes ou les 30–31 décembre. Ne le laissez pas pour la dernière soirée."),
         ("Peut-on commander des vidéos de vœux pour l'entreprise ?", "Oui. Vous pouvez commander une seule vidéo, un lot pour une équipe ou un lot pour un bureau. Si vous avez besoin de plus de dix, indiquez le nombre dans le formulaire, nous vous répondrons. Les détails sont sur la page de commande."),
         ("Le nom de l'entreprise peut-il apparaître dans la vidéo ?", "Oui, avec l'option « votre texte à l'écran » : votre nom ou votre message apparaît en légende ou en bandeau."),
-        ("Comment paie-t-on une commande d'entreprise ?", "D'avance, par Revolut. Quand nous aurons confirmé la commande, nous vous enverrons un lien de paiement par e-mail. Pava commence le travail dès que le paiement arrive."),
+        ("Comment paie-t-on une commande d'entreprise ?", "Quand nous aurons confirmé la commande, nous vous enverrons un lien Revolut par e-mail."),
     ],
     related=["boss", "colleague", "hub", "gifts", "abroad", "daughter"],
 )

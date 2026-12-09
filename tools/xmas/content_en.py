@@ -21,7 +21,7 @@ UI = dict(
     cta_facts=[
         "You can order a single greeting or a pack for a team or an office. Details are on the order page.",
         "You can add a cake, a card, a gift in the scene, confetti, your own text on screen and express delivery within 24 hours.",
-        "Paid in advance by Revolut; we send the payment link once the order is confirmed. The video arrives by email, usually within 3 days of payment.",
+        "We confirm the order and send a Revolut link. The video arrives by email, usually within 3 days.",
         "To be safe for Christmas, order by 19 December. Voiceover is in English, and you can put your own words on screen.",
     ],
     cta_sample="Watch Pava's free holiday videos",
@@ -110,7 +110,7 @@ PAGES["hub"] = dict(
         ("When should I send New Year and Christmas messages?", "For New Year, around midday on 30 or 31 December, so your message doesn't get lost among hundreds at midnight. For Christmas, the morning of the 25th or the evening before. For Orthodox Christmas, the evening of 6 January or the morning of the 7th. A custom video takes time, so order early: to be safe for Christmas, order by 19 December."),
         ("What if I can't think what to write?", "Take a ready text and add one personal detail: a specific thank-you, a shared memory or a joke. One sentence is enough. Put the name first so it doesn't read like a mass mailing."),
         ("Can I copy the texts on this page?", "Yes, feel free to copy, edit and send them. Press “Copy” next to any message."),
-        ("What is a video greeting from a peahen?", "A short personal video where Pava the peahen appears in a festive look and an English voiceover says your words. You can order a single greeting or a pack for a team or an office. Paid in advance by Revolut, delivered by email. Details are on the order page."),
+        ("What is a video greeting from a peahen?", "A short personal video where Pava the peahen appears in a festive look and an English voiceover says your words. You can order a single greeting or a pack for a team or an office. Delivered by email. Details are on the order page."),
     ],
     related=["gifts", "boss", "colleague", "mom", "daughter", "abroad"],
 )
@@ -162,7 +162,7 @@ PAGES["gifts"] = dict(
         ("What can I give if I have almost no budget?", "Words and attention. Pick a warm text, record a voice message or send an e-card. A video greeting from Pava can also replace a physical gift. A warm note with one personal detail is often remembered better than something bought."),
         ("What should I give someone abroad?", "A digital gift or a delivery inside their country: a video greeting, an e-card, a gift card for a service that works there, or food and flowers from a local service. Parcels between some countries often take very long or never arrive."),
         ("When do I need to order the video greeting to be safe for Christmas?", "By 19 December. Delivery is usually within 3 days of payment, or within 24 hours of confirmed payment with the “Express 24 hours” add-on."),
-        ("How do I pay for a video greeting?", "In advance by Revolut. After you send the order we confirm the details and send a payment link. Don't pay before you hear from us."),
+        ("How do I pay for a video greeting?", "After you send the order we confirm the details and send a Revolut link."),
     ],
     related=["hub", "abroad", "mom", "boss", "colleague", "corporate"],
 )
@@ -218,7 +218,7 @@ PAGES["boss"] = dict(
         ("How informal can I be if we're on first-name terms?", "You can write warmer and simpler, but keep a respectful tone. One warm paragraph with a specific thank-you is better than a long formal text."),
         ("Do I need to give my boss a gift?", "Not necessarily. A good card or a shared gift from the team is usually enough. Expensive personal gifts can embarrass both sides."),
         ("When should I send the message?", "In the days before the holidays, 28–30 December, or the morning of 31 December. Avoid sending it at midnight on New Year's Eve."),
-        ("Can I order a video greeting for my boss from the whole team?", "Yes. You can order a single greeting or a pack for a team or an office. To be safe for Christmas, order by 19 December. Paid in advance by Revolut. Details are on the order page."),
+        ("Can I order a video greeting for my boss from the whole team?", "Yes. You can order a single greeting or a pack for a team or an office. To be safe for Christmas, order by 19 December. Details are on the order page."),
     ],
     related=["colleague", "corporate", "hub", "gifts", "mom", "abroad"],
 )
@@ -387,7 +387,7 @@ PAGES["daughter"] = dict(
         ("What should I write to a grown daughter?", "Tell her what you are proud of and grateful for: “You've grown into everything I dreamed of.” Add simple wishes: health, warmth, time for herself."),
         ("How do I wish a teenage daughter well without the eye-roll?", "Keep it short and skip the lectures. Say you're proud, that you love her and that you're always there. A small joke only the two of you get can help."),
         ("How can I greet my daughter if she lives abroad?", "A video call, a voice message, a gift delivered inside her country or a digital gift. You can order a video greeting from Pava: it arrives by email, so she doesn't need to wait for the post."),
-        ("Can I order a video greeting for my daughter?", "Yes. You can add a cake, card, gift and confetti. To be safe for Christmas, order by 19 December. Paid in advance by Revolut. Details are on the order page."),
+        ("Can I order a video greeting for my daughter?", "Yes. You can add a cake, card, gift and confetti. To be safe for Christmas, order by 19 December. Details are on the order page."),
     ],
     related=["mom", "abroad", "gifts", "hub", "colleague", "boss"],
 )
@@ -437,7 +437,7 @@ PAGES["abroad"] = dict(
         ("What should I give someone abroad if parcels don't arrive?", "A digital gift: a video greeting, an e-card, a gift card for a service in their country, food or flower delivery in their city, an e-book or a subscription. And a video call on the holiday evening."),
         ("How can I send a gift from Russia to Cyprus?", "Postal conditions change, so check the current rules with the post office or carrier. If parcels aren't accepted or take too long, choose a gift that doesn't need shipping: a video greeting, an e-card or an order from a local service in Cyprus."),
         ("How does the recipient get the video greeting?", "We email you a download link for the finished video: a vertical MP4 for phones and messengers and a horizontal one for laptops. You can forward it to the recipient straight away."),
-        ("When do I need to order?", "To be safe for Christmas, order by 19 December. Delivery is usually within 3 days of payment. Paid in advance by Revolut. Details are on the order page."),
+        ("When do I need to order?", "To be safe for Christmas, order by 19 December. Delivery is usually within 3 days. Details are on the order page."),
     ],
     related=["gifts", "mom", "daughter", "hub", "boss", "corporate"],
 )
@@ -480,7 +480,7 @@ PAGES["corporate"] = dict(
             "<strong>Company name or your message on screen:</strong> the “your own text on screen” option.",
             "<strong>Add-ons:</strong> cake, card, gift in the scene, confetti.",
         ]),
-        ("p", "How to order for a list of people: choose a pack, send the list of names one per line and any wishes for the wording. We confirm the details, send a Revolut payment link, and Pava starts work once payment arrives. To be safe for Christmas, order by 19 December. " + VOICE),
+        ("p", "How to order for a list of people: choose a pack, send the list of names one per line and any wishes for the wording. We confirm the details and send a Revolut link. To be safe for Christmas, order by 19 December. " + VOICE),
         ("h2", "What to avoid"),
         ("ul", [
             "Boilerplate wishes like “happiness, health and success in everything”.",
@@ -493,7 +493,7 @@ PAGES["corporate"] = dict(
         ("When should I send corporate greetings?", "To clients and partners, 3–7 days before the holidays, 21–28 December. To the team, on the last working day before the holidays or on 30–31 December. Don't leave it to the last evening."),
         ("Can I order corporate video greetings?", "Yes. You can order a single greeting, a team pack or an office pack. If you need more than ten, put the number in the form and we will get back to you. Details are on the order page."),
         ("Can the company name appear on the video?", "Yes, with the “your own text on screen” option: your name or message appears as a caption or banner."),
-        ("How do I pay for a corporate order?", "In advance by Revolut. After confirming the order we email a payment link. Pava starts work once payment arrives."),
+        ("How do I pay for a corporate order?", "After confirming the order we email a Revolut link."),
     ],
     related=["boss", "colleague", "hub", "gifts", "abroad", "daughter"],
 )

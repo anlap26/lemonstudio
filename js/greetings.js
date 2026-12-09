@@ -5,20 +5,12 @@
   if (!cfgEl || !form) return;
   var cfg = JSON.parse(cfgEl.textContent);
   var $ = function (id) { return document.getElementById(id); };
-  var pkg = $("gr-pkg"), msg = $("gr-msg"), left = $("gr-left"), total = $("gr-total");
+  var pkg = $("gr-pkg"), msg = $("gr-msg"), left = $("gr-left");
   var date = $("gr-date"), pay = $("gr-pay"), err = $("gr-error");
   var boxes = Array.prototype.slice.call(form.querySelectorAll("input[name=addon]"));
 
-  function count() { return pkg.value === "pack10" ? 10 : pkg.value === "pack5" ? 5 : 1; }
   function selected() { return boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; }); }
-  function sum() {
-    var n = count(), t = cfg.prices[pkg.value];
-    selected().forEach(function (k) { t += k === "express" ? cfg.prices.express : cfg.prices[k] * n; });
-    return t;
-  }
-  function money(n) { return cfg.symbol + n; }
   function refresh() {
-    total.textContent = money(sum());
     left.textContent = (cfg.maxChars - msg.value.length) + " " + cfg.charsLeft;
   }
 
@@ -42,8 +34,7 @@
       L.rec + ": " + $("gr-rec").value.trim().replace(/\s*\n\s*/g, "; "),
       L.msg + ": " + (msg.value.trim() || cfg.blank),
       L.addons + ": " + (a.length ? a.join(", ") : cfg.none),
-      L.date + ": " + (date.value || "-"),
-      L.total + ": " + money(sum())
+      L.date + ": " + (date.value || "-")
     ].join("\n");
   }
 
@@ -57,7 +48,7 @@
     pay.hidden = false;
     pay.focus();
     pay.scrollIntoView({ behavior: "smooth", block: "start" });
-    if (window.gtag) { try { window.gtag("event", "greeting_order_started", { value: sum(), currency: "EUR" }); } catch (e) {} }
+    if (window.gtag) { try { window.gtag("event", "greeting_order_started"); } catch (e) {} }
     window.location.href = "mailto:" + cfg.email + "?subject=" + encodeURIComponent(cfg.subject + " - " + $("gr-name").value.trim()) +
       "&body=" + encodeURIComponent(body);
   });

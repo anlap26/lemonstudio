@@ -21,7 +21,7 @@ UI = dict(
     cta_facts=[
         "Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Die Details stehen auf der Bestellseite.",
         "Du kannst einen Kuchen, eine Karte, ein Geschenk im Bild, Konfetti, deinen eigenen Text im Bild und Expresslieferung in 24 Stunden dazubuchen.",
-        "Bezahlt wird im Voraus per Revolut; den Zahlungslink schicken wir, sobald die Bestellung bestätigt ist. Das Video kommt per E-Mail, meist innerhalb von 3 Tagen nach der Zahlung.",
+        "Wir bestätigen die Bestellung und schicken einen Revolut-Link. Das Video kommt per E-Mail, meist innerhalb von 3 Tagen.",
         "Damit es rechtzeitig zu Weihnachten da ist, bestelle bis zum 19. Dezember. Die Sprecherin ist auf Englisch, und du kannst deine Worte ins Bild setzen.",
     ],
     cta_sample="Pavas kostenlose Festtagsvideos ansehen",
@@ -109,7 +109,7 @@ PAGES["hub"] = dict(
         ("Wann schickt man die Grüße am besten?", "Zum Jahreswechsel gegen Mittag am 30. oder 31. Dezember, damit deine Nachricht nicht unter Hunderten um Mitternacht untergeht. Zu Weihnachten am Morgen des 25. oder am Vorabend. Zu Heiligabend gerne schon am 24. vormittags. Ein persönliches Video braucht Vorlauf: Damit es zu Weihnachten da ist, bestelle bis zum 19. Dezember."),
         ("Was, wenn mir nichts einfällt?", "Nimm einen Text von dieser Seite und hänge ein persönliches Detail an: einen konkreten Dank, eine Erinnerung oder einen Scherz. Ein Satz reicht. Setze den Namen an den Anfang, damit es nicht nach Massenversand klingt."),
         ("Darf ich die Texte von dieser Seite kopieren?", "Ja, kopiere, passe an und verschicke sie frei. Tippe einfach auf „Kopieren“ neben der jeweiligen Nachricht."),
-        ("Was ist ein Videogruß von einer Pfauenhenne?", "Ein kurzes, persönliches Video, in dem Pava im festlichen Look erscheint und eine englische Sprecherin deine Worte sagt. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Bezahlt wird im Voraus per Revolut, geliefert per E-Mail. Die Details stehen auf der Bestellseite."),
+        ("Was ist ein Videogruß von einer Pfauenhenne?", "Ein kurzes, persönliches Video, in dem Pava im festlichen Look erscheint und eine englische Sprecherin deine Worte sagt. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Geliefert per E-Mail. Die Details stehen auf der Bestellseite."),
     ],
     related=["gifts", "boss", "colleague", "mom", "daughter", "abroad"],
 )
@@ -161,7 +161,7 @@ PAGES["gifts"] = dict(
         ("Was kann ich schenken, wenn fast kein Budget da ist?", "Worte und Aufmerksamkeit. Nimm einen herzlichen Text, nimm eine Sprachnachricht auf oder schick eine digitale Karte. Ein Videogruß von Pava kann auch ein physisches Geschenk ersetzen. Eine Zeile mit einem persönlichen Detail bleibt oft länger im Gedächtnis als etwas Gekauftes."),
         ("Was schenke ich jemandem im Ausland?", "Ein digitales Geschenk oder eine Lieferung im jeweiligen Land: einen Videogruß, eine digitale Karte, eine Karte für einen Dienst, der dort funktioniert, oder Essen und Blumen über einen lokalen Dienst. Pakete zwischen manchen Ländern brauchen sehr lange oder kommen nicht an."),
         ("Bis wann muss ich das Video bestellen, damit es zu Weihnachten da ist?", "Bis zum 19. Dezember. Es kommt meist innerhalb von 3 Tagen nach der Zahlung, oder innerhalb von 24 Stunden nach bestätigter Zahlung, wenn du Express wählst."),
-        ("Wie bezahle ich einen Videogruß?", "Im Voraus per Revolut. Wenn du die Bestellung abgeschickt hast, bestätigen wir die Details und schicken einen Zahlungslink. Bezahle nicht, bevor du von uns gehört hast."),
+        ("Wie bezahle ich einen Videogruß?", "Wenn du die Bestellung abgeschickt hast, bestätigen wir die Details und schicken einen Revolut-Link."),
     ],
     related=["hub", "abroad", "mom", "boss", "colleague", "corporate"],
 )
@@ -217,7 +217,7 @@ PAGES["boss"] = dict(
         ("Wie locker darf ich sein, wenn wir uns duzen?", "Du darfst herzlicher und einfacher schreiben, bleib aber respektvoll. Ein warmer Absatz mit einem konkreten Dank wiegt mehr als ein langer, steifer Text."),
         ("Muss ich dem Chef etwas schenken?", "Nicht unbedingt. Oft reicht eine gute Karte oder ein gemeinsames Geschenk vom Team. Teure, persönliche Geschenke können beide Seiten in Verlegenheit bringen."),
         ("Wann schicke ich die Nachricht?", "In den Tagen vor den Feiertagen, vom 28. bis 30. Dezember, oder am Vormittag des 31. Vermeide Mitternacht an Silvester."),
-        ("Kann das ganze Team einen Videogruß für den Chef bestellen?", "Ja. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Damit es zu Weihnachten da ist, bestelle bis zum 19. Dezember. Bezahlt wird im Voraus per Revolut. Die Details stehen auf der Bestellseite."),
+        ("Kann das ganze Team einen Videogruß für den Chef bestellen?", "Ja. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Damit es zu Weihnachten da ist, bestelle bis zum 19. Dezember. Die Details stehen auf der Bestellseite."),
     ],
     related=["colleague", "corporate", "hub", "gifts", "mom", "abroad"],
 )
@@ -386,7 +386,7 @@ PAGES["daughter"] = dict(
         ("Was schreibe ich einer erwachsenen Tochter?", "Sag ihr, worauf du stolz bist und wofür du dankbar bist: „Du bist alles geworden, wovon ich geträumt habe.“ Hänge einfache Wünsche an: Gesundheit, Wärme, Zeit für sie."),
         ("Wie gratuliere ich einer Teenagerin, ohne dass sie die Augen verdreht?", "Halt es kurz und spar dir die Predigt. Sag, dass du stolz bist, dass du sie lieb hast und immer da bist. Ein Scherz, den nur ihr beide versteht, hilft."),
         ("Wie gratuliere ich, wenn sie im Ausland lebt?", "Ein Videoanruf, eine Sprachnachricht, ein Geschenk, das in ihrem Land geliefert wird, oder ein digitales Geschenk. Du kannst einen Videogruß von Pava bestellen: Er kommt per E-Mail, sie muss also nicht auf ein Paket warten."),
-        ("Kann ich einen Videogruß für meine Tochter bestellen?", "Ja. Du kannst einen Kuchen, eine Karte, ein Geschenk und Konfetti dazunehmen. Damit es zu Weihnachten da ist, bestelle bis zum 19. Dezember. Bezahlt wird im Voraus per Revolut. Die Details stehen auf der Bestellseite."),
+        ("Kann ich einen Videogruß für meine Tochter bestellen?", "Ja. Du kannst einen Kuchen, eine Karte, ein Geschenk und Konfetti dazunehmen. Damit es zu Weihnachten da ist, bestelle bis zum 19. Dezember. Die Details stehen auf der Bestellseite."),
     ],
     related=["mom", "abroad", "gifts", "hub", "colleague", "boss"],
 )
@@ -436,7 +436,7 @@ PAGES["abroad"] = dict(
         ("Was schenke ich jemandem im Ausland, wenn Pakete nicht ankommen?", "Ein digitales Geschenk: einen Videogruß, eine digitale Karte, eine Karte für einen Dienst in ihrem Land, Essen oder Blumen nach Hause in ihrer Stadt, ein E-Book oder ein Abo. Und einen Videoanruf am Festabend."),
         ("Wie schicke ich ein Geschenk von Russland nach Zypern?", "Die postalischen Bedingungen ändern sich, also frag die aktuellen Regeln bei der Post oder beim Transporteur. Werden Pakete nicht angenommen oder dauern sie zu lange, wähle ein Geschenk, das nicht reist: einen Videogruß, eine digitale Karte oder eine Bestellung bei einem lokalen Dienst auf Zypern."),
         ("Wie bekommt die Person das Video?", "Wir schicken dir per E-Mail einen Download-Link: eine MP4 im Hochformat fürs Handy und Messenger und eine im Querformat für den Laptop. Du kannst sie weiterleiten, sobald sie da ist."),
-        ("Bis wann muss ich bestellen?", "Damit es zu Weihnachten da ist, bis zum 19. Dezember. Bezahlt wird im Voraus per Revolut. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Die Details stehen auf der Bestellseite."),
+        ("Bis wann muss ich bestellen?", "Damit es zu Weihnachten da ist, bis zum 19. Dezember. Du kannst einen einzelnen Gruß oder ein Paket für ein Team oder ein Büro bestellen. Die Details stehen auf der Bestellseite."),
     ],
     related=["gifts", "mom", "daughter", "hub", "boss", "corporate"],
 )
@@ -492,7 +492,7 @@ PAGES["corporate"] = dict(
         ("Wann schicke ich betriebliche Grüße?", "An Kundinnen und Partner 3 bis 7 Tage vor den Feiertagen, vom 21. bis 28. Dezember. Ans Team am letzten Arbeitstag vor den Feiertagen oder am 30.–31. Dezember. Lass es nicht auf den letzten Abend ankommen."),
         ("Kann man Videogruße für das Unternehmen bestellen?", "Ja. Du kannst einen einzelnen Gruß, ein Paket für ein Team oder ein Paket für ein Büro bestellen. Brauchst du mehr als zehn, trag die Zahl ins Formular ein, wir melden uns. Die Details stehen auf der Bestellseite."),
         ("Kann der Firmenname im Video erscheinen?", "Ja, mit der Option „dein Text im Bild“: dein Name oder deine Botschaft erscheint als Schriftzug oder Banner."),
-        ("Wie bezahlt man eine betriebliche Bestellung?", "Im Voraus per Revolut. Wenn wir die Bestellung bestätigt haben, schicken wir dir einen Zahlungslink per E-Mail. Pava beginnt, sobald die Zahlung da ist."),
+        ("Wie bezahlt man eine betriebliche Bestellung?", "Wenn wir die Bestellung bestätigt haben, schicken wir dir einen Revolut-Link per E-Mail."),
     ],
     related=["boss", "colleague", "hub", "gifts", "abroad", "daughter"],
 )
