@@ -69,7 +69,7 @@ COPY = {
         "keywords": "christmas video greeting, personalised christmas video, christmas greeting from a peacock, peahen christmas video, personalized video message, corporate christmas greetings, office christmas video, funny christmas gift 2026, unique christmas greeting Cyprus, Pava the peahen",
         "og_alt": "Pava the peahen looking at the camera",
         "hero_alt": "Close-up of Pava the peahen with her crest of feathers, looking straight at the camera",
-        "nav": [("/feeding/", "Feeding"), ("/incubation/", "Incubation"), ("/guides/", "Guides"), ("/sanctuary/", "Sanctuary"), ("/about/", "About")],
+        "nav": [("/feeding/", "Feeding"), ("/incubation/", "Incubation"), ("/guides/", "Guides"), ("/sanctuary/", "Sanctuary"), ("/about/", "About"), ("/pava-christmas-holidays/", "Christmas")],
         "crumbs": [("/", "Home"), (None, "Christmas video greetings")],
         "eyebrow": "Christmas 2026 · Cyprus",
         "h1": "A Christmas video greeting from Pava the peahen",
@@ -175,7 +175,7 @@ COPY = {
         "keywords": "рождественское видеопоздравление, персональное видеопоздравление, видеопоздравление от павлина, поздравление с Рождеством видео, корпоративное поздравление с Рождеством, видеопоздравление для коллег, необычный подарок на Рождество 2026, Пава пава, видеопоздравление Кипр",
         "og_alt": "Пава смотрит в камеру",
         "hero_alt": "Крупный план павы Павы с хохолком из перьев, она смотрит прямо в камеру",
-        "nav": [("/feeding/", "Кормление"), ("/incubation/", "Инкубация"), ("/guides/", "Гайды"), ("/sanctuary/", "О приюте"), ("/about/", "О проекте")],
+        "nav": [("/feeding/", "Кормление"), ("/incubation/", "Инкубация"), ("/guides/", "Гайды"), ("/sanctuary/", "О приюте"), ("/about/", "О проекте"), ("/ru/rozhdestvo-i-novyj-god-s-pavoj/", "Christmas")],
         "crumbs": [("/", "Главная"), (None, "Рождественские видеопоздравления")],
         "eyebrow": "Рождество 2026 · Кипр",
         "h1": "Рождественское видеопоздравление от павы Павы",
@@ -331,7 +331,11 @@ def build(code):
     ]
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
 
-    nav = "\n".join(f'      <a href="{h}">{e(t)}</a>' for h, t in c["nav"])
+    def nav_item(h, t):
+        if t == "Christmas":
+            return f'      <a class="nav-xmas" href="{h}"><span class="nav-xmas-mark" aria-hidden="true">✦</span>{e(t)}</a>'
+        return f'      <a href="{h}">{e(t)}</a>'
+    nav = "\n".join(nav_item(h, t) for h, t in c["nav"])
     steps = "\n".join(
         f'<li><span class="gr-num" aria-hidden="true">{i}</span><h3>{e(t)}</h3><p>{e(p)}</p></li>'
         for i, (t, p) in enumerate(c["steps"], 1))

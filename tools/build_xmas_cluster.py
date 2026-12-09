@@ -27,6 +27,25 @@ MODS = {"ru": content_ru, "en": content_en, "de": content_de, "fr": content_fr, 
 e = lambda s: html.escape(s, quote=True)
 
 
+HOLIDAY_HREF = {
+    "en": "/pava-christmas-holidays/",
+    "ru": "/ru/rozhdestvo-i-novyj-god-s-pavoj/",
+    "es": "/es/navidad-y-reyes-con-pava/",
+    "pt": "/pt/feliz-natal-com-a-pava/",
+    "de": "/de/frohe-weihnachten-mit-pava/",
+    "fr": "/fr/joyeux-noel-avec-pava/",
+    "el": "/el/kala-christougenna-me-tin-pava/",
+}
+
+
+def xmas_header(header, lang):
+    """Point the shared Christmas nav item at this language's holiday page."""
+    href = HOLIDAY_HREF[lang]
+    if 'class="nav-xmas"' not in header:
+        return header
+    return re.sub(r'(<a class="nav-xmas" href=")[^"]+(")', rf"\1{href}\2", header, count=1)
+
+
 def path(lang, key):
     slug = MODS[lang].SLUG[key]
     return f"/{slug}/" if lang == "en" else f"/{lang}/{slug}/"
@@ -145,7 +164,7 @@ def strip_tags(s):
 def build(lang, key):
     m = MODS[lang]; u = m.UI; pg = m.PAGES[key]
     url = SITE + path(lang, key)
-    header = HEADER.get(lang, HEADER["en"])
+    header = xmas_header(HEADER.get(lang, HEADER["en"]), lang)
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{SITE}{path(l, key)}">' for l in CLUSTER_LANGS)
     alts += f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}{path("en", key)}">'
     langs_nav = " ".join(
