@@ -295,6 +295,15 @@ C["el"] = dict(
 )
 
 e = lambda s: html.escape(s, quote=True)
+
+
+def xmas_header(header, code):
+    """Point the shared Christmas nav item at this language's holiday page."""
+    href = PATHS[code]
+    if 'class="nav-xmas"' not in header:
+        return header
+    return re.sub(r'(<a class="nav-xmas" href=")[^"]+(")', rf"\1{href}\2", header, count=1)
+
 order_page = (ROOT / "pava-christmas-greetings/index.html").read_text(encoding="utf-8")
 ru_order_page = (ROOT / RU_ORDER.strip("/") / "index.html").read_text(encoding="utf-8")
 HEAD_TRACK = with_adsense("\n".join(l for l in order_page.splitlines() if "gtag('consent','default'" in l or 'src="/js/ga.js"' in l))
@@ -352,7 +361,7 @@ def build(code):
     faq = "\n".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in c["faq"])
     related = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in c["related"])
     langs = " ".join(f'<a href="{p}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>' for l, p in PATHS.items() if l != code)
-    header = HEADER_RU if code == "ru" else HEADER_EN
+    header = xmas_header(HEADER_RU if code == "ru" else HEADER_EN, code)
     page = f"""<!doctype html>
 <html lang="{code}">
 <head>
