@@ -304,7 +304,7 @@ def peach_page():
 
 
 # ---------------------------------------------------------------- 2. Orpington colors (en)
-SRC_LC = ("Orpington chicken (The Livestock Conservancy)", "https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/orpington-chicken/")
+SRC_LC = ("Orpington chicken (The Livestock Conservancy)", "https://livestockconservancy.org/about-us/conservation-successes/orpington-chicken/")
 SRC_UOC = ("Orpingtons in America, APA and UK breed standards (United Orpington Club)", "https://unitedorpington.com/breed-standard")
 SRC_OC = ("Orpington breed standard, colours and weights (The Orpington Club, UK; archived)", "https://web.archive.org/web/20130320054306/http:/www.theorpingtonclub.co.uk/standards")
 

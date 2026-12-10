@@ -346,7 +346,7 @@ NEW_SOURCES5 = {
     "efsa_lectins": ("Risks for human health related to the presence of plant lectins in food (EFSA)",
                      "https://www.efsa.europa.eu/en/plain-language-summary/risks-human-health-related-presence-plant-lectins-food"),
     "fsai_lectins": ("Precautionary advice on uncooked or raw bean consumption (Food Safety Authority of Ireland)",
-                     "https://www.fsai.ie/News-and-Alerts/Latest-News/FSAI-provides-precautionary-advice-on-uncooked-or"),
+                     "https://www.fsai.ie/news-and-alerts/latest-news/fsai-provides-precautionary-advice-on-uncooked-or"),
     "brainres_ctrpv1": ("Reduction of extracellular sodium evokes nociceptive behaviors in the chicken via activation of TRPV1 (Brain Research, 2020)",
                         "https://www.sciencedirect.com/science/article/abs/pii/S0006899320304108"),
     "scirep_trpv1": ("A single TRPV1 amino acid controls species sensitivity to capsaicin (Scientific Reports, 2020)",
