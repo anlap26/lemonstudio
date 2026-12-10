@@ -43,6 +43,67 @@ UPDATED = {
 }
 MODIFIED = None
 
+# SEO title/description overrides for food pages, keyed by (lang, food slug).
+# 2026-12-10: rewritten titles for DE/FR pages that ranked at positions 3-10 with almost no clicks (GB-114).
+SEO_OVERRIDES = {
+    ('de', 'pineapple'): {
+        "title": "Dürfen Hühner Ananas essen? Ja, in kleinen Mengen – Tipps",
+        "desc": "Dürfen Hühner Ananas essen? Ja, in kleinen Mengen: reifes Fruchtfleisch in kleinen Stücken, Schale und Strunk weglassen. Menge, Zubereitung und Risiken.",
+    },
+    ('de', 'pomegranate'): {
+        "title": "Dürfen Hühner Granatapfel essen? Ja – Kerne sind beliebt",
+        "desc": "Dürfen Hühner Granatapfel essen? Ja. Die roten Kerne sind ein sicheres Leckerli: ein Löffel pro Tier oder ein halber Granatapfel für eine kleine Gruppe.",
+    },
+    ('de', 'cauliflower'): {
+        "title": "Dürfen Hühner Blumenkohl fressen? Ja, roh oder gekocht",
+        "desc": "Dürfen Hühner Blumenkohl fressen? Ja, roh oder gekocht: Röschen, Strunk und Blätter in kleinen Mengen. Wie viel, wie oft und worauf Sie achten sollten.",
+    },
+    ('de', 'mandarins'): {
+        "title": "Dürfen Hühner Mandarinen essen? Ja, 1–2 Spalten pro Tier",
+        "desc": "Dürfen Hühner Mandarinen und Clementinen essen? Ja, ein bis zwei Spalten Fruchtfleisch pro Tier, höchstens ein paar Mal pro Woche. Die Schale weglassen.",
+    },
+    ('de', 'kiwi'): {
+        "title": "Dürfen Hühner Kiwi fressen? Ja, ein paar kleine Stücke",
+        "desc": "Dürfen Hühner Kiwi fressen? Ja, ein wenig: ein paar kleine Stücke reifes Fruchtfleisch pro Tier, zwei- bis dreimal pro Woche. Die pelzige Schale weglassen.",
+    },
+    ('de', 'peanuts'): {
+        "title": "Dürfen Hühner Erdnüsse fressen? Ja, ungesalzen, ohne Schimmel",
+        "desc": "Dürfen Hühner Erdnüsse fressen? Ja, 1–2 geschälte, ungesalzene Erdnüsse pro Tier, 1–2 Mal pro Woche. Nur frische, denn Schimmel kann Aflatoxin enthalten.",
+    },
+    ('de', 'broccoli'): {
+        "title": "Brokkoli für Hühner: Ja, sicher – roh oder gekocht",
+        "desc": "Brokkoli für Hühner: Ja, Brokkoli ist ein sicheres Gemüse, roh oder gekocht. Röschen, Blätter oder Strunk, ein paar Röschen pro Tier als Leckerli.",
+    },
+    ('de', 'spinach'): {
+        "title": "Dürfen Hühner Spinat fressen? Ja, in Maßen, mit anderem Grün",
+        "desc": "Dürfen Hühner Spinat fressen? Ja, in Maßen: ein paar Blätter pro Tier, gemischt mit anderem Grünzeug. Warum zu viel Spinat die Legeleistung senken kann.",
+    },
+    ('de', 'celery'): {
+        "title": "Sellerie für Hühner: Ja, sicher – aber kurz hacken",
+        "desc": "Sellerie für Hühner: Ja, Stangensellerie ist sicher, aber wasserreich. Stangen und Blätter kurz hacken und nur ein paar Stücke pro Tier geben.",
+    },
+    ('de', 'mushrooms'): {
+        "title": "Dürfen Hühner Champignons essen? Wildpilze: niemals",
+        "desc": "Dürfen Hühner Champignons oder Pilze essen? Keine Wildpilze: Manche sind giftig. Zuchtchampignons aus dem Laden sind kein bekanntes Gift, aber unnötig.",
+    },
+    ('de', 'mango'): {
+        "title": "Dürfen Hühner Mango essen? Ja, in kleinen Mengen – ohne Kern",
+        "desc": "Dürfen Hühner Mango essen? Ja, in kleinen Mengen: reifes Fruchtfleisch in kleinen Stücken, den großen Kern entfernen. Getrocknete Mango lieber weglassen.",
+    },
+    ('fr', 'pineapple'): {
+        "title": "Ananas pour les poules : oui, en petite quantité – conseils",
+        "desc": "Ananas pour les poules : oui, en petite quantité. Proposez de petits morceaux de chair mûre et laissez de côté la peau piquante et le cœur ligneux.",
+    },
+    ('fr', 'oatmeal'): {
+        "title": "Flocons d’avoine pour les poules : oui, nature, crus ou cuits",
+        "desc": "Flocons d’avoine pour les poules : oui, des flocons nature, crus ou cuits à l’eau. Une ou deux cuillerées par poule, sans sucre, lait ni sel ajoutés.",
+    },
+    ('fr', 'broccoli'): {
+        "title": "Brocoli pour les poules : oui, cru ou cuit, en petite quantité",
+        "desc": "Brocoli pour les poules : oui, le brocoli est un légume sans danger, cru ou cuit. Fleurettes, feuilles ou tige hachée, quelques fleurettes par poule.",
+    },
+}
+
 RELATED_H = {
     "en": "Related guides",
     "ru": "Читайте также",
@@ -448,11 +509,19 @@ def build_food(lang, f, idx):
     h1 = q_text(lang, slug)
     title_plain = with_suffix(h1, ui)
     desc = fit_desc(h1, v["summary"])
+    seo = SEO_OVERRIDES.get((lang, slug))
+    if seo:
+        title_plain = seo["title"]
+        desc = seo["desc"]
     kws = food_keywords(lang, slug)
     hub_u = SITE + hub_path(lang)
     crumbs = [(ui["home"], SITE + "/"), (ui["hub"]["name"], hub_u), (title_name(lang, slug), None)]
     cite = f["src"] + [k for k in ALWAYS_SOURCES if k not in f["src"]]
     graph = graph_for(lang, path, img_slug, title_plain, desc, h1, v["faq"], crumbs, kws, cite)
+    if seo:
+        for n in graph:
+            if n.get("@type") == "Article":
+                n["headline"] = title_plain
     rel_slugs = pick_food_related(f, n=len(FOODS))
     if lang == "ru":
         rel_slugs = [r for r in rel_slugs if r in RU_SLUGS][:6]
