@@ -24,8 +24,13 @@ from food_data_new import NEW_FOODS  # noqa: E402
 from food_data_batch3 import NEW_FOODS3  # noqa: E402
 from food_data_batch4 import NEW_FOODS4  # noqa: E402
 from food_data_batch5 import NEW_FOODS5, NEW_SOURCES5, EXTRA_REL5  # noqa: E402
+from food_data_batch6 import NEW_FOODS6, NEW_SOURCES6, EXTRA_REL6, SEO6  # noqa: E402
 
 SOURCES.update(NEW_SOURCES5)
+SOURCES.update(NEW_SOURCES6)
+for _k, _v in EXTRA_REL6.items():
+    EXTRA_REL5.setdefault(_k, [])
+    EXTRA_REL5[_k] = EXTRA_REL5[_k] + [x for x in _v if x not in EXTRA_REL5[_k]]
 
 SITE = "https://lemonstudiocy.com"
 DATE = "2026-12-04"
@@ -102,7 +107,18 @@ SEO_OVERRIDES = {
         "title": "Brocoli pour les poules : oui, cru ou cuit, en petite quantité",
         "desc": "Brocoli pour les poules : oui, le brocoli est un légume sans danger, cru ou cuit. Fleurettes, feuilles ou tige hachée, quelques fleurettes par poule.",
     },
+    ('fr', 'celery'): {
+        "title": "Céleri pour les poules : oui, coupé court et en petite quantité",
+        "desc": "Céleri pour les poules : oui, c’est un légume sans danger, fait presque uniquement d’eau. Coupez-le court. Quantité, préparation, risques et sources.",
+    },
+    ('fr', 'sweet-potatoes'): {
+        "title": "Patate douce pour les poules : oui, cuite et nature",
+        "desc": "Patate douce pour les poules : oui, cuite et nature. Écartez la peau et les parties vertes ou germées. Quantité, préparation, risques et sources.",
+    },
 }
+
+for (_l, _s), (_t, _d) in SEO6.items():
+    SEO_OVERRIDES[(_l, _s)] = {"title": _t, "desc": _d}
 
 RELATED_H = {
     "en": "Related guides",
@@ -129,7 +145,7 @@ def pick_food_related(f, n=6):
     others.sort(key=score, reverse=True)
     return (preferred + [x["slug"] for x in others])[:n]
 
-FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3 + NEW_FOODS4 + NEW_FOODS5
+FOODS = FOODS_A + NEW_FOODS + NEW_FOODS3 + NEW_FOODS4 + NEW_FOODS5 + NEW_FOODS6
 TEMPLATE = ROOT / "guides" / "can-birds-eat-eggshells" / "index.html"
 PHOTOS = ["peachick-bowl", "peachick-bowl-2", "hens-blanket", "pava-peahen", "pava-closeup",
           "rooster-swing", "young-bird-floor", "peafowl-train", "first-flight", "peafowl-train-2"]

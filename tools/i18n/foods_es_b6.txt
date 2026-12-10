@@ -1,0 +1,114 @@
+## beets
+name: Remolacha
+obj: remolacha
+lab: Sí, en pequeñas cantidades
+summary: Sí. La remolacha cruda o cocida y sus hojas son seguras como premio. Es rica en oxalatos, así que en porciones pequeñas.
+answer: Sí. Las gallinas y los pavos reales pueden comer remolacha: la raíz cruda o cocida, y también las hojas y los tallos. La guía de alimentación de Purina incluye la remolacha entre las verduras que disfrutan las aves de corral. La remolacha es rica en oxalatos, que fijan el calcio, así que ofrezca unos pocos trozos pequeños u hojas en lugar de un montón y mantenga el alimento completo en primer lugar. La remolacha también puede teñir las heces de rosa o rojo; es el pigmento y no sangre.
+amount: Gallinas: uno o dos cubitos pequeños de raíz o una cucharadita de remolacha rallada por ave, o una o dos hojas, unas pocas veces por semana como máximo.
+amount: Pavos reales: unos cubitos pequeños o una hoja por ave, de la misma forma. El premio sigue siendo pequeño aunque el ave sea grande.
+amount: Todos los premios juntos no pasan de un 10 % aproximado de la comida del día, y el alimento completo va primero.
+prep: Cepille las remolachas para quitar la tierra y recorte las partes blandas o con moho.
+prep: Ralle la raíz cruda o córtela en cubitos, o hiérvala hasta que esté blanda. Sírvala sola, sin sal, mantequilla, vinagre ni azúcar.
+prep: Corte las hojas y los tallos en tiras cortas para que ningún ave se trague un trozo largo.
+prep: Retire las sobras el mismo día, sobre todo con calor.
+risks: La remolacha, raíz y hojas, es rica en oxalatos. Una revisión del Asia Pacific Journal of Clinical Nutrition cita la remolacha, las espinacas y el ruibarbo entre los alimentos cuyos oxalatos fijan el calcio y lo dejan inutilizable, y las gallinas ponedoras necesitan calcio para la cáscara. Unos pocos trozos no son un problema, pero un montón diario de hojas de remolacha sí. La remolacha en vinagre y en conserva queda descartada: la salmuera añade sal y vinagre, y el Merck Veterinary Manual describe la intoxicación por sal en aves de corral. La remolacha con moho o podrida contiene micotoxinas, que el Merck Veterinary Manual enumera como causa de enfermedad en aves de corral.
+q: ¿Pueden las gallinas comer hojas de remolacha?
+a: Sí, unas pocas hojas y tallos picados como premio. Las hojas son ricas en oxalatos, así que no deben ser un relleno diario.
+q: ¿Pueden las gallinas comer remolacha cocida?
+a: Sí. Cuézala o áselas sola, déjela enfriar y córtela pequeña. Sin sal, mantequilla, vinagre ni azúcar.
+q: ¿Pueden los pavos reales comer remolacha?
+a: Sí, unos trozos pequeños de raíz o una hoja como premio, además de un alimento completo para aves de caza o pavos.
+q: ¿La remolacha tiñe de rojo las heces de las gallinas?
+a: Puede teñirlas de rosa o rojo por el pigmento. No es sangre. Si el color persiste cuando deja de dar remolacha, o el ave parece enferma, llame a un veterinario.
+q: ¿Pueden las gallinas comer remolacha en vinagre?
+a: No. La remolacha en vinagre y la de conserva llevan sal, vinagre y a menudo azúcar o especias.
+## parsley
+name: Perejil
+obj: perejil
+lab: Sí
+summary: Sí. El perejil fresco, hojas y tallos, es una hierba segura como premio. Use perejil comprado o cultivado, no parecidos silvestres.
+answer: Sí. Las gallinas y los pavos reales pueden comer perejil fresco, hojas y tallos. La guía de alimentación de Purina incluye el perejil entre las hierbas que disfrutan las aves de corral. Pique un puñado pequeño y espárzalo después del alimento completo. Use perejil de su huerto o de la tienda: algunas plantas silvestres de la familia de la zanahoria se parecen al perejil y son venenosas.
+amount: Gallinas: unas ramitas para un grupo pequeño, o un puñado picado para diez aves, unas pocas veces por semana.
+amount: Pavos reales: igual, esparcido para que también lleguen a las aves tímidas. Las verduras son un premio, no el alimento principal.
+amount: Todos los premios juntos no pasan de un 10 % aproximado de la comida del día, y el alimento completo va primero.
+prep: Lave el perejil para quitar la tierra y cualquier tratamiento del huerto.
+prep: Píquelo grueso o cuelgue un manojo entero en el corral para que las aves lo picoteen.
+prep: Use ramitas frescas y verdes. Tire lo que esté viscoso, amarillo o con moho.
+prep: Use solo perejil del que esté seguro. No recoja nunca plantas silvestres que no sepa identificar con certeza.
+risks: El perejil tiene poco riesgo. Los servicios de extensión señalan que demasiadas verduras y sobras pueden bajar la puesta porque desplazan al alimento completo, así que mantenga un puñado y no una comida. El peligro práctico es un error de identificación: plantas silvestres de la familia de la zanahoria que se parecen al perejil, como la cicuta, son venenosas. Lave los restos de tratamientos y retire las hojas mustias y viscosas, que son comida estropeada. No hemos encontrado ninguna fuente avícola que demuestre que el perejil aumente la puesta o elimine los parásitos, por eso no lo afirmamos.
+q: ¿Pueden las gallinas comer tallos de perejil?
+a: Sí. Los tallos están bien. Córtelos cortos para que se traguen con facilidad.
+q: ¿Pueden las gallinas comer perejil seco?
+a: Sí, el perejil seco es seguro, pero el fresco es mejor premio porque lleva más agua y a las aves les gusta picotearlo.
+q: ¿Pueden los pavos reales comer perejil?
+a: Sí, como verdura picada además de un alimento completo para aves de caza o pavos.
+q: ¿El perejil hace que las gallinas pongan más huevos?
+a: No hemos encontrado ninguna fuente avícola que lo demuestre. Los huevos dependen de un pienso completo para ponedoras, la luz del día, el calcio y la salud del ave. El perejil es un extra agradable, no un estimulante de la puesta.
+## leeks
+name: Puerro
+obj: puerro
+lab: No dar
+summary: No dar. El puerro es de la familia de la cebolla y el ajo, que puede dañar los glóbulos rojos y alterar el sabor de los huevos.
+answer: No. No dé puerro a las gallinas ni a los pavos reales. El puerro pertenece a la misma familia, los Allium, que la cebolla y el ajo. El Merck Veterinary Manual incluye el puerro entre las plantas Allium cuyos compuestos azufrados dañan los glóbulos rojos y causan anemia, y los servicios de extensión advierten de que las sobras de sabor fuerte, como la cebolla, pueden dar sabor a los huevos. El ajo y la cebolla son los más asociados a intoxicaciones, pero no hemos encontrado ninguna cantidad segura de puerro para aves de corral, así que la respuesta prudente es omitirlo.
+amount: Gallinas: ninguna. Un picotazo pequeño a una hoja difícilmente causará problemas, pero no hay motivo para ofrecer puerro.
+amount: Pavos reales: ninguna. No hemos encontrado ningún estudio en pavos reales, así que se aplica la respuesta prudente.
+amount: Los platos cocinados con puerro también cuentan: sopas, quiches y salsas.
+prep: Mantenga las hojas verdes, raíces y recortes de puerro fuera del corral y no los eche a un compost al que lleguen las aves.
+prep: Tírelos a la basura. Cocinar y picar no hace seguras a las plantas Allium.
+prep: Si las aves asaltan el huerto, valle el bancal de puerros.
+prep: Si un ave comió mucha cantidad, vigile durante los días siguientes si tiene la cresta pálida, debilidad o respiración rápida y difícil, y llame a un veterinario.
+risks: El Merck Veterinary Manual indica que las plantas Allium incluyen el ajo, la cebolla, el cebollino y el puerro, aunque el ajo y la cebolla son los más asociados a intoxicaciones. Oxidantes con azufre dañan los glóbulos rojos, y los signos de anemia como debilidad y palidez suelen aparecer unos días después de comer una gran cantidad. No hemos encontrado ningún estudio que dé una dosis para el puerro en aves de corral, así que no damos ninguna cifra segura. El sabor es el segundo problema para quien come los huevos: los servicios de extensión recomiendan no dar a las ponedoras sobras de sabor fuerte como la cebolla.
+q: ¿Pueden las gallinas comer puerro?
+a: Lo desaconsejamos. El puerro es una planta Allium como la cebolla y el ajo y puede dañar los glóbulos rojos en grandes cantidades.
+q: ¿Pueden las gallinas comer la parte verde del puerro?
+a: Evítela. Todas las partes de las plantas Allium contienen los mismos compuestos azufrados.
+q: ¿Pueden las gallinas comer puerro cocido?
+a: No. Cocinar no elimina los compuestos, y los platos cocinados con puerro suelen llevar también sal y grasa.
+q: ¿Pueden los pavos reales comer puerro?
+a: No. No se han estudiado en pavos reales, así que es mejor evitarlo.
+q: Mis gallinas han comido un poco de puerro. ¿Qué hago?
+a: Un bocado pequeño difícilmente causará problemas. Retire el resto. Si fue una cantidad mayor, vigile en los días siguientes si hay crestas pálidas, debilidad o respiración difícil, y llame a un veterinario si ve alguno de estos signos.
+## olives
+name: Aceitunas
+obj: aceitunas
+lab: Solo un poco
+summary: Solo un poco. Una aceituna natural, enjuagada y sin hueso, es un premio ocasional, pero las aceitunas en salmuera o aliñadas son saladas.
+answer: Solo un poco, y no a menudo. No hemos encontrado ninguna fuente avícola que enumere las aceitunas en sí como tóxicas, pero las de frasco o lata están en salmuera, y la comida muy salada es un riesgo para las aves de corral. Ofrezca como mucho un trozo enjuagado y sin hueso por ave como premio ocasional, y evite las aceitunas aliñadas, rellenas o con sabores, que pueden llevar ajo, guindilla o queso.
+amount: Gallinas: media aceituna, sin hueso y picada, por ave, de vez en cuando.
+amount: Pavos reales: una aceituna sin hueso como máximo por ave. Un ave más grande no necesita más sal.
+amount: Todos los premios juntos no pasan de un 10 % aproximado de la comida del día, y el alimento completo va primero.
+prep: Elija aceitunas naturales, sin relleno, aceite, hierbas, ajo ni guindilla.
+prep: Enjuáguelas bien con agua limpia. Así se quita la salmuera de la superficie pero no toda la sal, así que mantenga la cantidad pequeña.
+prep: Quite el hueso y corte la aceituna en trozos pequeños. Los huesos son duros y un riesgo de atragantamiento.
+prep: Retire las sobras el mismo día y deje siempre agua fresca disponible.
+risks: El riesgo es la sal. El Merck Veterinary Manual describe la intoxicación por sal en aves de corral por exceso de sal o falta de agua, y los servicios de extensión desaconsejan dar a las aves sobras muy saladas. Las aceitunas en salmuera, en lata o aliñadas son saladas, y los aliños pueden llevar ajo o cebolla, tóxicos para las aves de corral. El hueso es un riesgo de atragantamiento y obstrucción. El aceite de oliva es grasa pura, no aporta nada que el alimento completo no dé ya y no hace falta.
+q: ¿Pueden las gallinas comer aceite de oliva?
+a: Una cantidad mínima no se conoce como tóxica, pero es grasa pura y no aporta beneficio. Nosotros lo omitiríamos.
+q: ¿Pueden las gallinas comer huesos de aceituna?
+a: No. El hueso es duro y un riesgo de atragantamiento. Quítelo y corte la aceituna en trozos pequeños.
+q: ¿Pueden las gallinas comer aceitunas negras o verdes?
+a: Ambas suelen estar curadas en salmuera, así que vale la misma regla: enjuagar, deshuesar y dar solo un poco, rara vez.
+q: ¿Pueden los pavos reales comer aceitunas?
+a: Un trozo enjuagado y sin hueso de vez en cuando es lo máximo que daríamos. Las guías sobre pavos reales ponen primero un alimento completo para aves de caza o pavos.
+## eggplant
+name: Berenjena
+obj: berenjena
+lab: Madura, un poco
+summary: Un poco. La pulpa madura de la berenjena, cocida o en trocitos crudos, es un premio ocasional. Las hojas, tallos y partes verdes, no.
+answer: Un poco. La pulpa madura de una berenjena morada, cocida o en trocitos crudos, es un premio ocasional para gallinas y pavos reales. La berenjena es una solanácea del mismo género (Solanum) que la patata y el tomate. Las páginas de la Universidad Cornell sobre plantas tóxicas describen glicoalcaloides de tipo solanina en las plantas Solanum, sobre todo en las partes verdes, así que mantenga las hojas, tallos, flores y la propia planta lejos de las aves. No hemos encontrado ningún estudio avícola sobre la berenjena y aplicamos la misma cautela que con el tomate.
+amount: Gallinas: unos trocitos de pulpa madura por ave, una o dos veces por semana como máximo.
+amount: Pavos reales: unos trozos por ave, de la misma forma.
+amount: Todos los premios juntos no pasan de un 10 % aproximado de la comida del día, y el alimento completo va primero.
+prep: Elija una berenjena madura, brillante y firme. Tire las partes verdes, amargas o podridas.
+prep: Corte el pedúnculo con el cáliz verde y ofrezca solo la pulpa.
+prep: Cuézala sola o dé trocitos crudos. Sin sal, aceite, ajo, cebolla ni salsa: la musaka, la parmigiana y las rodajas fritas quedan descartadas.
+prep: Retire las sobras el mismo día.
+risks: La berenjena es una planta del género Solanum, y las páginas de la Universidad Cornell sobre plantas tóxicas explican que glicoalcaloides como la solanina se encuentran en la familia Solanum, concentrados en tallos, hojas y partes verdes o inmaduras, y que la cocción no los destruye. Las aves con acceso al huerto pueden picotear las plantas de berenjena, así que vállelas. Los platos de berenjena suelen prepararse con sal, aceite, ajo y cebolla, que no son adecuados para las aves; el Merck Veterinary Manual describe la intoxicación por cebolla y ajo y la intoxicación por sal.
+q: ¿Pueden las gallinas comer berenjena cruda?
+a: Trocitos de pulpa madura son un premio ocasional. La pulpa cocida es más fácil de picotear. No dé las hojas, tallos, flores ni partes verdes.
+q: ¿Pueden las gallinas comer hojas de berenjena?
+a: No. Las hojas y otras partes verdes de las solanáceas contienen más glicoalcaloides.
+q: ¿Pueden las gallinas comer la piel de la berenjena?
+a: La piel morada madura suele comerse con la pulpa. Lávela antes.
+q: ¿Pueden los pavos reales comer berenjena?
+a: Unos trozos de pulpa madura como premio ocasional, además de un alimento completo para aves de caza o pavos.

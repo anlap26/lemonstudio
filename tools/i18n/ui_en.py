@@ -76,7 +76,7 @@ UI = dict(
                  "Never feed salty or moldy food to ducks and geese, and treat every toxic food on this list as toxic for them too."),
         h_all="All the food pages", h_more="More from the yard",
         more=[("/feeding/", "Food checker: type any food"), ("/guides/foods-toxic-to-birds/", "Foods toxic to birds"),
-              ("/guides/can-birds-eat-eggshells/", "Can birds eat eggshells?"), ("/guides/bird-molting/", "Helping a molting bird")],
+              ("/guides/can-birds-eat-eggshells/", "Can birds eat eggshells?"), ("/guides/bird-molting/", "Helping a molting bird"), ("/peafowl/what-do-baby-peacocks-eat/", "What do baby peacocks eat?")],
         faq=[
             ("What can chickens and peacocks eat?",
              "Both do best on a complete feed (layer or grower feed for chickens, turkey or game-bird feed for peafowl), with grains, chopped greens, vegetables, fruit and insects as extras. Treats should stay at about 10% of the diet."),

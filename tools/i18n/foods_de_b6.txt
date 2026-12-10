@@ -1,0 +1,114 @@
+## beets
+name: Rote Beete
+obj: Rote Beete
+lab: Ja, in kleinen Mengen
+summary: Ja. Rohe oder gekochte Rote Beete und ihre Blätter sind als Leckerli unbedenklich. Sie enthält viel Oxalat, daher nur kleine Portionen.
+answer: Ja. Hühner und Pfauen dürfen Rote Beete fressen: die Knolle roh oder gekocht sowie Blätter und Stiele. Die Fütterungsratgeber von Purina nennen Rote Beete unter den Gemüsen, die Hühner gern fressen. Rote Beete enthält viel Oxalat, das Kalzium bindet. Geben Sie deshalb ein paar kleine Stücke oder Blätter statt eines Haufens und halten Sie das Alleinfutter an erster Stelle. Rote Beete kann den Kot rosa bis rot färben; das ist der Farbstoff und kein Blut.
+amount: Hühner: ein bis zwei kleine Würfel Knolle oder ein Teelöffel geriebene Rote Beete pro Tier, oder ein bis zwei Blätter, höchstens ein paar Mal pro Woche.
+amount: Pfauen: ein paar kleine Würfel oder ein Blatt pro Tier, genauso. Das Leckerli bleibt auch bei einem großen Vogel klein.
+amount: Alle Leckerlis zusammen machen höchstens etwa 10 % der Tagesration aus, und das Alleinfutter kommt zuerst.
+prep: Schrubben Sie die Knollen, um Erde zu entfernen, und schneiden Sie weiche oder schimmelige Stellen weg.
+prep: Reiben Sie die rohe Knolle oder schneiden Sie sie in kleine Würfel, oder kochen Sie sie weich. Geben Sie sie pur, ohne Salz, Butter, Essig oder Zucker.
+prep: Schneiden Sie Blätter und Stiele in kurze Streifen, damit kein Vogel ein langes Stück verschluckt.
+prep: Räumen Sie Reste noch am selben Tag weg, besonders bei warmem Wetter.
+risks: Rote Beete, Knolle wie Blätter, ist reich an Oxalat. Eine Übersicht im Asia Pacific Journal of Clinical Nutrition nennt Rote Beete, Spinat und Rhabarber unter den Lebensmitteln, deren Oxalat Kalzium bindet und unverfügbar macht, und Legehennen brauchen Kalzium für die Eierschalen. Ein paar Stücke sind kein Problem, ein täglicher Berg Rübenblätter schon. Eingelegte Rote Beete und Konserven sind tabu: Die Lake enthält Salz und Essig, und das Merck Veterinary Manual beschreibt Salzvergiftung bei Geflügel. Verschimmelte oder faule Rote Beete enthält Schimmelpilzgifte, die das Merck Veterinary Manual als Ursache von Erkrankungen bei Geflügel aufführt.
+q: Dürfen Hühner Rote-Beete-Blätter fressen?
+a: Ja, ein paar gehackte Blätter und Stiele als Leckerli. Die Blätter enthalten viel Oxalat und sollten daher kein tägliches Füllfutter sein.
+q: Dürfen Hühner gekochte Rote Beete fressen?
+a: Ja. Kochen oder backen Sie sie pur, lassen Sie sie abkühlen und schneiden Sie sie klein. Kein Salz, keine Butter, kein Essig, kein Zucker.
+q: Dürfen Pfauen Rote Beete fressen?
+a: Ja, ein paar kleine Stücke Knolle oder ein Blatt als Leckerli zusätzlich zu einem Alleinfutter für Wildgeflügel oder Puten.
+q: Färbt Rote Beete den Hühnerkot rot?
+a: Sie kann den Kot wegen des Farbstoffs rosa oder rot färben. Das ist kein Blut. Bleibt die Farbe, nachdem Sie die Rote Beete weggelassen haben, oder wirkt das Tier krank, rufen Sie einen Tierarzt.
+q: Dürfen Hühner eingelegte Rote Beete fressen?
+a: Nein. Eingelegte Rote Beete und Konserven enthalten Salz, Essig und oft Zucker oder Gewürze.
+## parsley
+name: Petersilie
+obj: Petersilie
+lab: Ja
+summary: Ja. Frische Petersilie, Blätter und Stiele, ist ein unbedenkliches Kräuter-Leckerli. Verwenden Sie gekaufte oder selbst gezogene Petersilie, keine wilden Doppelgänger.
+answer: Ja. Hühner und Pfauen dürfen frische Petersilie fressen, Blätter und Stiele. Die Fütterungsratgeber von Purina nennen Petersilie unter den Kräutern, die Hühner gern fressen. Hacken Sie eine kleine Handvoll und streuen Sie sie nach dem Alleinfutter aus. Nehmen Sie Petersilie aus dem eigenen Garten oder aus dem Laden, denn manche Wildpflanzen aus der Familie der Doldenblütler sehen aus wie Petersilie und sind giftig.
+amount: Hühner: ein paar Zweige für eine kleine Gruppe oder eine gehackte Handvoll für zehn Tiere, ein paar Mal pro Woche.
+amount: Pfauen: genauso, so verstreut, dass auch die scheuen Vögel etwas abbekommen. Grünzeug ist ein Leckerli und nicht das Hauptfutter.
+amount: Alle Leckerlis zusammen machen höchstens etwa 10 % der Tagesration aus, und das Alleinfutter kommt zuerst.
+prep: Waschen Sie die Petersilie, um Erde und eventuelle Spritzmittel zu entfernen.
+prep: Hacken Sie sie grob oder hängen Sie ein ganzes Bund in den Auslauf, damit die Vögel daran picken können.
+prep: Verwenden Sie frische, grüne Zweige. Werfen Sie alles weg, was schleimig, gelb oder verschimmelt ist.
+prep: Nehmen Sie nur Petersilie, bei der Sie sicher sind. Sammeln Sie nie wilde Pflanzen, die Sie nicht sicher bestimmen können.
+risks: Petersilie ist risikoarm. Beratungsdienste (Extension) weisen darauf hin, dass zu viel Grünzeug und zu viele Reste die Legeleistung senken können, weil sie das Alleinfutter verdrängen. Halten Sie es also bei einer Handvoll und nicht bei einer Mahlzeit. Die praktische Gefahr ist eine Verwechslung: Wildpflanzen aus der Familie der Doldenblütler, die Petersilie ähneln, etwa der Schierling, sind giftig. Waschen Sie Spritzmittel ab und entfernen Sie welke, schleimige Blätter, denn das ist verdorbenes Futter. Wir haben keine Geflügelquelle gefunden, die belegt, dass Petersilie die Legeleistung steigert oder Würmer vertreibt, deshalb behaupten wir das nicht.
+q: Dürfen Hühner Petersilienstiele fressen?
+a: Ja. Die Stiele sind in Ordnung. Schneiden Sie sie kurz, damit sie leicht zu schlucken sind.
+q: Dürfen Hühner getrocknete Petersilie fressen?
+a: Ja, getrocknete Petersilie ist unbedenklich, aber frisch ist das bessere Leckerli, weil sie mehr Wasser enthält und die Vögel gern daran picken.
+q: Dürfen Pfauen Petersilie fressen?
+a: Ja, als gehacktes Grünzeug zusätzlich zu einem Alleinfutter für Wildgeflügel oder Puten.
+q: Legen Hühner mit Petersilie mehr Eier?
+a: Wir haben keine Geflügelquelle gefunden, die das belegt. Die Eier hängen von einem vollwertigen Legehennenfutter, Tageslicht, Kalzium und der Gesundheit des Tieres ab. Petersilie ist ein angenehmes Extra, kein Legebooster.
+## leeks
+name: Lauch (Porree)
+obj: Lauch
+lab: Nicht füttern
+summary: Nicht füttern. Lauch gehört zur Familie von Zwiebel und Knoblauch, die rote Blutkörperchen schädigen und Eier im Geschmack verändern kann.
+answer: Nein. Füttern Sie keinen Lauch an Hühner oder Pfauen. Lauch gehört wie Zwiebeln und Knoblauch zu den Lauchgewächsen (Allium). Das Merck Veterinary Manual zählt Lauch zu den Allium-Pflanzen, deren schwefelhaltige Verbindungen rote Blutkörperchen schädigen und eine Blutarmut verursachen, und Beratungsdienste (Extension) warnen, dass stark schmeckende Reste wie Zwiebeln den Geschmack der Eier verändern können. Knoblauch und Zwiebeln werden am häufigsten mit Vergiftungen in Verbindung gebracht, aber wir haben keine sichere Menge Lauch für Geflügel gefunden. Die vorsichtige Antwort lautet daher: weglassen.
+amount: Hühner: keine. Ein kleiner Schnabelhieb in ein Blatt macht kaum Probleme, aber es gibt keinen Grund, Lauch anzubieten.
+amount: Pfauen: keine. Wir haben keine Studie zu Pfauen gefunden, daher gilt die vorsichtige Antwort.
+amount: Gekochte Gerichte mit Lauch zählen auch: Suppen, Quiches und Soßen.
+prep: Halten Sie Lauchgrün, Wurzeln und Schnittreste aus dem Auslauf fern und geben Sie sie nicht auf einen Kompost, an den die Vögel kommen.
+prep: Werfen Sie sie in den Müll. Kochen und Zerkleinern machen Lauchgewächse nicht unbedenklich.
+prep: Wenn die Vögel das Gemüsebeet plündern, zäunen Sie das Lauchbeet ein.
+prep: Hat ein Tier eine große Menge gefressen, achten Sie in den nächsten Tagen auf blasse Kämme, Schwäche oder schnelle, mühsame Atmung und rufen Sie einen Tierarzt.
+risks: Das Merck Veterinary Manual schreibt, dass zu den Allium-Pflanzen Knoblauch, Zwiebeln, Schnittlauch und Lauch gehören, wobei Knoblauch und Zwiebeln am häufigsten mit Vergiftungen in Verbindung gebracht werden. Schwefelhaltige Oxidantien schädigen die roten Blutkörperchen, und Anzeichen einer Blutarmut wie Schwäche und Blässe zeigen sich meist einige Tage nach dem Fressen einer großen Menge. Wir haben keine Studie gefunden, die eine Dosis für Lauch bei Geflügel nennt, daher geben wir keine sichere Zahl an. Der Geschmack ist das zweite Problem für Eierliebhaber: Beratungsdienste (Extension) empfehlen, Legehennen keine stark schmeckenden Reste wie Zwiebeln zu geben.
+q: Dürfen Hühner Lauch essen?
+a: Wir raten davon ab. Lauch ist wie Zwiebel und Knoblauch ein Lauchgewächs und kann in großen Mengen rote Blutkörperchen schädigen.
+q: Dürfen Hühner das Lauchgrün fressen?
+a: Vermeiden Sie es. Alle Teile der Lauchgewächse enthalten dieselben Schwefelverbindungen.
+q: Dürfen Hühner gekochten Lauch fressen?
+a: Nein. Kochen entfernt die Verbindungen nicht, und gekochte Lauchgerichte enthalten oft auch Salz und Fett.
+q: Dürfen Pfauen Lauch fressen?
+a: Nein. Pfauen sind dazu nicht untersucht, daher besser vermeiden.
+q: Meine Hühner haben etwas Lauch gefressen. Was nun?
+a: Ein kleiner Happen macht kaum Probleme. Entfernen Sie den Rest. Bei einer größeren Menge achten Sie in den nächsten Tagen auf blasse Kämme, Schwäche oder mühsame Atmung und rufen Sie bei einem dieser Zeichen einen Tierarzt.
+## olives
+name: Oliven
+obj: Oliven
+lab: Nur wenig
+summary: Nur wenig. Eine abgespülte, entkernte, pure Olive ist ein gelegentliches Leckerli, aber eingelegte und marinierte Oliven sind salzig.
+answer: Nur wenig, und nicht oft. Wir haben keine Geflügelquelle gefunden, die Oliven selbst als giftig aufführt, aber Oliven aus dem Glas oder der Dose liegen in Salzlake, und sehr salziges Futter ist für Geflügel ein Risiko. Geben Sie höchstens ein abgespültes, entkerntes Stück pro Tier als gelegentliches Leckerli und lassen Sie marinierte, gefüllte oder gewürzte Oliven weg, die Knoblauch, Chili oder Käse enthalten können.
+amount: Hühner: eine halbe Olive, entkernt und gehackt, pro Tier, ab und zu.
+amount: Pfauen: höchstens eine entkernte Olive pro Tier. Ein größerer Vogel braucht nicht mehr Salz.
+amount: Alle Leckerlis zusammen machen höchstens etwa 10 % der Tagesration aus, und das Alleinfutter kommt zuerst.
+prep: Wählen Sie pure Oliven ohne Füllung, Öl, Kräuter, Knoblauch oder Chili.
+prep: Spülen Sie sie gründlich mit sauberem Wasser ab. Das entfernt die Lake an der Oberfläche, aber nicht das ganze Salz, halten Sie die Menge also klein.
+prep: Entfernen Sie den Kern und schneiden Sie die Olive in kleine Stücke. Kerne sind hart und ein Erstickungsrisiko.
+prep: Räumen Sie Reste noch am selben Tag weg und sorgen Sie dafür, dass frisches Trinkwasser immer zur Verfügung steht.
+risks: Das Risiko ist Salz. Das Merck Veterinary Manual beschreibt Salzvergiftung bei Geflügel durch zu viel Salz oder zu wenig Wasser, und Beratungsdienste (Extension) raten, Vögeln keine stark gesalzenen Reste zu geben. Oliven aus Lake, Dose oder Marinade sind salzig, und Marinaden können Knoblauch oder Zwiebel enthalten, die für Geflügel giftig sind. Der Kern ist ein Risiko für Ersticken und Darmverschluss. Olivenöl ist reines Fett, bringt nichts, was das Alleinfutter nicht schon liefert, und wird nicht gebraucht.
+q: Dürfen Hühner Olivenöl fressen?
+a: Eine winzige Menge ist nicht als giftig bekannt, aber es ist reines Fett und bringt keinen Nutzen. Wir würden darauf verzichten.
+q: Dürfen Hühner Olivenkerne fressen?
+a: Nein. Der Kern ist hart und ein Erstickungsrisiko. Entfernen Sie ihn und schneiden Sie die Olive klein.
+q: Dürfen Hühner schwarze oder grüne Oliven fressen?
+a: Beide sind meist in Lake eingelegt, daher gilt dieselbe Regel: abspülen, entkernen und nur wenig und selten geben.
+q: Dürfen Pfauen Oliven fressen?
+a: Ein abgespültes, entkerntes Stück ab und zu ist das Höchste, was wir geben würden. Die Ratgeber zu Pfauen stellen ein Alleinfutter für Wildgeflügel oder Puten an die erste Stelle.
+## eggplant
+name: Aubergine
+obj: Aubergine
+lab: Reif, ein wenig
+summary: Ein wenig. Das reife Fruchtfleisch der Aubergine, gekocht oder in kleinen rohen Stücken, ist ein gelegentliches Leckerli. Blätter, Stiele und grüne Teile nicht.
+answer: Ein wenig. Das reife Fruchtfleisch einer violetten Aubergine, gekocht oder in kleinen rohen Stücken, ist ein gelegentliches Leckerli für Hühner und Pfauen. Die Aubergine ist ein Nachtschattengewächs aus derselben Gattung (Solanum) wie Kartoffel und Tomate. Die Seiten der Cornell University zu Pflanzengiften beschreiben solaninartige Glykoalkaloide in Solanum-Pflanzen, am meisten in den grünen Teilen. Halten Sie Blätter, Stiele, Blüten und die Pflanze selbst von den Vögeln fern. Wir haben keine Geflügelstudie zur Aubergine gefunden und wenden daher dieselbe Vorsicht an wie bei der Tomate.
+amount: Hühner: ein paar kleine Stücke reifes Fruchtfleisch pro Tier, höchstens ein- bis zweimal pro Woche.
+amount: Pfauen: ein paar Stücke pro Tier, genauso.
+amount: Alle Leckerlis zusammen machen höchstens etwa 10 % der Tagesration aus, und das Alleinfutter kommt zuerst.
+prep: Nehmen Sie eine reife, glänzende, feste Aubergine. Werfen Sie grüne, bittere oder faule Teile weg.
+prep: Schneiden Sie den Stielansatz mit dem grünen Kelch ab und geben Sie nur das Fruchtfleisch.
+prep: Kochen Sie sie pur oder geben Sie kleine rohe Stücke. Kein Salz, Öl, Knoblauch, Zwiebel oder Soße: Moussaka, Parmigiana und gebratene Scheiben sind tabu.
+prep: Räumen Sie Reste noch am selben Tag weg.
+risks: Die Aubergine ist eine Solanum-Pflanze, und die Seiten der Cornell University zu Pflanzengiften erklären, dass Glykoalkaloide wie Solanin in der Familie Solanum vorkommen, vor allem in Ranken, Blättern und grünen oder unreifen Teilen, und beim Kochen nicht zerstört werden. Vögel mit Zugang zum Garten picken eventuell an Auberginenpflanzen, zäunen Sie diese also ein. Auberginengerichte werden oft mit Salz, Öl, Knoblauch und Zwiebel zubereitet, die für Vögel nicht geeignet sind. Das Merck Veterinary Manual beschreibt die Vergiftung durch Zwiebel und Knoblauch sowie die Salzvergiftung.
+q: Dürfen Hühner rohe Aubergine fressen?
+a: Kleine Stücke reifes Fruchtfleisch sind ein gelegentliches Leckerli. Gekochtes Fruchtfleisch lässt sich leichter picken. Geben Sie keine Blätter, Stiele, Blüten oder grünen Teile.
+q: Dürfen Hühner Auberginenblätter fressen?
+a: Nein. Blätter und andere grüne Teile von Nachtschattengewächsen enthalten die meisten Glykoalkaloide.
+q: Dürfen Hühner Auberginenschale fressen?
+a: Die reife violette Schale wird meist mit dem Fruchtfleisch gefressen. Waschen Sie sie vorher.
+q: Dürfen Pfauen Aubergine fressen?
+a: Ein paar Stücke reifes Fruchtfleisch als gelegentliches Leckerli, zusätzlich zu einem Alleinfutter für Wildgeflügel oder Puten.

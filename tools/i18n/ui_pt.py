@@ -74,7 +74,7 @@ UI = dict(
                  "Nunca dê comida salgada ou mofada a patos e gansos, e considere tóxico para eles tudo o que aqui aparece como tóxico."),
         h_all="Todas as páginas de alimentos", h_more="Mais do quintal",
         more=[("/feeding/", "Verificador de alimentos (em inglês)"), ("/guides/foods-toxic-to-birds/", "Alimentos tóxicos para aves (em inglês)"),
-              ("/guides/can-birds-eat-eggshells/", "Aves podem comer cascas de ovo? (em inglês)"), ("/guides/bird-molting/", "Como ajudar uma ave na muda (em inglês)")],
+              ("/guides/can-birds-eat-eggshells/", "Aves podem comer cascas de ovo? (em inglês)"), ("/guides/bird-molting/", "Como ajudar uma ave na muda (em inglês)"), ("/pt/pavoes/o-que-o-filhote-de-pavao-come/", "O que o filhote de pavão come?")],
         faq=[
             ("O que galinhas e pavões podem comer?",
              "Os dois ficam melhor com uma ração completa (ração de postura ou de crescimento para galinhas; ração de peru ou de aves de caça para pavões), com grãos, folhas e verduras picadas, frutas e insetos como extras. Os extras devem ficar em cerca de 10% da dieta."),

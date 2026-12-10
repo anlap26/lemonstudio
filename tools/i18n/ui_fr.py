@@ -74,7 +74,7 @@ UI = dict(
                  "Ne donnez jamais d’aliments salés ou moisis aux canards et aux oies, et considérez comme toxique pour eux tout ce qui est indiqué ici comme toxique."),
         h_all="Toutes les pages sur les aliments", h_more="Plus sur la basse-cour",
         more=[("/feeding/", "Vérificateur d’aliments (en anglais)"), ("/guides/foods-toxic-to-birds/", "Aliments toxiques pour les oiseaux (en anglais)"),
-              ("/guides/can-birds-eat-eggshells/", "Les oiseaux peuvent-ils manger des coquilles d’œuf ? (en anglais)"), ("/guides/bird-molting/", "Aider un oiseau en mue (en anglais)")],
+              ("/guides/can-birds-eat-eggshells/", "Les oiseaux peuvent-ils manger des coquilles d’œuf ? (en anglais)"), ("/guides/bird-molting/", "Aider un oiseau en mue (en anglais)"), ("/fr/paons/alimentation-des-paonneaux/", "Alimentation des paonneaux")],
         faq=[
             ("Que peuvent manger les poules et les paons ?",
              "Les deux se portent mieux avec un aliment complet (aliment ponte ou croissance pour les poules ; aliment pour dindes ou gibier à plumes pour les paons), complété de grains, de verdure et de légumes hachés, de fruits et d’insectes. Les extras doivent rester à environ 10 % de la ration."),

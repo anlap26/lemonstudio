@@ -74,7 +74,7 @@ UI = dict(
                  "Füttern Sie Enten und Gänsen nie salziges oder verschimmeltes Futter, und betrachten Sie jedes hier als giftig gekennzeichnete Futter auch für sie als giftig."),
         h_all="Alle Futterseiten", h_more="Mehr vom Hof",
         more=[("/feeding/", "Futter-Check (auf Englisch)"), ("/guides/foods-toxic-to-birds/", "Für Vögel giftige Lebensmittel (auf Englisch)"),
-              ("/guides/can-birds-eat-eggshells/", "Dürfen Vögel Eierschalen fressen? (auf Englisch)"), ("/guides/bird-molting/", "Einem Vogel in der Mauser helfen (auf Englisch)")],
+              ("/guides/can-birds-eat-eggshells/", "Dürfen Vögel Eierschalen fressen? (auf Englisch)"), ("/guides/bird-molting/", "Einem Vogel in der Mauser helfen (auf Englisch)"), ("/de/pfauen/was-fressen-pfauenkueken/", "Was fressen Pfauenküken?")],
         faq=[
             ("Was dürfen Hühner und Pfauen fressen?",
              "Beide fahren am besten mit einem Alleinfutter (Lege- oder Aufzuchtfutter für Hühner, Puten- oder Wildgeflügelfutter für Pfauen), dazu Körner, gehacktes Grün, Gemüse, Obst und Insekten als Ergänzung. Leckerlis sollten bei etwa 10 % der Ration bleiben."),

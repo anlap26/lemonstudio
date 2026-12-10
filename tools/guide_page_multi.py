@@ -11,9 +11,9 @@ from pathlib import Path
 
 from guide_page import ROOT, SITE, chrome, esc, graph
 
-LOCALE = {"en": "en_US", "ru": "ru_RU", "el": "el_GR"}
-RELATED_H = {"en": "Related guides", "ru": "Читайте также", "el": "Διαβάστε επίσης"}
-SOURCES_H = {"en": "Sources", "ru": "Источники", "el": "Πηγές"}
+LOCALE = {"en": "en_US", "ru": "ru_RU", "el": "el_GR", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt": "pt_PT"}
+RELATED_H = {"en": "Related guides", "ru": "Читайте также", "el": "Διαβάστε επίσης", "de": "Lesen Sie auch", "fr": "À lire aussi", "es": "También le puede interesar", "pt": "Leia também"}
+SOURCES_H = {"en": "Sources", "ru": "Источники", "el": "Πηγές", "de": "Quellen", "fr": "Sources", "es": "Fuentes", "pt": "Fontes"}
 
 
 def byline(lang: str, date: str) -> str:
@@ -21,6 +21,14 @@ def byline(lang: str, date: str) -> str:
         return f'Автор — <a href="/about/">Анна</a>, она держит павлинов и кур на Кипре. Обновлено {date}.'
     if lang == "el":
         return f'Από την <a href="/about/">Άννα</a>, που μεγαλώνει παγώνια στην Κύπρο. Ενημέρωση {date}.'
+    if lang == "de":
+        return f'Von <a href="/about/">Anna</a>, die auf Zypern Pfauen und Hühner hält. Aktualisiert {date}.'
+    if lang == "fr":
+        return f'Par <a href="/about/">Anna</a>, qui élève des paons et des poules à Chypre. Mis à jour le {date}.'
+    if lang == "es":
+        return f'Por <a href="/about/">Anna</a>, que cría pavos reales y gallinas en Chipre. Actualizado {date}.'
+    if lang == "pt":
+        return f'Por <a href="/about/">Anna</a>, que cria pavões e galinhas em Chipre. Atualizado {date}.'
     return f'By <a href="/about/">Anna</a>, who raises peafowl and chickens in Cyprus. Updated {date}.'
 
 
@@ -55,6 +63,30 @@ HUBS = {
 }
 
 
+HUBS.update({
+    "de": ("Ratgeber-Bereiche", "Werkzeuge und Ratgeberlisten aus unserem Hof auf Zypern.", [
+        ("/de/was-duerfen-pfauen-und-huehner-fressen/", "Was dürfen Pfauen und Hühner fressen?"),
+        ("/feeding/", "Futter-Check (auf Englisch)"), ("/feed-calculator/", "Futterrechner (auf Englisch)"),
+        ("/incubation/", "Brutrechner (auf Englisch)"), ("/guides/", "Alle Ratgeber (auf Englisch)"),
+        ("/sanctuary/", "Die Geschichte unserer Rettungstiere")]),
+    "fr": ("Rubriques du site", "Outils et listes de guides depuis notre cour à Chypre.", [
+        ("/fr/que-peuvent-manger-paons-et-poules/", "Que peuvent manger paons et poules ?"),
+        ("/feeding/", "Vérificateur d’aliments (en anglais)"), ("/feed-calculator/", "Calculateur d’aliment (en anglais)"),
+        ("/incubation/", "Calculateur d’incubation (en anglais)"), ("/guides/", "Tous les guides (en anglais)"),
+        ("/sanctuary/", "L’histoire de nos oiseaux sauvés")]),
+    "es": ("Secciones del sitio", "Herramientas y listas de guías desde nuestro patio en Chipre.", [
+        ("/es/que-pueden-comer-pavos-reales-y-gallinas/", "¿Qué pueden comer pavos reales y gallinas?"),
+        ("/feeding/", "Comprobador de alimentos (en inglés)"), ("/feed-calculator/", "Calculadora de pienso (en inglés)"),
+        ("/incubation/", "Calculadora de incubación (en inglés)"), ("/guides/", "Todas las guías (en inglés)"),
+        ("/sanctuary/", "La historia de nuestras aves rescatadas")]),
+    "pt": ("Seções do site", "Ferramentas e listas de guias do nosso quintal em Chipre.", [
+        ("/pt/o-que-pavoes-e-galinhas-podem-comer/", "O que pavões e galinhas podem comer?"),
+        ("/feeding/", "Verificador de alimentos (em inglês)"), ("/feed-calculator/", "Calculadora de ração (em inglês)"),
+        ("/incubation/", "Calculadora de incubação (em inglês)"), ("/guides/", "Todos os guias (em inglês)"),
+        ("/sanctuary/", "A história das nossas aves resgatadas")]),
+})
+
+
 def hub_aside(lang):
     eyebrow, text, links = HUBS.get(lang, HUBS["en"])
     lis = "".join(f'<li><a href="{esc(h)}">{esc(t)}</a></li>' for h, t in links)
@@ -65,7 +97,8 @@ def hub_aside(lang):
 
 
 def faq_html(lang, faq):
-    h = {"en": "Questions people ask", "ru": "Частые вопросы", "el": "Συχνές ερωτήσεις"}[lang]
+    h = {"en": "Questions people ask", "ru": "Частые вопросы", "el": "Συχνές ερωτήσεις", "de": "Häufige Fragen",
+         "fr": "Questions fréquentes", "es": "Preguntas frecuentes", "pt": "Perguntas frequentes"}[lang]
     items = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
     return f'<section class="faq"><h2>{esc(h)}</h2>{items}</section>\n'
 

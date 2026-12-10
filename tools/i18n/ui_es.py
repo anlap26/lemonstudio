@@ -75,7 +75,7 @@ UI = dict(
                  "Nunca des comida salada o con moho a patos y gansos, y considera tóxico para ellos todo lo que aquí figura como tóxico."),
         h_all="Todas las páginas de alimentos", h_more="Más desde el corral",
         more=[("/feeding/", "Comprobador de alimentos (en inglés)"), ("/guides/foods-toxic-to-birds/", "Alimentos tóxicos para las aves (en inglés)"),
-              ("/guides/can-birds-eat-eggshells/", "¿Pueden las aves comer cáscaras de huevo? (en inglés)"), ("/guides/bird-molting/", "Cómo ayudar a un ave en muda (en inglés)")],
+              ("/guides/can-birds-eat-eggshells/", "¿Pueden las aves comer cáscaras de huevo? (en inglés)"), ("/guides/bird-molting/", "Cómo ayudar a un ave en muda (en inglés)"), ("/es/pavos-reales/que-comen-los-pavos-reales-bebes/", "¿Qué comen los pavos reales bebés?")],
         faq=[
             ("¿Qué pueden comer las gallinas y los pavos reales?",
              "Ambos están mejor con un pienso completo (pienso de puesta o de crecimiento para las gallinas; pienso de pavos o de aves de caza para los pavos reales), con cereales, hojas verdes y verduras picadas, fruta e insectos como extras. Los extras no deben pasar de alrededor del 10 % de la dieta."),

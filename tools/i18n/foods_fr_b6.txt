@@ -1,0 +1,114 @@
+## beets
+name: Betteraves
+obj: des betteraves
+lab: Oui, en petite quantité
+summary: Oui. La betterave crue ou cuite, et ses feuilles, sont sans danger en friandise. Elle est riche en oxalates : gardez de petites portions.
+answer: Oui. Les poules et les paons peuvent manger des betteraves : la racine crue ou cuite, ainsi que les feuilles et les côtes. Les conseils d’alimentation de Purina citent la betterave parmi les légumes que les volailles apprécient. La betterave est riche en oxalates, qui fixent le calcium : donnez quelques petits morceaux ou feuilles plutôt qu’un tas, et gardez l’aliment complet en premier. La betterave peut aussi colorer les fientes en rose ou en rouge, c’est le pigment et non du sang.
+amount: Poules : un ou deux petits cubes de racine ou une cuillère à café de betterave râpée par oiseau, ou une ou deux feuilles, quelques fois par semaine au maximum.
+amount: Paons : quelques petits cubes ou une feuille par oiseau, de la même façon. La friandise reste petite même pour un grand oiseau.
+amount: Toutes les friandises ensemble ne dépassent pas 10 % environ de la ration du jour, et l’aliment complet passe d’abord.
+prep: Brossez les betteraves pour enlever la terre et retirez les parties molles ou moisies.
+prep: Râpez la racine crue ou coupez-la en petits cubes, ou faites-la cuire à l’eau jusqu’à ce qu’elle soit tendre. Donnez-la nature, sans sel, beurre, vinaigre ni sucre.
+prep: Coupez les feuilles et les côtes en courtes lanières pour qu’aucun oiseau n’avale un long morceau.
+prep: Retirez les restes le jour même, surtout par temps chaud.
+risks: La betterave, racine comme feuilles, est riche en oxalates. Une revue de l’Asia Pacific Journal of Clinical Nutrition cite la betterave, les épinards et la rhubarbe parmi les aliments dont les oxalates fixent le calcium et le rendent indisponible, or les poules pondeuses ont besoin de calcium pour la coquille. Quelques morceaux ne posent pas de problème, un tas quotidien de fanes si. Les betteraves au vinaigre et en conserve sont à exclure : la saumure ajoute du sel et du vinaigre, et le Merck Veterinary Manual décrit l’intoxication par le sel chez les volailles. Une betterave moisie ou pourrie contient des mycotoxines, que le Merck Veterinary Manual cite parmi les causes de maladie chez les volailles.
+q: Les poules peuvent-elles manger des feuilles de betterave ?
+a: Oui, quelques feuilles et côtes hachées en friandise. Les feuilles sont riches en oxalates et ne doivent pas servir de remplissage quotidien.
+q: Les poules peuvent-elles manger des betteraves cuites ?
+a: Oui. Faites-les cuire nature, laissez-les refroidir et coupez-les petit. Sans sel, beurre, vinaigre ni sucre.
+q: Les paons peuvent-ils manger des betteraves ?
+a: Oui, quelques petits morceaux de racine ou une feuille en friandise, en plus d’un aliment complet pour gibier à plumes ou dindes.
+q: La betterave colore-t-elle les fientes des poules en rouge ?
+a: Elle peut les colorer en rose ou en rouge à cause du pigment. Ce n’est pas du sang. Si la couleur persiste après l’arrêt des betteraves, ou si l’oiseau semble malade, appelez un vétérinaire.
+q: Les poules peuvent-elles manger des betteraves au vinaigre ?
+a: Non. Les betteraves au vinaigre et en conserve contiennent du sel, du vinaigre et souvent du sucre ou des épices.
+## parsley
+name: Persil
+obj: du persil
+lab: Oui
+summary: Oui. Le persil frais, feuilles et tiges, est une herbe sans danger en friandise. Utilisez du persil acheté ou cultivé, pas de sosies sauvages.
+answer: Oui. Les poules et les paons peuvent manger du persil frais, feuilles et tiges. Les conseils d’alimentation de Purina citent le persil parmi les herbes que les volailles apprécient. Hachez une petite poignée et éparpillez-la après l’aliment complet. Utilisez du persil de votre jardin ou du commerce : certaines plantes sauvages de la famille de la carotte ressemblent au persil et sont toxiques.
+amount: Poules : quelques brins pour un petit groupe, ou une poignée hachée pour dix oiseaux, quelques fois par semaine.
+amount: Paons : pareil, éparpillé pour que les plus timides en aient aussi. Les verdures sont une friandise et non l’aliment principal.
+amount: Toutes les friandises ensemble ne dépassent pas 10 % environ de la ration du jour, et l’aliment complet passe d’abord.
+prep: Lavez le persil pour enlever la terre et d’éventuels traitements.
+prep: Hachez-le grossièrement ou suspendez un bouquet entier dans le parcours pour que les oiseaux le picorent.
+prep: Utilisez des brins frais et verts. Jetez tout ce qui est visqueux, jauni ou moisi.
+prep: Ne prenez que du persil dont vous êtes sûr. Ne ramassez jamais des plantes sauvages que vous ne savez pas identifier avec certitude.
+risks: Le persil présente peu de risque. Les services de vulgarisation (extension) indiquent que trop de verdures et de restes peuvent faire baisser la ponte parce qu’ils prennent la place de l’aliment complet : gardez-en une poignée, pas un repas. Le danger pratique est l’erreur d’identification : des plantes sauvages de la famille de la carotte qui ressemblent au persil, comme la ciguë, sont toxiques. Lavez les traitements éventuels et retirez les feuilles flétries et visqueuses, qui sont de la nourriture avariée. Nous n’avons trouvé aucune source avicole montrant que le persil augmente la ponte ou élimine les vers, nous ne l’affirmons donc pas.
+q: Les poules peuvent-elles manger des tiges de persil ?
+a: Oui. Les tiges conviennent. Coupez-les courtes pour qu’elles soient faciles à avaler.
+q: Les poules peuvent-elles manger du persil séché ?
+a: Oui, le persil séché est sans danger, mais le frais est la meilleure friandise : il contient plus d’eau et les oiseaux aiment le picorer.
+q: Les paons peuvent-ils manger du persil ?
+a: Oui, en verdure hachée, en plus d’un aliment complet pour gibier à plumes ou dindes.
+q: Le persil fait-il pondre davantage les poules ?
+a: Nous n’avons trouvé aucune source avicole qui le montre. La ponte dépend d’un aliment pondeuse complet, de la lumière du jour, du calcium et de la santé de l’oiseau. Le persil est un petit plus agréable, pas un stimulant de ponte.
+## leeks
+name: Poireaux
+obj: des poireaux
+lab: Ne pas donner
+summary: Ne pas donner. Le poireau fait partie de la famille de l’oignon et de l’ail, qui peut abîmer les globules rouges et altérer le goût des œufs.
+answer: Non. Ne donnez pas de poireau aux poules ni aux paons. Le poireau appartient à la même famille, les Allium, que l’oignon et l’ail. Le Merck Veterinary Manual cite le poireau parmi les plantes du genre Allium dont les composés soufrés abîment les globules rouges et provoquent une anémie, et les services de vulgarisation (extension) préviennent que des restes au goût fort comme l’oignon peuvent donner du goût aux œufs. L’ail et l’oignon sont les plus souvent liés aux intoxications, mais nous n’avons trouvé aucune quantité sûre de poireau pour les volailles : la réponse prudente est de s’en passer.
+amount: Poules : aucune. Un petit coup de bec dans une feuille ne pose guère de problème, mais il n’y a aucune raison de proposer du poireau.
+amount: Paons : aucune. Nous n’avons trouvé aucune étude sur les paons, la réponse prudente s’applique donc.
+amount: Les plats cuisinés au poireau comptent aussi : soupes, quiches et sauces.
+prep: Gardez les fanes, racines et parures de poireau hors du parcours, et ne les mettez pas dans un composteur accessible aux oiseaux.
+prep: Jetez-les à la poubelle. La cuisson et le hachage ne rendent pas les Allium inoffensifs.
+prep: Si les oiseaux pillent le potager, clôturez le carré de poireaux.
+prep: Si un oiseau en a mangé une grande quantité, surveillez dans les jours suivants une crête pâle, de la faiblesse ou une respiration rapide et difficile, et appelez un vétérinaire.
+risks: Le Merck Veterinary Manual indique que les Allium comprennent l’ail, l’oignon, la ciboulette et le poireau, même si l’ail et l’oignon sont le plus souvent associés aux intoxications. Des oxydants soufrés abîment les globules rouges, et les signes d’anémie comme la faiblesse et la pâleur apparaissent en général quelques jours après l’ingestion d’une grande quantité. Nous n’avons trouvé aucune étude donnant une dose pour le poireau chez les volailles, nous ne donnons donc aucun chiffre sûr. Le goût est le second problème pour qui mange les œufs : les services de vulgarisation (extension) recommandent de ne pas donner aux pondeuses des restes au goût fort comme l’oignon.
+q: Les poules peuvent-elles manger du poireau ?
+a: Nous le déconseillons. Le poireau est un Allium comme l’oignon et l’ail et peut abîmer les globules rouges en grande quantité.
+q: Les poules peuvent-elles manger le vert du poireau ?
+a: Évitez-le. Toutes les parties des Allium contiennent les mêmes composés soufrés.
+q: Les poules peuvent-elles manger du poireau cuit ?
+a: Non. La cuisson n’élimine pas les composés, et les plats de poireau cuits contiennent souvent aussi du sel et de la graisse.
+q: Les paons peuvent-ils manger du poireau ?
+a: Non. Les paons n’ont pas été étudiés sur ce point, mieux vaut l’éviter.
+q: Mes poules ont mangé un peu de poireau. Que faire ?
+a: Une petite bouchée ne pose guère de problème. Retirez le reste. Pour une quantité plus importante, surveillez dans les jours qui suivent une crête pâle, de la faiblesse ou une respiration difficile, et appelez un vétérinaire si vous en voyez.
+## olives
+name: Olives
+obj: des olives
+lab: Seulement un peu
+summary: Seulement un peu. Une olive nature, rincée et dénoyautée, est une friandise occasionnelle, mais les olives en saumure ou marinées sont salées.
+answer: Seulement un peu, et pas souvent. Nous n’avons trouvé aucune source avicole qui classe les olives elles-mêmes comme toxiques, mais les olives en bocal ou en boîte baignent dans une saumure salée, et un aliment très salé est un risque pour les volailles. Donnez au plus un morceau rincé et dénoyauté par oiseau, en friandise occasionnelle, et évitez les olives marinées, farcies ou aromatisées, qui peuvent contenir de l’ail, du piment ou du fromage.
+amount: Poules : une demi-olive, dénoyautée et hachée, par oiseau, de temps en temps.
+amount: Paons : une olive dénoyautée au maximum par oiseau. Un oiseau plus gros n’a pas besoin de plus de sel.
+amount: Toutes les friandises ensemble ne dépassent pas 10 % environ de la ration du jour, et l’aliment complet passe d’abord.
+prep: Choisissez des olives nature, sans farce, huile, herbes, ail ni piment.
+prep: Rincez-les bien à l’eau claire. Cela enlève la saumure en surface mais pas tout le sel : gardez donc la quantité petite.
+prep: Retirez le noyau et coupez l’olive en petits morceaux. Les noyaux sont durs et présentent un risque d’étouffement.
+prep: Retirez les restes le jour même et laissez toujours de l’eau fraîche à disposition.
+risks: Le risque est le sel. Le Merck Veterinary Manual décrit l’intoxication par le sel chez les volailles, due à trop de sel ou trop peu d’eau, et les services de vulgarisation (extension) déconseillent de donner aux oiseaux des restes très salés. Les olives en saumure, en boîte ou marinées sont salées, et les marinades peuvent contenir de l’ail ou de l’oignon, toxiques pour les volailles. Le noyau présente un risque d’étouffement et d’occlusion. L’huile d’olive est de la graisse pure, n’apporte rien que l’aliment complet ne fournisse déjà et n’est pas nécessaire.
+q: Les poules peuvent-elles manger de l’huile d’olive ?
+a: Une toute petite quantité n’est pas connue comme toxique, mais c’est de la graisse pure sans bénéfice. Nous nous en passerions.
+q: Les poules peuvent-elles manger des noyaux d’olive ?
+a: Non. Le noyau est dur et présente un risque d’étouffement. Retirez-le et coupez l’olive en petits morceaux.
+q: Les poules peuvent-elles manger des olives noires ou vertes ?
+a: Les deux sont en général conservées en saumure, la même règle s’applique donc : rincer, dénoyauter et ne donner qu’un peu, rarement.
+q: Les paons peuvent-ils manger des olives ?
+a: Un morceau rincé et dénoyauté de temps en temps est le maximum que nous donnerions. Les conseils sur les paons placent d’abord un aliment complet pour gibier à plumes ou dindes.
+## eggplant
+name: Aubergine
+obj: de l’aubergine
+lab: Mûre, un peu
+summary: Un peu. La chair mûre de l’aubergine, cuite ou en petits morceaux crus, est une friandise occasionnelle. Les feuilles, tiges et parties vertes, non.
+answer: Un peu. La chair mûre d’une aubergine violette, cuite ou en petits morceaux crus, est une friandise occasionnelle pour les poules et les paons. L’aubergine est une solanacée du même genre (Solanum) que la pomme de terre et la tomate. Les pages de l’Université Cornell sur les plantes toxiques décrivent des glycoalcaloïdes de type solanine chez les Solanum, surtout dans les parties vertes : gardez donc les feuilles, tiges, fleurs et la plante elle-même hors de portée des oiseaux. Nous n’avons trouvé aucune étude avicole sur l’aubergine et appliquons la même prudence que pour la tomate.
+amount: Poules : quelques petits morceaux de chair mûre par oiseau, une ou deux fois par semaine au maximum.
+amount: Paons : quelques morceaux par oiseau, de la même façon.
+amount: Toutes les friandises ensemble ne dépassent pas 10 % environ de la ration du jour, et l’aliment complet passe d’abord.
+prep: Choisissez une aubergine mûre, brillante et ferme. Jetez les parties vertes, amères ou pourries.
+prep: Coupez le pédoncule avec le calice vert et ne donnez que la chair.
+prep: Faites-la cuire nature ou donnez de petits morceaux crus. Sans sel, huile, ail, oignon ni sauce : moussaka, parmigiana et tranches frites sont exclues.
+prep: Retirez les restes le jour même.
+risks: L’aubergine est une plante du genre Solanum, et les pages de l’Université Cornell sur les plantes toxiques expliquent que des glycoalcaloïdes comme la solanine se trouvent dans la famille des Solanum, concentrés dans les tiges, les feuilles et les parties vertes ou immatures, et qu’ils ne sont pas détruits par la cuisson. Les oiseaux qui ont accès au jardin peuvent picorer les plants d’aubergine : clôturez-les. Les plats d’aubergine sont souvent préparés avec du sel, de l’huile, de l’ail et de l’oignon, qui ne conviennent pas aux oiseaux ; le Merck Veterinary Manual décrit l’intoxication par l’oignon et l’ail ainsi que par le sel.
+q: Les poules peuvent-elles manger de l’aubergine crue ?
+a: De petits morceaux de chair mûre sont une friandise occasionnelle. La chair cuite se picore plus facilement. Ne donnez pas les feuilles, tiges, fleurs ni parties vertes.
+q: Les poules peuvent-elles manger des feuilles d’aubergine ?
+a: Non. Les feuilles et autres parties vertes des solanacées contiennent le plus de glycoalcaloïdes.
+q: Les poules peuvent-elles manger la peau de l’aubergine ?
+a: La peau violette mûre se mange en général avec la chair. Lavez-la d’abord.
+q: Les paons peuvent-ils manger de l’aubergine ?
+a: Quelques morceaux de chair mûre en friandise occasionnelle, en plus d’un aliment complet pour gibier à plumes ou dindes.

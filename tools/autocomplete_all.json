@@ -585,7 +585,13 @@
    "can chickens eat beets raw or cooked",
    "can chickens eat beets cooked",
    "can chickens eat beets and beet greens",
-   "can chickens eat beets and carrots"
+   "can chickens eat beets and carrots",
+   "can chickens eat beets and their leaves",
+   "can chickens eat beets and radishes",
+   "can chickens eat beets tops",
+   "do chickens eat beets",
+   "can chickens have beets",
+   "can chickens have beets in the winter"
   ],
   "radishes": [
    "can chickens eat radishes",
@@ -637,8 +643,14 @@
    "can chickens eat eggplant raw",
    "can chickens eat eggplant skin",
    "can chickens eat eggplant leaves",
+   "can chickens eat eggplant plants",
    "can chickens eat eggplant peels",
-   "can chickens eat eggplant seeds"
+   "can chickens eat eggplant parmesan",
+   "can chickens have eggplant",
+   "can chickens have eggplant skin",
+   "can chickens have eggplant leaves",
+   "can chickens have eggplant peels",
+   "can chickens have eggplant seeds"
   ],
   "asparagus": [
    "can chickens eat asparagus",
@@ -671,6 +683,47 @@
    "will chickens eat apple seeds",
    "can chickens eat apple cores",
    "can chickens eat apple cores and peels"
+  ],
+  "parsley": [
+   "can chickens eat parsley",
+   "can chickens eat parsley stems",
+   "can chickens eat parsley leaves",
+   "can chickens eat parsley plants",
+   "can chickens eat parsley and cilantro",
+   "can chickens eat parsley flakes",
+   "can chickens eat parsley seeds",
+   "can chickens eat parsley stalks",
+   "can chickens eat parsley and basil",
+   "can chickens eat parsley root",
+   "can chickens have parsley",
+   "can chickens have parsley stems"
+  ],
+  "leeks": [
+   "can chickens eat leeks",
+   "can chickens eat leeks raw",
+   "can chickens eat leeks leaves",
+   "can chickens eat leeks raw or cooked",
+   "can chickens eat leeks cooked",
+   "can chickens have leeks",
+   "do chickens eat leeks",
+   "can hens eat leeks",
+   "can chickens eat leek greens",
+   "can chickens eat leek tops",
+   "can chickens have leek greens",
+   "can chickens have leek tops"
+  ],
+  "olives": [
+   "can chickens eat olives",
+   "can chickens eat olives off the tree",
+   "can chickens eat olives with pimentos",
+   "can chickens eat olives with pits",
+   "can chickens eat olives and pickles",
+   "can chickens eat olives raw",
+   "can chickens eat olives black",
+   "can chickens eat olives and tomatoes",
+   "can chickens have olives",
+   "do chickens eat olives",
+   "can chickens have black olives"
   ]
  },
  "es": {
@@ -944,6 +997,48 @@
    "hierbas que pueden comer las gallinas",
    "que verduras pueden comer las gallinas ponedoras",
    "que plantas pueden comer las gallinas"
+  ],
+  "beets": [
+   "pueden las gallinas comer remolacha",
+   "pueden las gallinas comer hojas de remolacha",
+   "las gallinas pueden comer remolacha cruda",
+   "las gallinas pueden comer remolacha cocida",
+   "las gallinas pueden comer remolacha hervida",
+   "las gallinas ponedoras pueden comer remolacha",
+   "las gallinas pueden comer cascara de remolacha",
+   "las gallinas ponedoras pueden comer remolacha cruda",
+   "las gallinas pueden comer cáscara de remolacha",
+   "las gallinas ponedoras pueden comer hojas de remolacha",
+   "las gallinas pueden comer remolacha",
+   "las gallinas pueden comer hojas de remolacha"
+  ],
+  "parsley": [
+   "pueden las gallinas comer perejil",
+   "las gallinas pueden comer perejil crudo",
+   "las gallinas pueden comer perejil y cilantro",
+   "las gallinas ponedoras pueden comer perejil",
+   "las gallinas pueden comer cilantro o perejil",
+   "las gallinas pueden comer ajo y perejil",
+   "las gallinas pueden comer perejil"
+  ],
+  "leeks": [
+   "pueden las gallinas comer puerro",
+   "las gallinas pueden comer puerro crudo",
+   "las gallinas pueden comer hojas de puerro",
+   "las gallinas pueden comer puerro cocido",
+   "las gallinas pueden comer puerro"
+  ],
+  "olives": [
+   "las gallinas pueden comer olivas",
+   "las gallinas pueden comer olivas crudas"
+  ],
+  "eggplant": [
+   "pueden las gallinas comer berenjena",
+   "las gallinas pueden comer berenjena cruda",
+   "las gallinas pueden comer berenjena cocida",
+   "las gallinas ponedoras pueden comer berenjena",
+   "las gallinas pueden comer cáscara de berenjena",
+   "las gallinas pueden comer berenjena"
   ]
  },
  "pt": {
@@ -1101,6 +1196,43 @@
    "o que galinhas não podem comer",
    "o que as galinhas podem comer além da ração",
    "o que as galinhas caipiras não podem comer"
+  ],
+  "beets": [
+   "galinha pode comer beterraba",
+   "galinha pode comer casca de beterraba cozida",
+   "galinha pode comer casca de beterraba",
+   "galinha pode comer folha de beterraba",
+   "galinha pode comer beterraba e cenoura",
+   "galinha pode comer beterraba cozida",
+   "galinha pode comer beterraba crua",
+   "galinhas podem comer beterraba",
+   "galinhas podem comer casca de beterraba",
+   "galinhas podem comer folha de beterraba",
+   "comer beterraba crua"
+  ],
+  "parsley": [
+   "galinha pode comer salsa",
+   "galinha pode comer salsa verde",
+   "galinha pode comer salsao",
+   "galinhas podem comer salsa",
+   "galinha pode comer salsinha",
+   "galinha pode comer salsinha e cebolinha",
+   "como cortar salsinha",
+   "galinhas podem comer salsinha"
+  ],
+  "leeks": [
+   "galinha pode comer folha de alho poró",
+   "galinha pode comer alho poro"
+  ],
+  "olives": [
+   "galinha pode comer azeitona"
+  ],
+  "eggplant": [
+   "galinha pode comer berinjela",
+   "galinha pode comer berinjela cozida",
+   "galinha pode comer berinjela crua",
+   "galinha pode comer casca de berinjela",
+   "galinhas podem comer berinjela"
   ]
  },
  "de": {
@@ -1445,6 +1577,76 @@
    "was dürfen hühner paprika fressen",
    "was dürfen hühner bananen fressen",
    "was dürfen hühner auf keinen fall fressen"
+  ],
+  "beets": [
+   "dürfen hühner rote beete fressen",
+   "dürfen hühner rote beete blätter essen",
+   "dürfen hühner rote beete roh essen",
+   "dürfen hühner rote beete schale essen",
+   "dürfen hühner rote bete schalen essen",
+   "dürfen hühner rote beete blätter",
+   "dürfen hühner rote beete aus dem glas essen",
+   "dürfen hühner rote beete saft trinken",
+   "dürfen hühner rote beete gekocht essen",
+   "dürfen hühner rote beete essen",
+   "hühner rote beete",
+   "hühner rote beete roh"
+  ],
+  "parsley": [
+   "dürfen hühner petersilie fressen",
+   "dürfen hühner petersilienstängel fressen",
+   "dürfen hühner petersilienwurzel essen",
+   "dürfen hühner petersilie",
+   "dürfen hühner frische petersilie fressen",
+   "dürfen hühner getrocknete petersilie fressen",
+   "dürfen hühner glatte petersilie essen",
+   "dürfen hühner blühende petersilie fressen",
+   "hühner petersilie",
+   "hühner petersilie füttern",
+   "petersilie hühner",
+   "fressen hühner petersilie"
+  ],
+  "leeks": [
+   "dürfen hühner lauch essen",
+   "dürfen hühner lauch fressen",
+   "dürfen hühner lauchzwiebeln fressen",
+   "dürfen hühner lauch",
+   "dürfen hühner rohen lauch fressen",
+   "dürfen hühner gekochten lauch essen",
+   "hühner lauch füttern",
+   "hühner lauch",
+   "hühner lauch fressen",
+   "hühner lauch essen",
+   "hühner lauchzwiebeln",
+   "fressen hühner lauch"
+  ],
+  "olives": [
+   "dürfen hühner oliven essen",
+   "dürfen hühner olivenöl essen",
+   "dürfen hühner olivenöl",
+   "dürfen hühner oliven fressen",
+   "dürfen hühner eingelegte oliven fressen",
+   "dürfen hühner schwarze oliven fressen",
+   "hühner oliven fressen",
+   "hühner olivenöl",
+   "hühner oliven füttern",
+   "hühner oliven essen",
+   "hühner oliven",
+   "olivenöl hühner füttern"
+  ],
+  "eggplant": [
+   "dürfen hühner aubergine essen",
+   "dürfen hühner aubergine roh essen",
+   "dürfen hühner auberginen",
+   "dürfen hühner auberginen essen",
+   "dürfen hühner auberginen fressen",
+   "dürfen hühner gekochte auberginen essen",
+   "dürfen hühner gekochte aubergine essen",
+   "dürfen hühner gekochte auberginen fressen",
+   "hühner aubergine",
+   "hühner aubergine essen",
+   "hühner aubergine fressen",
+   "können hühner aubergine fressen"
   ]
  },
  "fr": {
@@ -1653,6 +1855,74 @@
    "est ce que les poules peuvent manger les graines de melon",
    "est ce que les poules peuvent manger les épluchures de carottes",
    "qu est ce que ne peuvent pas manger les poules"
+  ],
+  "beets": [
+   "les poules peuvent elles manger des betteraves",
+   "les poules peuvent elles manger des betteraves cuites",
+   "les poules peuvent elles manger des betteraves rouges",
+   "les poules peuvent elles manger des betteraves rouges cuites",
+   "les poules peuvent elles manger de la.betterave",
+   "les poules peuvent elles manger de la betterave cuite",
+   "peut on donner des betteraves aux poules",
+   "peut on donner des betteraves cuites aux poules",
+   "peut on donner des betteraves rouges cuites aux poules",
+   "peut on donner des fanes de betteraves aux poules",
+   "peut on donner des betteraves rouges aux poules",
+   "peut-on donner des betteraves crues aux poules"
+  ],
+  "parsley": [
+   "les poules peuvent elles manger du persil",
+   "peut on donner du persil aux poules",
+   "peut on donner du persil à manger aux poules",
+   "peut on donner du persil aux poules pondeuses",
+   "peut on donner du persil frais aux poules",
+   "peut on donner des queues de persil aux poules",
+   "peut on donner les tiges de persil aux poules",
+   "peut on donner des branches de persil aux poules",
+   "les poules peuvent manger du persil",
+   "est ce que les poules peuvent manger du persil",
+   "est ce que les poules peuvent manger du persil frais"
+  ],
+  "leeks": [
+   "les poules peuvent elles manger des poireaux",
+   "les poules peuvent elles manger des poireaux cuits",
+   "les poules peuvent elles manger des poireaux crus",
+   "les poules peuvent elles manger du poireau",
+   "peut on donner des poireaux aux poules",
+   "peut on donner des poireaux cuits aux poules",
+   "peut on donner des poireaux crus aux poules",
+   "peut on donner des épluchures de poireaux aux poules",
+   "peut on donner des feuilles de poireaux aux poules",
+   "peut on donner des fanes de poireaux aux poules",
+   "peut on donner le vert des poireaux aux poules",
+   "peut on donner des déchets de poireaux aux poules"
+  ],
+  "olives": [
+   "les poules peuvent elles manger des olives",
+   "peut on donner des olives aux poules",
+   "peut on donner des olives noires aux poules",
+   "peut on donner des olives vertes aux poules",
+   "can dogs eat pickled olives",
+   "do olives need a hechsher",
+   "canard aux olives recipe",
+   "which olives for charcuterie",
+   "pain aux olives calories",
+   "est ce que les poules peuvent manger des olives",
+   "est ce que les poules peuvent manger des olives noires",
+   "est ce que les poules peuvent manger des olives vertes"
+  ],
+  "eggplant": [
+   "les poules peuvent elles manger des aubergines",
+   "les poules peuvent elles manger des aubergines crues",
+   "les poules peuvent elles manger des aubergines cuites",
+   "peut on donner de l aubergine crue aux poules",
+   "peut on donner aubergine aux poules",
+   "peut on donner des aubergines cuites aux poules",
+   "peut on donner des épluchures d aubergines aux poules",
+   "peut on donner la peau des aubergines aux poules",
+   "what to do with cooked aubergine",
+   "est ce que les poules peuvent manger des aubergines",
+   "est-ce que les poules peuvent manger la peau des aubergines"
   ]
  }
 }

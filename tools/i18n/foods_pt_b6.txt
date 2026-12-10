@@ -1,0 +1,114 @@
+## beets
+name: Beterraba
+obj: beterraba
+lab: Sim, em pequenas quantidades
+summary: Sim. A beterraba crua ou cozida e as suas folhas são seguras como petisco. É rica em oxalatos, por isso só em porções pequenas.
+answer: Sim. Galinhas e pavões podem comer beterraba: a raiz crua ou cozida, e também as folhas e os talos. O guia de alimentação da Purina inclui a beterraba entre os legumes de que as aves gostam. A beterraba é rica em oxalatos, que prendem o cálcio, por isso ofereça poucos pedaços pequenos ou folhas em vez de um monte e mantenha a ração completa em primeiro lugar. A beterraba também pode deixar as fezes cor-de-rosa ou vermelhas; é o pigmento e não sangue.
+amount: Galinhas: um ou dois cubinhos de raiz ou uma colher de chá de beterraba ralada por ave, ou uma ou duas folhas, poucas vezes por semana no máximo.
+amount: Pavões: alguns cubinhos ou uma folha por ave, da mesma forma. O petisco continua pequeno mesmo para uma ave grande.
+amount: Todos os petiscos juntos não passam de cerca de 10 % da comida do dia, e a ração completa vem primeiro.
+prep: Esfregue as beterrabas para tirar a terra e corte as partes moles ou com bolor.
+prep: Rale a raiz crua ou corte-a em cubinhos, ou coza-a até ficar macia. Sirva-a simples, sem sal, manteiga, vinagre nem açúcar.
+prep: Corte as folhas e os talos em tiras curtas para nenhuma ave engolir um pedaço comprido.
+prep: Retire as sobras no mesmo dia, sobretudo com calor.
+risks: A beterraba, raiz e folhas, é rica em oxalatos. Uma revisão do Asia Pacific Journal of Clinical Nutrition cita a beterraba, o espinafre e o ruibarbo entre os alimentos cujos oxalatos prendem o cálcio e o tornam indisponível, e as galinhas poedeiras precisam de cálcio para a casca dos ovos. Alguns pedaços não são problema, mas um monte diário de folhas de beterraba é. A beterraba em vinagre e em conserva está excluída: a salmoura acrescenta sal e vinagre, e o Merck Veterinary Manual descreve a intoxicação por sal em aves domésticas. A beterraba com bolor ou podre contém micotoxinas, que o Merck Veterinary Manual lista como causa de doença em aves domésticas.
+q: As galinhas podem comer folhas de beterraba?
+a: Sim, algumas folhas e talos picados como petisco. As folhas são ricas em oxalatos, por isso não devem ser um enchimento diário.
+q: As galinhas podem comer beterraba cozida?
+a: Sim. Coza ou asse simples, deixe arrefecer e corte pequena. Sem sal, manteiga, vinagre nem açúcar.
+q: Os pavões podem comer beterraba?
+a: Sim, alguns pedaços pequenos de raiz ou uma folha como petisco, além de uma ração completa para aves de caça ou perus.
+q: A beterraba deixa as fezes das galinhas vermelhas?
+a: Pode deixá-las cor-de-rosa ou vermelhas por causa do pigmento. Não é sangue. Se a cor continuar depois de parar a beterraba, ou se a ave parecer doente, chame um veterinário.
+q: As galinhas podem comer beterraba em conserva?
+a: Não. A beterraba em vinagre e a de conserva têm sal, vinagre e muitas vezes açúcar ou especiarias.
+## parsley
+name: Salsa
+obj: salsa
+lab: Sim
+summary: Sim. A salsa fresca, folhas e talos, é uma erva segura como petisco. Use salsa comprada ou cultivada, não parecidas silvestres.
+answer: Sim. Galinhas e pavões podem comer salsa fresca, folhas e talos. O guia de alimentação da Purina inclui a salsa entre as ervas de que as aves gostam. Pique um punhado pequeno e espalhe depois da ração completa. Use salsa da sua horta ou da loja: algumas plantas silvestres da família da cenoura parecem-se com a salsa e são venenosas.
+amount: Galinhas: alguns raminhos para um grupo pequeno, ou um punhado picado para dez aves, poucas vezes por semana.
+amount: Pavões: o mesmo, espalhado para as aves tímidas também chegarem. As verduras são um petisco e não a comida principal.
+amount: Todos os petiscos juntos não passam de cerca de 10 % da comida do dia, e a ração completa vem primeiro.
+prep: Lave a salsa para tirar a terra e qualquer tratamento da horta.
+prep: Pique-a grosseiramente ou pendure um molho inteiro no recinto para as aves o bicarem.
+prep: Use raminhos frescos e verdes. Deite fora o que estiver viscoso, amarelado ou com bolor.
+prep: Use só salsa de que tenha certeza. Nunca apanhe plantas silvestres que não saiba identificar com certeza.
+risks: A salsa tem pouco risco. Os serviços de extensão indicam que verduras e sobras em excesso podem reduzir a postura porque tomam o lugar da ração completa, por isso fique por um punhado e não por uma refeição. O perigo prático é o engano na identificação: plantas silvestres da família da cenoura que se parecem com a salsa, como a cicuta, são venenosas. Lave os restos de tratamentos e retire as folhas murchas e viscosas, que são comida estragada. Não encontrámos nenhuma fonte avícola que mostre que a salsa aumenta a postura ou elimina vermes, por isso não o afirmamos.
+q: As galinhas podem comer talos de salsa?
+a: Sim. Os talos servem. Corte-os curtos para serem fáceis de engolir.
+q: As galinhas podem comer salsa seca?
+a: Sim, a salsa seca é segura, mas a fresca é o melhor petisco porque tem mais água e as aves gostam de a bicar.
+q: Os pavões podem comer salsa?
+a: Sim, como verdura picada, além de uma ração completa para aves de caça ou perus.
+q: A salsa faz as galinhas porem mais ovos?
+a: Não encontrámos nenhuma fonte avícola que o mostre. Os ovos dependem de uma ração completa para poedeiras, da luz do dia, do cálcio e da saúde da ave. A salsa é um extra agradável, não um estimulante de postura.
+## leeks
+name: Alho-poró
+obj: alho-poró
+lab: Não dar
+summary: Não dar. O alho-poró é da família da cebola e do alho, que pode danificar os glóbulos vermelhos e alterar o sabor dos ovos.
+answer: Não. Não dê alho-poró a galinhas nem a pavões. O alho-poró pertence à mesma família, os Allium, que a cebola e o alho. O Merck Veterinary Manual inclui o alho-poró entre as plantas Allium cujos compostos sulfurados danificam os glóbulos vermelhos e causam anemia, e os serviços de extensão avisam que sobras de sabor forte, como a cebola, podem dar sabor aos ovos. O alho e a cebola são os mais ligados a intoxicações, mas não encontrámos nenhuma quantidade segura de alho-poró para aves domésticas, por isso a resposta prudente é dispensá-lo.
+amount: Galinhas: nenhuma. Uma bicada pequena numa folha dificilmente causa problema, mas não há motivo para oferecer alho-poró.
+amount: Pavões: nenhuma. Não encontrámos nenhum estudo em pavões, por isso aplica-se a resposta prudente.
+amount: Pratos cozinhados com alho-poró também contam: sopas, quiches e molhos.
+prep: Mantenha as folhas verdes, raízes e aparas de alho-poró fora do recinto e não as ponha numa compostagem a que as aves cheguem.
+prep: Deite-as no lixo. Cozinhar e picar não torna as plantas Allium seguras.
+prep: Se as aves assaltam a horta, vede o canteiro dos alhos-porós.
+prep: Se uma ave comeu uma grande quantidade, vigie nos dias seguintes se tem a crista pálida, fraqueza ou respiração rápida e difícil, e chame um veterinário.
+risks: O Merck Veterinary Manual indica que as plantas Allium incluem o alho, a cebola, a cebolinha e o alho-poró, embora o alho e a cebola sejam os mais associados a intoxicações. Oxidantes com enxofre danificam os glóbulos vermelhos, e os sinais de anemia, como fraqueza e palidez, costumam aparecer alguns dias depois de comer uma grande quantidade. Não encontrámos nenhum estudo que dê uma dose para o alho-poró em aves domésticas, por isso não damos nenhum número seguro. O sabor é o segundo problema para quem come os ovos: os serviços de extensão recomendam não dar às poedeiras sobras de sabor forte, como a cebola.
+q: As galinhas podem comer alho-poró?
+a: Desaconselhamos. O alho-poró é uma planta Allium como a cebola e o alho e pode danificar os glóbulos vermelhos em grandes quantidades.
+q: As galinhas podem comer a parte verde do alho-poró?
+a: Evite. Todas as partes das plantas Allium têm os mesmos compostos sulfurados.
+q: As galinhas podem comer alho-poró cozido?
+a: Não. Cozinhar não elimina os compostos, e os pratos cozinhados com alho-poró costumam levar também sal e gordura.
+q: Os pavões podem comer alho-poró?
+a: Não. Os pavões não foram estudados quanto a isto, por isso é melhor evitar.
+q: As minhas galinhas comeram um pouco de alho-poró. E agora?
+a: Uma pequena bocada dificilmente causa problema. Retire o resto. Se foi uma quantidade maior, vigie nos dias seguintes se há cristas pálidas, fraqueza ou respiração difícil, e chame um veterinário se vir algum destes sinais.
+## olives
+name: Azeitonas
+obj: azeitona
+lab: Só um pouco
+summary: Só um pouco. Uma azeitona simples, lavada e sem caroço, é um petisco ocasional, mas as azeitonas em salmoura ou temperadas são salgadas.
+answer: Só um pouco, e não muitas vezes. Não encontrámos nenhuma fonte avícola que liste as próprias azeitonas como tóxicas, mas as de frasco ou lata estão em salmoura, e comida muito salgada é um risco para aves domésticas. Ofereça no máximo um pedaço lavado e sem caroço por ave como petisco ocasional, e evite azeitonas temperadas, recheadas ou aromatizadas, que podem levar alho, piri-piri ou queijo.
+amount: Galinhas: meia azeitona, sem caroço e picada, por ave, de vez em quando.
+amount: Pavões: uma azeitona sem caroço no máximo por ave. Uma ave maior não precisa de mais sal.
+amount: Todos os petiscos juntos não passam de cerca de 10 % da comida do dia, e a ração completa vem primeiro.
+prep: Escolha azeitonas simples, sem recheio, óleo, ervas, alho nem piri-piri.
+prep: Lave-as bem em água limpa. Isso tira a salmoura da superfície mas não todo o sal, por isso mantenha a quantidade pequena.
+prep: Retire o caroço e corte a azeitona em pedaços pequenos. Os caroços são duros e um risco de engasgamento.
+prep: Retire as sobras no mesmo dia e deixe sempre água fresca disponível.
+risks: O risco é o sal. O Merck Veterinary Manual descreve a intoxicação por sal em aves domésticas por excesso de sal ou falta de água, e os serviços de extensão desaconselham dar às aves sobras muito salgadas. As azeitonas em salmoura, em lata ou temperadas são salgadas, e os temperos podem levar alho ou cebola, tóxicos para aves domésticas. O caroço é um risco de engasgamento e obstrução. O azeite é gordura pura, não traz nada que a ração completa já não dê e não é necessário.
+q: As galinhas podem comer azeite?
+a: Uma quantidade mínima não é conhecida como tóxica, mas é gordura pura e não traz benefício. Nós dispensávamos.
+q: As galinhas podem comer caroços de azeitona?
+a: Não. O caroço é duro e um risco de engasgamento. Retire-o e corte a azeitona em pedaços pequenos.
+q: As galinhas podem comer azeitonas pretas ou verdes?
+a: Ambas costumam estar curadas em salmoura, por isso vale a mesma regra: lavar, tirar o caroço e dar só um pouco, raramente.
+q: Os pavões podem comer azeitonas?
+a: Um pedaço lavado e sem caroço de vez em quando é o máximo que daríamos. Os guias sobre pavões põem primeiro uma ração completa para aves de caça ou perus.
+## eggplant
+name: Berinjela
+obj: berinjela
+lab: Madura, um pouco
+summary: Um pouco. A polpa madura da berinjela, cozida ou em pedacinhos crus, é um petisco ocasional. Folhas, caules e partes verdes, não.
+answer: Um pouco. A polpa madura de uma berinjela roxa, cozida ou em pedacinhos crus, é um petisco ocasional para galinhas e pavões. A berinjela é uma solanácea do mesmo género (Solanum) que a batata e o tomate. As páginas da Universidade Cornell sobre plantas tóxicas descrevem glicoalcaloides do tipo solanina nas plantas Solanum, sobretudo nas partes verdes, por isso mantenha as folhas, caules, flores e a própria planta longe das aves. Não encontrámos nenhum estudo avícola sobre a berinjela e aplicamos a mesma cautela que com o tomate.
+amount: Galinhas: alguns pedacinhos de polpa madura por ave, uma ou duas vezes por semana no máximo.
+amount: Pavões: alguns pedaços por ave, da mesma forma.
+amount: Todos os petiscos juntos não passam de cerca de 10 % da comida do dia, e a ração completa vem primeiro.
+prep: Escolha uma berinjela madura, brilhante e firme. Deite fora as partes verdes, amargas ou podres.
+prep: Corte o pedúnculo com o cálice verde e ofereça só a polpa.
+prep: Coza-a simples ou dê pedacinhos crus. Sem sal, óleo, alho, cebola nem molho: moussaka, parmigiana e rodelas fritas estão excluídas.
+prep: Retire as sobras no mesmo dia.
+risks: A berinjela é uma planta do género Solanum, e as páginas da Universidade Cornell sobre plantas tóxicas explicam que glicoalcaloides como a solanina existem na família Solanum, concentrados em ramos, folhas e partes verdes ou imaturas, e não são destruídos pelo cozimento. As aves com acesso à horta podem bicar as plantas de berinjela, por isso vede-as. Os pratos de berinjela costumam ser feitos com sal, óleo, alho e cebola, que não servem para as aves; o Merck Veterinary Manual descreve a intoxicação por cebola e alho e a intoxicação por sal.
+q: As galinhas podem comer berinjela crua?
+a: Pedacinhos de polpa madura são um petisco ocasional. A polpa cozida é mais fácil de bicar. Não dê as folhas, caules, flores nem partes verdes.
+q: As galinhas podem comer folhas de berinjela?
+a: Não. As folhas e outras partes verdes das solanáceas têm mais glicoalcaloides.
+q: As galinhas podem comer a casca da berinjela?
+a: A casca roxa madura costuma ser comida com a polpa. Lave-a antes.
+q: Os pavões podem comer berinjela?
+a: Alguns pedaços de polpa madura como petisco ocasional, além de uma ração completa para aves de caça ou perus.
