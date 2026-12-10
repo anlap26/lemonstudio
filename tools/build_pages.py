@@ -115,6 +115,34 @@ SEO_OVERRIDES = {
         "title": "Patate douce pour les poules : oui, cuite et nature",
         "desc": "Patate douce pour les poules : oui, cuite et nature. Écartez la peau et les parties vertes ou germées. Quantité, préparation, risques et sources.",
     },
+    ('de', 'lentils'): {
+        "title": 'Dürfen Hühner Linsen fressen? Ja, gekocht – keine rohen oder trockenen',
+        "desc": 'Dürfen Hühner Linsen fressen? Ja, gekocht und ungewürzt: ein bis zwei Esslöffel pro Tier. Rohe oder trockene Linsen nicht geben, sie enthalten Lektine.',
+    },
+    ('de', 'oranges'): {
+        "title": 'Dürfen Hühner Orangen essen? Ja, ein paar geschälte Spalten',
+        "desc": 'Dürfen Hühner Orangen essen? Ja, ein paar geschälte Spalten als seltenes Leckerli. Zitrus ist sauer, manche Vögel lehnen es ab. Menge und Tipps.',
+    },
+    ('es', 'cabbage'): {
+        "title": '¿Pueden las gallinas comer repollo? Sí, crudo y en hojas',
+        "desc": '¿Pueden las gallinas comer repollo? Sí, el repollo crudo es una verdura segura. Ofrezca hojas frescas o cuelgue una cabeza, con raciones moderadas.',
+    },
+    ('fr', 'spinach'): {
+        "title": 'Épinards pour les poules : oui, avec modération',
+        "desc": 'Épinards pour les poules : oui, avec modération. Quelques feuilles mélangées à d’autres verdures, pas seulement des épinards. Quantité et risques.',
+    },
+    ('fr', 'mango'): {
+        "title": 'Mangue pour les poules : oui, chair mûre en petite quantité',
+        "desc": 'Mangue pour les poules : oui, en petite quantité. Chair mûre en petits morceaux, retirez le gros noyau. Quantité, préparation et risques.',
+    },
+    ('pt', 'onions'): {
+        "title": 'Galinha pode comer cebola? Não, é melhor evitar',
+        "desc": 'Galinha pode comer cebola? Não. A cebola e o alho podem danificar os glóbulos vermelhos. Crua ou cozida, não ofereça. O que fazer se ela comeu.',
+    },
+    ('ru', 'lentils'): {
+        "title": 'Можно ли птицам чечевицу? Да, курам и павлинам – только варёную',
+        "desc": 'Можно ли птицам чечевицу? Да, курам и павлинам можно давать варёную чечевицу без добавок, маленькими ложками. Сухую и сырую не давайте: в ней есть лектины.',
+    },
 }
 
 for (_l, _s), (_t, _d) in SEO6.items():
