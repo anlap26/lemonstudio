@@ -122,10 +122,20 @@
   </url>
   <url>
     <loc>https://lemonstudiocy.com/guides/bird-molting/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/guides/bird-molting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/huehner-mauser/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/guides/bird-molting/"/>
+  </url>
+  <url>
+    <loc>https://lemonstudiocy.com/de/huehner-mauser/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lemonstudiocy.com/guides/bird-molting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lemonstudiocy.com/de/huehner-mauser/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lemonstudiocy.com/guides/bird-molting/"/>
   </url>
   <url>
