@@ -113,7 +113,9 @@ SHARE_PAGES = {
 indexable = []
 for rel, p in pages.items():
     stub = p.meta.get("refresh") is not None
-    if not stub and rel != "404.html":
+    # 17 Dec 2026 cleanup: pages deliberately marked noindex stay out of the sitemap.
+    noidx = "noindex" in (p.meta.get("robots") or "").lower()
+    if not stub and not noidx and rel != "404.html":
         indexable.append(rel)
     # Open Graph + Twitter on every page, stubs and 404 included
     for key in ("og:title", "og:description", "og:image", "og:type", "og:site_name",
