@@ -341,8 +341,8 @@ PAGES["mom"] = dict(
 )
 
 PAGES["daughter"] = dict(
-    title="Vœux de Noël et du Nouvel An pour sa fille : textes et idées",
-    desc="Vœux de Noël pour votre fille : textes pour une petite fille, une adolescente et une fille adulte, même si elle est loin. Idées de cadeaux et vidéo de vœux.",
+    title="Texte de Noël pour sa fille adulte, ado ou petite : vœux à copier",
+    desc="Texte de Noël pour sa fille adulte, adolescente ou petite : vœux de Noël et du Nouvel An à copier, même si elle est loin. Idées de cadeaux et vidéo de Pava.",
     keywords="vœux de noël pour sa fille, message de nouvel an pour sa fille, vœux pour une fille adulte, message de noël pour une fille adolescente, fille à l'étranger à noël, cadeau de noël pour sa fille",
     h1="Vœux de Noël et du Nouvel An pour votre fille : textes pour une petite fille, une adolescente et une fille adulte",
     crumb="Pour sa fille",
