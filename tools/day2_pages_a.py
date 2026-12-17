@@ -301,10 +301,10 @@ def ducks_geese():
         "og_title": "What Can Ducks and Geese Eat?", "og_sub": "Safe foods, what to avoid, and why not bread",
         "en": {
             "path": "/ducks-geese/what-can-ducks-and-geese-eat/",
-            "title": "What Can Ducks and Geese Eat? Safe Food List | Pava, Hen & Rooster",
+            "title": "What Can Ducks and Geese Eat? What to Feed a Goose Safely | Pava, Hen & Rooster",
             "h1": "What can ducks and geese eat?",
             "lede": "A waterfowl feed with enough niacin, water right beside it, and greens. Treats such as peas and chopped lettuce stay small. Bread is the classic mistake.",
-            "desc": "What ducks and geese can eat: a safe food list (peas, greens, oats, worms), foods to avoid (bread, avocado), niacin for young ducks and how much feed a duck eats.",
+            "desc": "What to feed a goose and ducks: a safe food list (grass, peas, greens, oats, worms), foods to avoid (bread, avocado), niacin for young ducks and how much feed they eat. (peas, greens, oats, worms), foods to avoid (bread, avocado), niacin for young ducks and how much feed a duck eats.",
             "kw": "what can ducks eat, can ducks eat bread, what do ducks eat, what can geese eat, can ducks eat peas, can ducks eat lettuce, duck safe foods, young duck niacin, what to feed ducks at a pond, can geese eat bread",
             "crumbs": [("Home", "/"), ("Guides", "/guides/"), ("What can ducks and geese eat?", "")],
             "faq": [
