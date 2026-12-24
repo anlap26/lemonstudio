@@ -1,0 +1,30 @@
+/* Amazon.de affiliate block on the chicken breed guides. */
+.amazon-block {
+  margin: 1.6rem 0;
+  padding: 1rem 1rem 1.1rem;
+  border: 1px solid rgba(20, 53, 47, 0.14);
+  border-radius: 1.1rem;
+  background: var(--cream, #f7f1e6);
+}
+.amazon-block .amazon-label {
+  display: inline-block;
+  margin: 0 0 0.2rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(20, 53, 47, 0.08);
+}
+.amazon-block h2 { margin: 0.2rem 0 0.4rem; font-size: 1.5rem; }
+.amazon-block .amazon-note { margin: 0 0 0.9rem; font-size: 0.86rem; line-height: 1.45; color: var(--ink-soft, #4a5a55); }
+.amazon-grid { grid-template-columns: 1fr; }
+.amazon-card { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.amazon-card .amazon-name { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; font-size: 1.35rem; line-height: 1.2; }
+.amazon-card .amazon-desc { color: var(--ink-soft, #4a5a55); font-size: 0.92rem; line-height: 1.45; }
+.amazon-card .amazon-cta { margin-top: auto; padding-top: 0.3rem; font-weight: 700; text-decoration: underline; }
+.amazon-card:focus-visible { outline: 3px solid var(--gold-deep, #9a6b1f); outline-offset: 2px; }
+@media (min-width: 640px) {
+  .amazon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
