@@ -28,3 +28,29 @@
 @media (min-width: 640px) {
   .amazon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* Product pictures on the Amazon cards (illustrative images). */
+.amazon-block .amazon-note { margin-bottom: 0.35rem; }
+.amazon-block .amazon-illus { margin: 0 0 0.9rem; font-size: 0.8rem; line-height: 1.4; color: var(--ink-soft, #4a5a55); }
+.amazon-card { display: grid; grid-template-columns: 112px minmax(0, 1fr); column-gap: 0.85rem; align-items: start; }
+.amazon-card .amazon-img {
+  display: block;
+  grid-column: 1;
+  grid-row: 1;
+  width: 112px;
+  height: 112px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 0.7rem;
+  background: #fff;
+  border: 1px solid rgba(20, 53, 47, 0.08);
+}
+.amazon-card .amazon-body { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+@media (max-width: 359px) {
+  .amazon-card { grid-template-columns: 96px minmax(0, 1fr); column-gap: 0.7rem; }
+  .amazon-card .amazon-img { width: 96px; height: 96px; }
+}
+@media (min-width: 640px) {
+  .amazon-card { display: flex; flex-direction: column; gap: 0.3rem; }
+  .amazon-card .amazon-img { width: 100%; height: auto; max-width: 240px; margin-bottom: 0.35rem; }
+  .amazon-card .amazon-body { display: flex; flex-direction: column; gap: 0.3rem; flex: 1 1 auto; }
+}
