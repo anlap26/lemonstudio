@@ -21,6 +21,8 @@ CSS_LINK = '<link rel="stylesheet" href="/css/amazon-blocks.css">'
 PRODUCTS = {
     "net": {
         "asin": "B012L9ZIFE",
+        "image": "/assets/img/amazon/net.webp",
+        "alt": {"de": "Schwarzes geknotetes Volierennetz, zusammengerollt", "fr": "Filet de volière noir noué, enroulé", "en": "Black knotted aviary netting, rolled up"},
         "de": ("Volierennetz für die Abdeckung des Auslaufs",
                "Geknotetes Netz mit 5,1 cm Maschenweite, schwarz, zum Abdecken oder Abspannen eines Auslaufs."),
         "fr": ("Filet de volière pour couvrir le parcours",
@@ -30,6 +32,8 @@ PRODUCTS = {
     },
     "incubator": {
         "asin": "B0G8VJD534",
+        "image": "/assets/img/amazon/incubator.webp",
+        "alt": {"de": "Brutautomat mit durchsichtiger Kuppel, Eiern und digitaler Anzeige", "fr": "Couveuse à dôme transparent avec des œufs et un affichage numérique", "en": "Egg incubator with a clear dome, eggs and a digital display"},
         "de": ("Brutautomat mit automatischer Wendung",
                "Wendet die Eier automatisch und regelt die Luftfeuchtigkeit per Vernebler; mit digitaler Anzeige."),
         "fr": ("Couveuse automatique avec retournement des œufs",
@@ -39,6 +43,8 @@ PRODUCTS = {
     },
     "grit": {
         "asin": "B0DJK5HNWC",
+        "image": "/assets/img/amazon/grit.webp",
+        "alt": {"de": "Weißer Eimer mit Muschelgrit und ein Häufchen zerkleinerter Muschelschalen", "fr": "Seau blanc de grit de coquilles d’huîtres et un tas de coquilles broyées", "en": "White bucket of oyster shell grit with a pile of crushed shell"},
         "de": ("Muschelgrit, 5 kg",
                "Calciumreicher Muschelkalk als Mineralfutter, laut Anbieter ohne künstliche Zusätze."),
         "fr": ("Grit de coquilles d’huîtres, 5 kg",
@@ -48,6 +54,8 @@ PRODUCTS = {
     },
     "perch": {
         "asin": "B0DNQ9TGRB",
+        "image": "/assets/img/amazon/perch.webp",
+        "alt": {"de": "Freistehende Sitzstange aus hellem Holz mit dreieckigen Seitenteilen", "fr": "Perchoir autoportant en bois clair avec des côtés triangulaires", "en": "Free-standing light wooden perch with triangular side panels"},
         "de": ("Sitzstange aus Holz zum Aufstellen",
                "Freistehende Sitzstange aus Holz, 96 × 50 × 35 cm, mit abgerundeten Stangen."),
         "fr": ("Perchoir en bois à poser",
@@ -57,6 +65,8 @@ PRODUCTS = {
     },
     "feeder": {
         "asin": "B0CFVZ92NP",
+        "image": "/assets/img/amazon/feeder.webp",
+        "alt": {"de": "Langer Futterautomat aus verzinktem Stahl mit rotem Deckel und Trittfläche", "fr": "Longue mangeoire en acier galvanisé avec couvercle rouge et pédale", "en": "Long galvanised steel treadle feeder with a red lid and a treadle platform"},
         "de": ("Futterautomat aus verzinktem Stahl, 5 kg",
                "Mit Deckel gegen Nässe und Trittpedal, das sich laut Anbieter ab etwa 500 g Körpergewicht öffnet."),
         "fr": ("Mangeoire automatique en acier galvanisé, 5 kg",
@@ -66,6 +76,8 @@ PRODUCTS = {
     },
     "drinker": {
         "asin": "B0C5JGSVTK",
+        "image": "/assets/img/amazon/drinker.webp",
+        "alt": {"de": "Geflügeltränke: durchsichtiger Behälter mit grünem Deckel, Trinknippeln und Wandhalterung", "fr": "Abreuvoir pour volailles : réservoir transparent à bouchon vert, pipettes et support mural", "en": "Poultry drinker: clear container with a green cap, drinking nipples and a wall bracket"},
         "de": ("Geflügeltränke mit Trinknippeln, 10 Liter",
                "Geschlossener Behälter mit Trinknippeln und Tropfschale, mit Wandhalterung."),
         "fr": ("Abreuvoir à pipettes pour volailles, 10 litres",
@@ -75,6 +87,8 @@ PRODUCTS = {
     },
     "nipplecups": {
         "asin": "B07FT1Z7L5",
+        "image": "/assets/img/amazon/nipplecups.webp",
+        "alt": {"de": "Zehn Nippeltränken mit gelbem Auffangbecher", "fr": "Dix pipettes d’abreuvement avec coupelle jaune", "en": "Ten nipple drinkers with yellow drip cups"},
         "de": ("Nippeltränken mit Auffangbecher, 10 Stück",
                "Einzelne Tränknippel mit kleinem Becher, zum Anschluss an einen Wasserbehälter oder eine Leitung."),
         "fr": ("Pipettes d’abreuvement avec coupelle, lot de 10",
@@ -84,6 +98,8 @@ PRODUCTS = {
     },
     "heat": {
         "asin": "B0CJTFZXSN",
+        "image": "/assets/img/amazon/heat.webp",
+        "alt": {"de": "Dunkle Küken-Wärmeplatte auf grünen höhenverstellbaren Beinen", "fr": "Plaque chauffante sombre pour poussins sur pieds verts réglables", "en": "Dark chick heat plate on green height-adjustable legs"},
         "de": ("Küken-Wärmeplatte, 25 × 30 cm",
                "Wärmeplatte mit höhenverstellbaren Beinen und Thermostat, laut Anbieter für 1–15 Küken."),
         "fr": ("Plaque chauffante pour poussins, 25 × 30 cm",
@@ -93,6 +109,8 @@ PRODUCTS = {
     },
     "bantamfeed": {
         "asin": "B09YVJ8C5Q",
+        "image": "/assets/img/amazon/bantamfeed.webp",
+        "alt": {"de": "Unbedruckter Futtersack neben einer Schale mit Körnerfutter", "fr": "Sac d’aliment sans inscription à côté d’un bol de grains", "en": "Plain feed sack beside a bowl of grain feed"},
         "de": ("Alleinfutter für Zwerghühner, 10 kg",
                "Alleinfutter aus Körnern und Pellets, laut Hersteller für kleine Hühnerrassen."),
         "fr": ("Aliment complet pour poules naines, 10 kg",
@@ -144,6 +162,7 @@ UI = {
         "note": ('Werbelinks zu Amazon.de. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. '
                  'Wir haben diese Produkte nicht selbst getestet; maßgeblich sind die Angaben des Anbieters. '
                  '<a href="/affiliates/#amazon">Mehr zum Affiliate-Hinweis</a>.'),
+        "illus": "Symbolbilder: Die Abbildungen zeigen beispielhaft, um welche Art von Produkt es geht; das genaue Produkt sehen Sie auf Amazon.de.",
     },
     "fr": {
         "label": "Publicité",
@@ -154,6 +173,7 @@ UI = {
                  'je réalise un bénéfice sur les achats remplissant les conditions requises. '
                  'Nous n’avons pas testé ces produits nous-mêmes ; les informations viennent du vendeur. '
                  '<a href="/affiliates/#amazon">En savoir plus sur les liens d’affiliation</a>.'),
+        "illus": "Images d’illustration : les visuels montrent le type de produit ; le produit exact est présenté sur Amazon.de.",
     },
     "en": {
         "label": "Advertisement",
@@ -163,6 +183,7 @@ UI = {
         "note": ('Advertising links to Amazon.de, the German Amazon store. As an Amazon Associate I earn from '
                  'qualifying purchases. We have not tested these products ourselves; details are the seller’s. '
                  '<a href="/affiliates/#amazon">More in the affiliate disclosure</a>.'),
+        "illus": "Illustrative images: the pictures show the type of product; the exact product is shown on Amazon.de.",
     },
 }
 
@@ -180,15 +201,19 @@ def block(lang, breed):
         url = f"https://www.amazon.de/dp/{p['asin']}?tag={TAG}"
         cards.append(
             f'    <a class="partner-card amazon-card" href="{url}" rel="sponsored nofollow noopener" target="_blank">\n'
-            f'      <span class="shop">{esc(ui["shop"])}</span>\n'
-            f'      <span class="amazon-name">{esc(name)}</span>\n'
-            f'      <span class="amazon-desc">{esc(desc)}</span>\n'
-            f'      <span class="amazon-cta">{esc(ui["cta"])} <span aria-hidden="true">›</span></span>\n'
+            f'      <img class="amazon-img" src="{p["image"]}" width="480" height="480" loading="lazy" decoding="async" alt="{esc(p["alt"][lang])}">\n'
+            f'      <span class="amazon-body">\n'
+            f'        <span class="shop">{esc(ui["shop"])}</span>\n'
+            f'        <span class="amazon-name">{esc(name)}</span>\n'
+            f'        <span class="amazon-desc">{esc(desc)}</span>\n'
+            f'        <span class="amazon-cta">{esc(ui["cta"])} <span aria-hidden="true">›</span></span>\n'
+            f'      </span>\n'
             f'    </a>')
     return (f'{START}<aside class="amazon-block" aria-labelledby="amazon-h">\n'
             f'  <p class="amazon-label">{esc(ui["label"])}</p>\n'
             f'  <h2 id="amazon-h">{esc(ui["heading"])}</h2>\n'
             f'  <p class="amazon-note">{ui["note"]}</p>\n'
+            f'  <p class="amazon-illus">{esc(ui["illus"])}</p>\n'
             f'  <div class="partner-grid amazon-grid">\n' + "\n".join(cards) + '\n  </div>\n'
             f'</aside>{END}\n')
 
